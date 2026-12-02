@@ -1221,6 +1221,26 @@ mark {
   margin-top: var(--space-2);
 }
 
+/* Result: the badge for READMEs and the Markdown to copy */
+
+.badge-preview {
+  margin: var(--space-4) 0 0;
+  line-height: 0;
+}
+
+.badge-preview img {
+  display: block;
+  height: 20px;
+  width: auto;
+  max-width: 100%;
+}
+
+.code-block.snippet {
+  margin: var(--space-4) 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 /* Result: rank, legend, likely range per AI */
 
 .verdict-rank {
@@ -1628,6 +1648,7 @@ mark {
   .site-footer,
   .check-form,
   .end-check,
+  .readme-badge,
   .share-row,
   .answers-tools,
   .turnstile-slot {

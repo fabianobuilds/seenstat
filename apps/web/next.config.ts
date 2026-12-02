@@ -1,6 +1,6 @@
 import path from "node:path";
 import type { NextConfig } from "next";
-import { SECURITY_HEADERS } from "./src/lib/security-headers";
+import { BADGE_SECURITY_HEADERS, SECURITY_HEADERS } from "./src/lib/security-headers";
 
 const monorepoRoot = path.join(process.cwd(), "..", "..");
 
@@ -24,7 +24,11 @@ const nextConfig: NextConfig = {
     ],
   },
   async headers() {
-    return [{ source: "/:path*", headers: SECURITY_HEADERS }];
+    // The later entry wins for the same header: the badge gets its own strict policy instead of the one of the pages.
+    return [
+      { source: "/:path*", headers: SECURITY_HEADERS },
+      { source: "/badge/:file", headers: BADGE_SECURITY_HEADERS },
+    ];
   },
 };
 

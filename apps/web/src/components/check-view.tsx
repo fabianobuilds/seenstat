@@ -8,6 +8,7 @@ import type { CheckView as View, EngineRow, NamedBy, QuestionView, ResultView, S
 import { Address } from "./address";
 import { AnswersList } from "./answers-list";
 import { CheckForm } from "./check-form";
+import { type BadgeLinks, ReadmeBadge } from "./readme-badge";
 import { ReminderButton } from "./reminder-button";
 import { ShareButton } from "./share-button";
 
@@ -29,11 +30,14 @@ export function CheckView({
   initial,
   reused = false,
   report = null,
+  badge = null,
   example = false,
 }: {
   initial: View;
   reused?: boolean;
   report?: ReportLink | null;
+  /** The badge for READMEs ("Show it in your README"), shown once the check is done; never on the example. */
+  badge?: BadgeLinks | null;
   /** The stored example of the home page (/example): no polling, no dates for a new check, no report link. */
   example?: boolean;
 }) {
@@ -102,7 +106,7 @@ export function CheckView({
       {running && <Progress view={view} lost={lost} />}
       {view.status === "failed" && <Failed view={view} reused={reused} />}
       {view.status === "done" && view.result && (
-        <Result view={view} result={view.result} report={example ? null : report} example={example} />
+        <Result view={view} result={view.result} report={example ? null : report} badge={example ? null : badge} example={example} />
       )}
     </div>
   );
@@ -450,7 +454,19 @@ function NextSteps({ steps }: { steps: ResultView["nextSteps"] }) {
   );
 }
 
-function Result({ view, result, report, example }: { view: View; result: ResultView; report: ReportLink | null; example: boolean }) {
+function Result({
+  view,
+  result,
+  report,
+  badge,
+  example,
+}: {
+  view: View;
+  result: ResultView;
+  report: ReportLink | null;
+  badge: BadgeLinks | null;
+  example: boolean;
+}) {
   const { mentioned } = result.overall;
   const perEngine = result.answersPerEngine;
   const mail = (subject: string) => (report ? `mailto:${report.email}?subject=${encodeURIComponent(`${subject}: ${report.pageUrl}`)}` : null);
@@ -617,6 +633,10 @@ function Result({ view, result, report, example }: { view: View; result: ResultV
           </>
         )}
       </p>
+
+      {!example && badge && mentioned.total > 0 && (
+        <ReadmeBadge badge={badge} host={readableHost(view.domain)} keepDays={RESULT_KEEP_DAYS} />
+      )}
 
       {!example && (
         <div className="card">

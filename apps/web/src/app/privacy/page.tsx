@@ -32,6 +32,11 @@ export default function PrivacyPage() {
           days, can see it. <em>Kept for {RESULT_KEEP_DAYS} days after the check, then deleted automatically.</em>
         </li>
         <li>
+          <strong>Badge.</strong> A result page offers a badge to put in a README or on a website. It shows only the public number
+          of its result page: how many answers of the newest check of that website named it. It holds nothing else and stores
+          nothing; loading it is an ordinary request, recorded only in the technical logs below.
+        </li>
+        <li>
           <strong>Your IP address, only as a scrambled code.</strong> We do not store your IP address ourselves; our hosting
           provider keeps it in its technical logs for a few days (see below). We turn it into a code
           with a secret value (a one way hash) that cannot be turned back into the address, and use it only to allow{" "}

@@ -31,3 +31,13 @@ export const SECURITY_HEADERS: { key: string; value: string }[] = [
   { key: "X-Frame-Options", value: "DENY" },
 ];
 
+/**
+ * The badge (GET /badge/<domain>.svg) is an image others embed: no script, no style sheet, no font, no frame, nothing loaded.
+ * next.config.ts sets it after SECURITY_HEADERS, so for the badge this policy replaces the one of the pages.
+ */
+export const BADGE_CSP = "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'";
+
+export const BADGE_SECURITY_HEADERS: { key: string; value: string }[] = [
+  { key: "Content-Security-Policy", value: BADGE_CSP },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+];

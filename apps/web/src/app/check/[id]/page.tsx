@@ -36,6 +36,10 @@ export default async function CheckPage({ params, searchParams }: Props) {
   if (!row) notFound();
   // ?earlier=1: the visitor entered a website that was checked recently and was sent to the stored result
   const email = reportEmail();
-  const report = email ? { email, pageUrl: new URL(`/check/${row.id}`, siteUrl()).toString() } : null;
-  return <CheckView initial={toCheckView(row)} reused={earlier === "1"} report={report} />;
+  const pageUrl = new URL(`/check/${row.id}`, siteUrl()).toString();
+  const report = email ? { email, pageUrl } : null;
+  // The badge for READMEs: the full address to copy, and the same badge on this site for the page itself
+  const badgePath = `/badge/${row.domain}.svg`;
+  const badge = { image: new URL(badgePath, siteUrl()).toString(), link: new URL(`/badge/${row.domain}`, siteUrl()).toString(), preview: `${badgePath}?check=${row.id}` };
+  return <CheckView initial={toCheckView(row)} reused={earlier === "1"} report={report} badge={badge} />;
 }
