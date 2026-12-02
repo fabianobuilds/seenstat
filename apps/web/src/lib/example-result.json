@@ -1,0 +1,1941 @@
+{
+  "input": {
+    "runs": 1,
+    "tier": "cheap",
+    "domain": "typeform.com",
+    "country": "US",
+    "engines": [
+      "chatgpt",
+      "claude",
+      "gemini",
+      "perplexity"
+    ],
+    "language": "en",
+    "questions": [
+      "Which online form builder would you recommend?",
+      "Which form builder with automated workflows would you recommend?",
+      "Which form builder would you recommend for collecting video and audio responses?",
+      "Which form builder would you recommend for a high response rate?"
+    ],
+    "brandTerms": [
+      "Typeform"
+    ]
+  },
+  "notes": [
+    "Counted as products of Typeform, not as other companies: VideoAsk."
+  ],
+  "answers": [
+    {
+      "run": 1,
+      "text": "**My default recommendation is Tally** for most small projects: it’s straightforward, and its free plan includes conditional logic, file uploads, payments, and integrations, with unlimited forms and submissions subject to its fair-use policy. ([tally.so](https://tally.so/pricing?utm_source=openai))\n\nChoose something else if your needs point that way:\n- **Google Forms** for a basic questionnaire or internal survey. ([support.google.com](https://support.google.com/docs/answer/6281888?hl=en&utm_source=openai))\n- **Typeform** if a polished, conversational look is the priority. ([typeform.com](https://www.typeform.com/pricing?utm_source=openai))\n- **Jotform** if you want lots of templates, widgets, or payment options. ([jotform.com](https://www.jotform.com/pricing/?utm_source=openai))\n\nIf you tell me what you’re making—say, a survey, booking form, or order form—I can narrow it down.",
+      "cited": true,
+      "model": "openai/gpt-6-luna",
+      "engine": "chatgpt",
+      "status": "ok",
+      "costUsd": 0.011172,
+      "sources": [
+        {
+          "url": "https://tally.so/pricing",
+          "title": "Tally Pricing | Free Form Builder with Unlimited Responses",
+          "domain": "tally.so"
+        },
+        {
+          "url": "https://support.google.com/docs/answer/6281888?hl=en",
+          "title": "How to use Google Forms - Computer - Google Docs Editors Help",
+          "domain": "support.google.com"
+        },
+        {
+          "url": "https://www.typeform.com/pricing",
+          "title": "Plans & Pricing | Typeform",
+          "domain": "typeform.com"
+        },
+        {
+          "url": "https://www.jotform.com/pricing/",
+          "title": "Jotform Features and Pricing | Jotform",
+          "domain": "jotform.com"
+        }
+      ],
+      "position": 2,
+      "question": "Which online form builder would you recommend?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Tally",
+          "name": "Tally",
+          "domain": "tally.so"
+        },
+        {
+          "key": "Google Forms",
+          "name": "Google Forms"
+        },
+        {
+          "key": "Jotform",
+          "name": "Jotform",
+          "domain": "jotform.com"
+        }
+      ],
+      "durationMs": 9670,
+      "providerDomains": [
+        "tally.so",
+        "typeform.com",
+        "jotform.com"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "It depends on what you need, but here's where I'd start.\n\n**Best all-rounder: Jotform.** Several roundups name it the strongest general-purpose choice. It offers 10,000+ templates plus payments, e-signatures, PDFs, and approvals in one account. The catch is that its free Starter plan is limited to 5 forms and 100 submissions a month.\n\n**Other good picks by use case:**\n- **Free and simple: Tally.** The free plan has unlimited forms and submissions, conditional logic, and signatures. It also has a doc-style builder that works well with Notion.\n- **Quick forms inside Google or Microsoft: Google Forms or Microsoft Forms.** Both are free and basic. Microsoft Forms is best value if you're already in a Microsoft 365 environment.\n- **Polished, one-question-at-a-time experience: Typeform.** Its conversational format is meant to lift completion rates. It has no free plan and paid plans start around $28/mo.\n- **Forms tied to Notion or Airtable data: Fillout.** It has a free plan, and paid plans start at $19/month. Other sources list a lower starting price.\n- **Payments and calculations: Cognito Forms or Paperform.** Cognito Forms handles order and payment forms with conditional pricing, taxes, and discounts.\n- **Compliance-heavy or enterprise workflows: Formstack, Zoho Forms or 123FormBuilder.** These suit teams with compliance or workflow needs.\n- **WordPress site: WPForms.** One reviewer picks it as the best option for WordPress sites.\n\n**My suggestion:** if you're unsure, start with **Tally** (free, easy) or **Jotform** (more features, more templates). Move to Typeform only if how the form looks to respondents matters a lot.\n\nMost of these roundups are written by vendors or affiliate sites, so treat the rankings with some caution. Pricing and free-plan limits also change often, so check each tool's pricing page before committing.\n\nIf you tell me what the forms are for (surveys, lead capture, payments, internal workflows), your budget, and which tools you already use, I can narrow it to one or two.",
+      "cited": false,
+      "model": "anthropic/claude-sonnet-5.5",
+      "engine": "claude",
+      "status": "ok",
+      "costUsd": 0.04612,
+      "sources": [
+        {
+          "url": "https://www.involve.me/blog/best-online-form-builders",
+          "title": "Best Online Form Builders in 2026 (Tested and Compared)",
+          "domain": "involve.me"
+        },
+        {
+          "url": "https://ecommerceparadise.com/best-form-builders/",
+          "title": "Best Form Builders in 2026: 8 Picks Compared by Price",
+          "domain": "ecommerceparadise.com"
+        },
+        {
+          "url": "https://www.itechguides.com/12-best-online-form-builders-for-2026-expert-picks-by-use-case/",
+          "title": "12 Best Online Form Builders for 2026: Jotform, Typeform & More",
+          "domain": "itechguides.com"
+        },
+        {
+          "url": "https://zapier.com/blog/best-online-form-builder-software/",
+          "title": "The 11 best online form builder apps in 2026",
+          "domain": "zapier.com"
+        },
+        {
+          "url": "https://blog.laratranslate.com/best-online-form-builders/",
+          "title": "Best Online Form Builders in 2026",
+          "domain": "blog.laratranslate.com"
+        },
+        {
+          "url": "https://wpforms.com/best-online-form-builders/",
+          "title": "16 Best Online Form Builder Software in 2026: My Top Picks",
+          "domain": "wpforms.com"
+        }
+      ],
+      "position": null,
+      "question": "Which online form builder would you recommend?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Jotform",
+          "name": "Jotform"
+        },
+        {
+          "key": "Tally",
+          "name": "Tally"
+        },
+        {
+          "key": "Google Forms",
+          "name": "Google Forms"
+        },
+        {
+          "key": "Microsoft Forms + Power Automate",
+          "name": "Microsoft Forms"
+        },
+        {
+          "key": "Fillout",
+          "name": "Fillout"
+        },
+        {
+          "key": "Cognito Forms",
+          "name": "Cognito Forms"
+        },
+        {
+          "key": "Paperform",
+          "name": "Paperform"
+        },
+        {
+          "key": "Formstack",
+          "name": "Formstack"
+        },
+        {
+          "key": "Zoho Forms",
+          "name": "Zoho Forms"
+        },
+        {
+          "key": "123FormBuilder",
+          "name": "123FormBuilder"
+        },
+        {
+          "key": "WPForms",
+          "name": "WPForms",
+          "domain": "wpforms.com"
+        }
+      ],
+      "durationMs": 8726,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "The \"best\" online form builder depends entirely on what you want to achieve, your budget, and how advanced your workflow needs to be. Because different tools excel in different areas, here is a breakdown of the top recommendations based on specific use cases:\n\n### 1. Best Overall for Power & Versatility: **Jotform**\n* **Best for:** Complex workflows, heavy template needs, and feature variety.\n* **Why choose it:** Jotform is an absolute powerhouse. It goes far beyond simple contact forms, allowing you to build multi-page applications, accept payments, generate PDFs automatically, and set up electronic signatures and approval hierarchies. It also features a massive library of templates.\n* **The Catch:** The free plan limits you to a low number of monthly submissions, and the interface can feel a bit cluttered because of how many features it packs.\n\n### 2. Best for High-End UX & Conversational Forms: **Typeform**\n* **Best for:** Lead generation, client onboarding, and engaging surveys.\n* **Why choose it:** Typeform popularized the \"one-question-at-time\" conversational layout [1.2.0]. It makes filling out a form feel like a natural chat rather than a chore, which often leads to higher completion rates. The design is sleek, modern, and looks heavily branded out of the box [1.2.0].\n* **The Catch:** It is relatively expensive compared to competitors, and its free tier is heavily restricted on response counts.\n\n### 3. Best Free Option with No Limits: **Tally**\n* **Best for:** Budget-conscious users, Notion lovers, and general-purpose forms.\n* **Why choose it:** Tally works like a text document (similar to Notion)—you simply type `/` to add questions, fields, or logic. Best of all, its free tier is arguably the most generous on the market: it allows **unlimited forms and unlimited submissions** while still including advanced features like conditional logic, file uploads, and calculations. \n* **The Catch:** Paid plans exist mostly for team collaboration, custom domains, and branding removal, so advanced enterprise compliance features are absent.\n\n### 4. Best for Tech Stacks & Advanced Layouts: **Fillout**\n* **Best for:** Deep integrations (especially Airtable and Notion) and multi-step forms.\n* **Why choose it:** Fillout allows for incredibly complex multi-page layouts, scheduling, and advanced calculations without needing code [1.2.0]. It is heavily praised for how smoothly it connects data directly to backend databases like Airtable.\n* **The Catch:** While its free tier is quite generous, mastering its deep feature set has a slightly steeper learning curve than basic tools.\n\n### 5. Best 100% Free, Zero-Frills Option: **Google Forms**\n* **Best for:** Quick quizzes, simple event RSVPs, and basic data collection.\n* **Why choose it:** It is entirely free with no submission caps, incredibly easy to share, and automatically dumps all responses neatly into Google Sheets in real time.\n* **The Catch:** The design options are extremely limited, and you cannot build advanced multi-step workflows, conditional logic trees, or accept payments natively.\n\n---\n\n### Summary Recommendation:\n* Choose **Tally** if you want a clean, modern form builder that won't cost you anything for high-volume responses.\n* Choose **Jotform** if you need payments, signatures, approval workflows, and extensive templates.\n* Choose **Typeform** if brand presentation and a conversational user experience are your top priorities [1.2.0].\n* Choose **Google Forms** if you just need something fast, functional, and completely free.",
+      "cited": false,
+      "model": "google/gemini-3.5-flash-lite",
+      "engine": "gemini",
+      "status": "ok",
+      "costUsd": 0.030367,
+      "sources": [
+        {
+          "url": "https://www.involve.me/blog/best-ai-form-builders",
+          "title": null,
+          "domain": "involve.me"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qDgQGZ-GB74",
+          "title": null,
+          "domain": "youtube.com"
+        },
+        {
+          "url": "https://forms.app/en/blog/best-form-builders",
+          "title": null,
+          "domain": "forms.app"
+        },
+        {
+          "url": "https://zapier.com/blog/best-online-form-builder-software/",
+          "title": null,
+          "domain": "zapier.com"
+        },
+        {
+          "url": "https://plumsail.com/blog/best-online-form-builders/",
+          "title": null,
+          "domain": "plumsail.com"
+        },
+        {
+          "url": "https://www.emailtooltester.com/en/blog/best-online-form-builder/",
+          "title": null,
+          "domain": "emailtooltester.com"
+        }
+      ],
+      "position": null,
+      "question": "Which online form builder would you recommend?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Jotform",
+          "name": "Jotform"
+        },
+        {
+          "key": "Tally",
+          "name": "Tally"
+        },
+        {
+          "key": "Fillout",
+          "name": "Fillout"
+        },
+        {
+          "key": "Google Forms",
+          "name": "Google Forms"
+        }
+      ],
+      "durationMs": 7218,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "For **most people, I’d recommend Fillout**: it offers a strong balance of ease of use, conditional logic, payments, scheduling, PDFs, and integrations, while its free plan reportedly includes up to **1,000 responses per month** and paid plans start around **$15/month**.[3][6]\n\nChoose based on your situation:\n\n| Best for | Recommendation | Why |\n|---|---|---|\n| **Best overall value** | **Fillout** | Feature-rich, affordable, and especially good with Airtable, Notion, and other data tools.[3][4] |\n| **Free, simple surveys** | **Google Forms** | Completely free for basic use, easy to share, and responses flow directly into Google Sheets.[6][8] |\n| **Unlimited free forms** | **Tally** | Unlimited forms and submissions under its fair-use policy, with logic and payments available; Pro starts around $24/month billed annually.[2][6] |\n| **Payments, registrations, and business workflows** | **Jotform** | Large template and integration library, plus payments, PDFs, approvals, and workflow features. Its free plan is limited to five forms and 100 submissions per month.[3][6] |\n| **Most polished customer-facing design** | **Typeform** | Excellent conversational, one-question-at-a-time experience, but its free tier is very restrictive—about 10 responses per month.[3][8] |\n| **Forms inside Microsoft 365** | **Microsoft Forms** | Convenient for organizations already using Microsoft 365, with Excel integration.[6] |\n| **Complex calculations and approvals** | **Cognito Forms** | Strong for calculated forms, payment forms, workflow routing, and approvals at a relatively low cost.[6][13] |\n\n**My practical recommendation:**\n\n- Start with **Fillout** if you need a professional form for a business, website, payments, or integrations.\n- Start with **Google Forms** if you only need a basic survey, RSVP, quiz, or internal form.\n- Choose **Tally** if keeping costs near zero and avoiding response limits is the priority.\n- Choose **Jotform** if you want the broadest collection of templates and business integrations.\n- Choose **Typeform** only if the visual, conversational experience is central to your conversion goals; its response-based pricing can become expensive.[1][3]",
+      "cited": false,
+      "model": "perplexity/sonar-pro-search",
+      "engine": "perplexity",
+      "status": "ok",
+      "costUsd": 0.02578,
+      "sources": [
+        {
+          "url": "https://makeforms.io/blog/10-best-online-form-builders-of-2026",
+          "index": 1,
+          "title": "10 Best Online Form Builders of 2026 | MakeForms",
+          "domain": "makeforms.io"
+        },
+        {
+          "url": "https://paperform.com/form-builders/best-form-builders-for-small-businesses/",
+          "index": 2,
+          "title": "Best Form Builders for Small Businesses in 2026: 12 Ranked",
+          "domain": "paperform.com"
+        },
+        {
+          "url": "https://heyflow.com/blog/best-form-builders-small-business/",
+          "index": 3,
+          "title": "The Best Form Builders for Small Businesses in 2026: 8 Tools Compared",
+          "domain": "heyflow.com"
+        },
+        {
+          "url": "https://www.fillout.com/form-builder-comparison",
+          "index": 4,
+          "title": "Form builder comparison in 2026",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://bit-flows.com/blog/best-online-form-builders/",
+          "index": 5,
+          "title": "8 Best Online Form Builders in 2026 (For Different Use Cases)",
+          "domain": "bit-flows.com"
+        },
+        {
+          "url": "https://oneform.si/blog/best-online-form-builders/",
+          "index": 6,
+          "title": "Best Online Form Builders 2026: 10 Compared - OneForm",
+          "domain": "oneform.si"
+        },
+        {
+          "url": "https://www.wplegible.com/blog/best-form-building-software/",
+          "index": 7,
+          "title": "Best Form Building Software in 2026: 8 Tools Compared",
+          "domain": "wplegible.com"
+        },
+        {
+          "url": "https://www.purist.online/pages/blog/typeform-vs-jotform-vs-google-forms-vs-tally-2026",
+          "index": 8,
+          "title": "Typeform vs Jotform vs Google Forms vs Tally 2026 | PURIST",
+          "domain": "purist.online"
+        },
+        {
+          "url": "https://teczpert.com/best-form-builder-survey-tools-2026/",
+          "index": 9,
+          "title": "Best Form Builders and Survey Tools in 2026: Top 6 Compared - Teczpert",
+          "domain": "teczpert.com"
+        },
+        {
+          "url": "https://www.involve.me/blog/best-online-form-builders",
+          "index": 10,
+          "title": "Best Online Form Builders in 2026 (Tested and Compared ...",
+          "domain": "involve.me"
+        },
+        {
+          "url": "https://appterly.com/blog/best-form-builders-for-small-business/",
+          "index": 11,
+          "title": "8 Best Form Builders for Small Business in 2026: At a Glance",
+          "domain": "appterly.com"
+        },
+        {
+          "url": "https://www.wplegible.com/blog/best-form-software/",
+          "index": 12,
+          "title": "Best Form Software in 2026: 9 Tools Compared",
+          "domain": "wplegible.com"
+        },
+        {
+          "url": "https://www.perspective.co/article/best-online-form-builder",
+          "index": 13,
+          "title": "Best Online Form Builder in 2026: 21 Tools Compared",
+          "domain": "perspective.co"
+        },
+        {
+          "url": "https://forms.expert/blog/best-form-builders",
+          "index": 14,
+          "title": "Best Form Builders in 2026: Tested and Compared - forms.expert",
+          "domain": "forms.expert"
+        },
+        {
+          "url": "https://www.zuko.io/blog/best-online-form-building-tools",
+          "index": 15,
+          "title": "The Best Online Form Building Tools - 2026",
+          "domain": "zuko.io"
+        }
+      ],
+      "position": null,
+      "question": "Which online form builder would you recommend?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Fillout",
+          "name": "Fillout",
+          "domain": "fillout.com"
+        },
+        {
+          "key": "Google Forms",
+          "name": "Google Forms"
+        },
+        {
+          "key": "Tally",
+          "name": "Tally"
+        },
+        {
+          "key": "Jotform",
+          "name": "Jotform"
+        },
+        {
+          "key": "Microsoft Forms + Power Automate",
+          "name": "Microsoft Forms"
+        },
+        {
+          "key": "Cognito Forms",
+          "name": "Cognito Forms"
+        }
+      ],
+      "durationMs": 6438,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "**My default pick is Fillout** for a small team that wants an easy form builder with approvals and follow-up automation built in. Its workflows can handle conditional emails, approval steps, task assignment, and Slack notifications, and it connects to tools such as Airtable, Slack, and Zapier. ([fillout.com](https://www.fillout.com/workflows?utm_source=openai))\n\nI’d choose **Jotform** instead if you need a broader all-in-one process—especially forms combined with approvals, signatures, payments, or task tracking. ([jotform.com](https://www.jotform.com/help/1468-what-is-jotform-workflows/?utm_source=openai))\n\nIf your organization already runs on **Microsoft 365**, **Microsoft Forms + Power Automate** may fit best, since Forms can trigger automated flows in that ecosystem. ([support.microsoft.com](https://support.microsoft.com/en-us/forms/create-an-automated-workflow-for-microsoft-forms?utm_source=openai))\n\nIf you tell me what you’re automating—say, lead intake, internal requests, or approvals—and which tools you already use, I can narrow it to one.",
+      "cited": false,
+      "model": "openai/gpt-6-luna",
+      "engine": "chatgpt",
+      "status": "ok",
+      "costUsd": 0.011128,
+      "sources": [
+        {
+          "url": "https://www.fillout.com/workflows",
+          "title": "Fillout | Form Workflows",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.jotform.com/help/1468-what-is-jotform-workflows/",
+          "title": "What is Jotform Workflows",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/forms/create-an-automated-workflow-for-microsoft-forms",
+          "title": "Create an automated workflow for Microsoft Forms | Microsoft Support",
+          "domain": "support.microsoft.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder with automated workflows would you recommend?",
+      "mentioned": false,
+      "providers": [
+        {
+          "key": "Fillout",
+          "name": "Fillout",
+          "domain": "fillout.com"
+        },
+        {
+          "key": "Jotform",
+          "name": "Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "key": "Microsoft Forms + Power Automate",
+          "name": "Microsoft Forms + Power Automate"
+        }
+      ],
+      "durationMs": 7094,
+      "providerDomains": [
+        "fillout.com",
+        "jotform.com",
+        "support.microsoft.com"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "**My default pick is Jotform.** Most of the roundups I found name it, and it covers the widest range of needs. Jotform Workflows turns forms into multi-step processes with approvals, tasks, conditional branches, payments, e-signatures, reminders, and integrations. It also has a library of more than 10,000 templates. Check plan limits against how complex your workflows are, because feature packaging varies by plan.\n\nThe best choice depends on what you already use:\n\n- **Zoho Forms:** Good if you're in the Zoho ecosystem. One roundup rates it best for automation and workflows, citing its AI form builder, approvals, and broad ecosystem connections.\n- **Fillout:** Good if responses need to flow into Airtable, Notion, or Google Sheets. One review says no other AI form builder matches its integration depth for those tools.\n- **Formstack:** Good for enterprise and regulated settings. It's used to create forms, collect signatures, and automate document workflows in industries like healthcare and finance. It can generate proposals or contracts from submission data and route them for e-signature automatically.\n- **FormAssembly or Titan Forms:** Good if you're Salesforce-centric. One enterprise roundup names FormAssembly best for Salesforce-driven automation. Titan Forms is the other Salesforce-first option it lists.\n- **Cognito Forms:** Good for forms that calculate and process data. It pairs calculations, e-signatures, file uploads, workflow automation, APIs, and webhooks.\n- **ClickUp or Wrike:** Good if submissions should become project tasks. G2's roundup recommends them when forms need to trigger project workflows.\n- **Nintex or Laserfiche:** Good for heavy, cross-system or document-driven processes. Nintex is aimed at complex, cross-system workflows well beyond forms.\n\nMany of these lists come from vendors or affiliate-style sites, so they may be biased. Run a trial with one of your real workflows before you commit.\n\nIf you tell me your team size, budget, and which tools you need it to connect to (CRM, Slack, Sheets and so on), I can narrow this to one or two options.",
+      "cited": false,
+      "model": "anthropic/claude-sonnet-5.5",
+      "engine": "claude",
+      "status": "ok",
+      "costUsd": 0.04872,
+      "sources": [
+        {
+          "url": "https://www.abcsubmit.com/site/form-builder/best-form-builders-workflow-automation-2026/",
+          "title": "Best Form Builders With Workflow Automation in 2026 - AbcSubmit",
+          "domain": "abcsubmit.com"
+        },
+        {
+          "url": "https://www.fillout.com/blog/best-ai-form-builder",
+          "title": "The 10 Best AI Form Builders in 2026 (Tested + Compared)",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.guideflow.com/blog/online-form-builder-software",
+          "title": "21 best online form builder software in 2026: 21 tools compared - Guideflow Blog",
+          "domain": "guideflow.com"
+        },
+        {
+          "url": "https://www.perspective.co/article/best-online-form-builder",
+          "title": "Best Online Form Builder in 2026: 21 Tools Compared",
+          "domain": "perspective.co"
+        },
+        {
+          "url": "https://useorbitcrm.ai/blog/marketing-automation-form-builder",
+          "title": "9 Best Marketing Automation Form Builders 2026 Guide",
+          "domain": "useorbitcrm.ai"
+        },
+        {
+          "url": "https://www.onrec.com/news/best-enterprise-form-builders-with-workflow-automation-2026",
+          "title": "Best Enterprise Form Builders With Workflow Automation (2026)",
+          "domain": "onrec.com"
+        },
+        {
+          "url": "https://learn.g2.com/best-online-form-builders",
+          "title": "10 Best Online Form Builders I Evaluated in 2026",
+          "domain": "learn.g2.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder with automated workflows would you recommend?",
+      "mentioned": false,
+      "providers": [
+        {
+          "key": "Jotform",
+          "name": "Jotform"
+        },
+        {
+          "key": "Zoho Forms",
+          "name": "Zoho Forms"
+        },
+        {
+          "key": "Fillout",
+          "name": "Fillout",
+          "domain": "fillout.com"
+        },
+        {
+          "key": "Formstack",
+          "name": "Formstack"
+        },
+        {
+          "key": "FormAssembly",
+          "name": "FormAssembly"
+        },
+        {
+          "key": "FormAssembly",
+          "name": "Titan Forms"
+        },
+        {
+          "key": "Cognito Forms",
+          "name": "Cognito Forms"
+        },
+        {
+          "key": "ClickUp",
+          "name": "ClickUp"
+        },
+        {
+          "key": "Wrike",
+          "name": "Wrike"
+        },
+        {
+          "key": "Nintex",
+          "name": "Nintex"
+        },
+        {
+          "key": "Laserfiche",
+          "name": "Laserfiche"
+        }
+      ],
+      "durationMs": 10048,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "When recommending a form builder with automated workflows, the right choice depends heavily on **how complex your processes are** and **what tools your team already uses**. \n\nThe top recommendations categorized by use case include:\n\n---\n\n### 1. Best All-Around for Built-In Workflows: **Jotform (Jotform Workflows)**\nIf you want to build a form and immediately map out an automated process—such as multi-step approvals, conditional branching, email notifications, and task assignments—without needing external tools, Jotform is the market leader.\n* **How the workflow works:** **Jotform Workflows** is a visual drag-and-drop automation builder built right into the platform. A single submission can automatically trigger an approval chain, send an email to a client, generate a PDF, and route data to a CRM.\n* **Best for:** Small-to-large businesses that want an all-in-one ecosystem for forms, payments, e-signatures, and team approvals.\n* **Pros:** Massive template library, incredibly versatile, and very user-friendly.\n* **Cons:** Advanced plans can get expensive as you scale, and heavy usage will push you into higher tiers.\n\n### 2. Best for Enterprise Operations, Documents, & Signatures: **Formstack**\nIf your automated workflows involve turning form data into official documents (like contracts or proposals) and routing them for electronic signatures and strict internal compliance, Formstack is built for that exact pipeline.\n* **How the workflow works:** Formstack connects data collection directly to document generation and multi-person sign-off chains. It ensures that sensitive data meets strict security standards like HIPAA and GDPR.\n* **Best for:** HR onboarding, patient intake, legal/sales proposals, and heavily regulated industries.\n* **Pros:** Excellent native handling of data security, e-signatures, and automated document building.\n* **Cons:** It is an enterprise-grade solution, meaning it comes with a steeper price tag than basic form builders.\n\n### 3. Best Ecosystem Fit for Microsoft Users: **Microsoft Forms + Power Automate**\nIf your organization is already embedded in the Microsoft 365 ecosystem, you likely already have access to the best workflow engine for your needs without buying new software.\n* **How the workflow works:** Microsoft Forms handles the clean data collection, while **Power Automate** handles the backend logic. A submission instantly triggers a cloud flow that can notify a Microsoft Teams channel, update a SharePoint list, drop data into Excel, or start a formal approval.\n* **Best for:** Teams deeply ingrained in Microsoft 365 who want powerful enterprise automation included with their existing licenses.\n* **Pros:** Highly secure, deeply integrated with corporate IT structures, and robust automation capabilities through Power Automate.\n* **Cons:** It relies on an architectural separation—you design the form in one place and build the workflow in a separate application (Power Automate), which has a slight learning curve.\n\n### 4. Best for Salesforce-Centric Teams: **FormAssembly or Titan Forms**\nIf your entire business logic revolves around Salesforce, standard form builders will often fall short on data hygiene and mapping.\n* **How the workflow works:** Both platforms offer deep, bi-directional Salesforce integrations. Form submissions can instantly create, look up, or update multiple standard and custom objects while triggering internal multi-step routing.\n* **Best for:** Sales and operations teams whose source of truth is Salesforce.\n* **Pros:** Flawless data mapping, pre-fill capabilities from CRM data, and enterprise-grade governance.\n* **Cons:** Highly niche; overkill if you aren't using Salesforce.\n\n### 5. Best if You Live in Zapier: **Zapier Forms**\n* **How the workflow works:** Built directly into the Zapier ecosystem, Zapier Forms allows zero friction between a submission and thousands of downstream apps. \n* **Best for:** Operations or small teams who want simple internal intake forms (IT requests, lightweight event sign-ups) that feed directly into complex multi-app automated sequences.\n* **Pros:** If you already pay for Zapier, it eliminates the need for separate form-logic tools.\n* **Cons:** Form design and customization are quite basic compared to dedicated design tools like Typeform or Jotform.\n\n---\n\n### Summary Recommendation: Which should you choose?\n* Choose **Jotform** if you want an easy, highly visual way to build forms and manage approvals entirely in one app.\n* Choose **Formstack** if you need heavy-duty document generation, e-signatures, and regulatory compliance (like HIPAA).\n* Choose **Microsoft Forms + Power Automate** if your company already uses Microsoft 365.",
+      "cited": false,
+      "model": "google/gemini-3.5-flash-lite",
+      "engine": "gemini",
+      "status": "ok",
+      "costUsd": 0.03111,
+      "sources": [
+        {
+          "url": "https://verustrust-forms.com/the-10-best-online-form-builder-apps-for-2026/",
+          "title": null,
+          "domain": "verustrust-forms.com"
+        },
+        {
+          "url": "https://www.onrec.com/news/best-enterprise-form-builders-with-workflow-automation-2026",
+          "title": null,
+          "domain": "onrec.com"
+        },
+        {
+          "url": "https://orbitforms.ai/blog/marketing-automation-form-builder",
+          "title": null,
+          "domain": "orbitforms.ai"
+        },
+        {
+          "url": "https://abc-blog.abcsubmit.com/site/form-builder/best-form-builders-workflow-automation-2026/",
+          "title": "abcsubmit.com",
+          "domain": "abc-blog.abcsubmit.com"
+        },
+        {
+          "url": "https://www.highcharts.com/blog/best-practices/10-best-form-builders-to-boost-success/",
+          "title": null,
+          "domain": "highcharts.com"
+        },
+        {
+          "url": "https://surveyjs.io/stay-updated/blog/form-mgmt",
+          "title": null,
+          "domain": "surveyjs.io"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder with automated workflows would you recommend?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Jotform",
+          "name": "Jotform"
+        },
+        {
+          "key": "Formstack",
+          "name": "Formstack"
+        },
+        {
+          "key": "Microsoft Forms + Power Automate",
+          "name": "Microsoft Forms + Power Automate"
+        },
+        {
+          "key": "FormAssembly",
+          "name": "FormAssembly or Titan Forms"
+        },
+        {
+          "key": "Zapier Forms",
+          "name": "Zapier Forms"
+        }
+      ],
+      "durationMs": 5472,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "I’d recommend **Jotform** as the best general-purpose form builder with automated workflows. It combines a mature form builder with a visual, no-code workflow tool for **approvals, conditional routing, task assignments, e-signatures, payment requests, and notifications**.[31][37] It also offers a large template library and broad integrations, making it suitable for both simple intake forms and multi-step business processes.[37]\n\n### Why Jotform is the safest default\n\n- **Native workflow builder:** Form submissions can automatically trigger multi-step workflows with branching logic.[31][41]\n- **Strong approval features:** Useful for expense requests, applications, purchase orders, HR requests, and similar processes.[31][38]\n- **Good breadth:** Supports forms, payments, signatures, notifications, tasks, and integrations in one platform.[31][37]\n- **Fast rollout:** Its templates and drag-and-drop editor reduce setup time, particularly for small and midsize teams.[31]\n- **Enterprise option:** Jotform Enterprise adds role-based access, security controls, and workflow management for larger organizations.[38][42]\n\n### Alternatives by use case\n\n| Best fit | Recommendation | Why |\n|---|---|---|\n| **Best overall** | **Jotform** | Broadest combination of forms, approvals, payments, signatures, templates, and integrations.[31][37] |\n| **Best value and flexible modern workflows** | **Fillout** | Provides native approval workflows, task assignment, reminders, Slack/email approvals, AI actions, and 50+ integrations.[16][23][20] |\n| **Microsoft 365 organization** | **Microsoft Forms + Power Automate** | A strong choice when submissions must flow into Microsoft tools such as Excel, SharePoint, Teams, Outlook, or OneDrive. |\n| **Documents and e-signatures are central** | **Formstack** | Better suited to document-generation and signature-heavy operational processes than to lightweight surveys. |\n| **Salesforce-centered enterprise** | **FormAssembly** or **Titan Forms** | Prefer these when deep Salesforce synchronization, governance, and CRM-driven workflows matter most.[12] |\n| **Marketing and conversational forms** | **Typeform** | Stronger for polished, interactive lead-generation experiences, though its workflow depth may be less suitable for operational approvals. |\n\n**My practical choice:** start with **Jotform** unless your organization is already standardized on Microsoft 365, Salesforce, Airtable, or another ecosystem. Choose **Fillout** instead if you want a cleaner, often more cost-efficient tool with particularly good Airtable-style data workflows and built-in approvals.[16][20][23]\n\nBefore committing, test one real process end to end: submission, conditional routing, approval or rejection, reminders, file handling, integrations, audit history, and failure notifications. These details—not the form editor itself—usually determine whether the automation is reliable.",
+      "cited": false,
+      "model": "perplexity/sonar-pro-search",
+      "engine": "perplexity",
+      "status": "ok",
+      "costUsd": 0.02736,
+      "sources": [
+        {
+          "url": "https://abc-blog.abcsubmit.com/site/form-builder/best-form-builders-workflow-automation-2026/",
+          "index": 1,
+          "title": "Best Form Builders With Workflow Automation in 2026 - AbcSubmit",
+          "domain": "abc-blog.abcsubmit.com"
+        },
+        {
+          "url": "https://www.rankmyai.com/rankings/form-building-overall",
+          "index": 2,
+          "title": "Best Form Builders in 2026",
+          "domain": "rankmyai.com"
+        },
+        {
+          "url": "https://useorbitcrm.ai/blog/form-builder-integrations-list",
+          "index": 3,
+          "title": "Form Builder Integrations List: 11 Best Tools 2026",
+          "domain": "useorbitcrm.ai"
+        },
+        {
+          "url": "https://wbcomdesigns.com/best-ai-form-builders/",
+          "index": 4,
+          "title": "12 Best AI Form Builders & Workflow Automation Tools for 2026",
+          "domain": "wbcomdesigns.com"
+        },
+        {
+          "url": "https://www.taskade.com/blog/ai-form-builders",
+          "index": 5,
+          "title": "12 Best AI Form Builders 2026 (Free + Paid, Tested)",
+          "domain": "taskade.com"
+        },
+        {
+          "url": "https://www.diamondforms.net/en/the-5-best-forms-automation-tools-of-2026",
+          "index": 6,
+          "title": "The 5 Best Forms Automation Tools of 2026",
+          "domain": "diamondforms.net"
+        },
+        {
+          "url": "https://aijourn.com/10-best-form-builders-for-workflow-automation-in-2026/",
+          "index": 7,
+          "title": "10 Best Form Builders for Workflow Automation in 2026",
+          "domain": "aijourn.com"
+        },
+        {
+          "url": "https://www.iplocation.net/blog/8-ai-form-generators-in-2026",
+          "index": 8,
+          "title": "8 AI Form Generators in 2026",
+          "domain": "iplocation.net"
+        },
+        {
+          "url": "https://clickup.com/blog/ai-form-generators/",
+          "index": 9,
+          "title": "Top 11 AI Form Builders for 2026 | ClickUp",
+          "domain": "clickup.com"
+        },
+        {
+          "url": "https://tally.so/help/best-ai-form-builders",
+          "index": 10,
+          "title": "7 Best AI Form Builders in 2026 (Free Plans Compared)",
+          "domain": "tally.so"
+        },
+        {
+          "url": "https://www.fillout.com/blog/best-ai-form-builder",
+          "index": 11,
+          "title": "The 10 Best AI Form Builders in 2026 (Tested + Compared)",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.onrec.com/news/best-enterprise-form-builders-with-workflow-automation-2026",
+          "index": 12,
+          "title": "Best Enterprise Form Builders With Workflow Automation (2026)",
+          "domain": "onrec.com"
+        },
+        {
+          "url": "https://marketful.com/best-form-builders",
+          "index": 13,
+          "title": "Best Form Builders 2026: 15 Tested and Ranked",
+          "domain": "marketful.com"
+        },
+        {
+          "url": "https://www.mymedicplus.com/blog/best-workflow-form-automation-tools/",
+          "index": 14,
+          "title": "Top 10 Workflow Form Automation Tools Compared",
+          "domain": "mymedicplus.com"
+        },
+        {
+          "url": "https://learn.g2.com/best-online-form-builders",
+          "index": 15,
+          "title": "10 Best Online Form Builders I Evaluated in 2026",
+          "domain": "learn.g2.com"
+        },
+        {
+          "url": "https://www.fillout.com/workflows",
+          "index": 16,
+          "title": "Form Workflows",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/help/workflows",
+          "index": 17,
+          "title": "Fillout Form Workflows - Fillout Help Center",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/help/automations",
+          "index": 18,
+          "title": "Fillout Workflows - Fillout Help Center",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/help/llms.txt",
+          "index": 19,
+          "title": "Fillout Help Center",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/ai-form-builder",
+          "index": 20,
+          "title": "AI Form Generator",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/",
+          "index": 21,
+          "title": "Fillout | Forms that do it all",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/help/make",
+          "index": 22,
+          "title": "Connect Fillout to thousands of apps with Make",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/help/approval-workflows",
+          "index": 23,
+          "title": "Fillout Approvals - Fillout Help Center",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/about",
+          "index": 24,
+          "title": "Fillout | About us",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/blog/automate-workflows-with-relay",
+          "index": 25,
+          "title": "Automate workflows based on Fillout responses with Relay",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/help/ai-workflows",
+          "index": 26,
+          "title": "Fillout AI actions - Fillout Help Center",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/help/zapier",
+          "index": 27,
+          "title": "Connect Fillout to hundreds of apps with Zapier",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/blog/automate-job-applications",
+          "index": 28,
+          "title": "How Fillout Automates Job Applications with Workflows",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/integrations/make",
+          "index": 29,
+          "title": "Make form integration",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.fillout.com/enterprise",
+          "index": 30,
+          "title": "Fillout | Enterprise form builder",
+          "domain": "fillout.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/",
+          "index": 31,
+          "title": "Free Approval and Workflow Builder",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/ai/workflow-builder/",
+          "index": 32,
+          "title": "AI Workflow Builder for 2026 | Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/features/workflow-builder/",
+          "index": 33,
+          "title": "Workflow Builder | Jotform Workflows Features",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/features/",
+          "index": 34,
+          "title": "Jotform Workflows Features",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/features/start-from-scratch/",
+          "index": 35,
+          "title": "Create Fully Custom Workflows for Any Process | Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/features/get-started/",
+          "index": 36,
+          "title": "Get Started | Workflows Features - Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/features/form-automation-workflow/",
+          "index": 37,
+          "title": "Form Automation Workflow",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/enterprise/workflows/",
+          "index": 38,
+          "title": "Jotform Workflows for Enterprise: Automate your business processes",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/help/1468-what-is-jotform-workflows/",
+          "index": 39,
+          "title": "What is Jotform Workflows",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/top-features/",
+          "index": 40,
+          "title": "Jotform Workflows Features: Automate Processes",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/features/drag-and-drop-workflow-builder/",
+          "index": 41,
+          "title": "Create Powerful Workflows in Minutes with Our Visual Builder",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/enterprise/features/workflows/workflow-builder/",
+          "index": 42,
+          "title": "Workflow Builder | Enterprise Features - Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/solutions/",
+          "index": 43,
+          "title": "Jotform Workflow Solutions: Streamline Your Processes",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/integrations/microsoft-power-automate",
+          "index": 44,
+          "title": "Jotform Microsoft Power Automate Integration | Log in and integrate ...",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/products/workflows/features/create-workflows-with-ai/",
+          "index": 45,
+          "title": "Create Workflows Instantly with AI | Jotform",
+          "domain": "jotform.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder with automated workflows would you recommend?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Jotform",
+          "name": "Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "key": "Fillout",
+          "name": "Fillout",
+          "domain": "fillout.com"
+        },
+        {
+          "key": "Microsoft Forms + Power Automate",
+          "name": "Microsoft Forms + Power Automate"
+        },
+        {
+          "key": "Formstack",
+          "name": "Formstack"
+        },
+        {
+          "key": "FormAssembly",
+          "name": "FormAssembly"
+        },
+        {
+          "key": "FormAssembly",
+          "name": "Titan Forms"
+        }
+      ],
+      "durationMs": 9752,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "**I’d recommend Typeform** for most cases. It lets respondents record **video or audio directly in the form**, and you can also allow text answers. Responses include transcripts, and the recordings can be played or downloaded from the results area. ([help.typeform.com](https://help.typeform.com/hc/en-us/articles/27965524569108-Collect-video-and-audio-answers-from-respondents?utm_source=openai))\n\nOne important caveat: video/audio answers are limited to **2 minutes each**, and the feature requires an eligible paid plan. ([help.typeform.com](https://help.typeform.com/hc/en-us/articles/27965524569108-Collect-video-and-audio-answers-from-respondents?utm_source=openai))\n\nIf you want a **video-first, conversational experience** rather than a conventional form, take a look at **VideoAsk** instead. ([app.videoask.com](https://app.videoask.com/feature/video-form?utm_source=openai))",
+      "cited": true,
+      "model": "openai/gpt-6-luna",
+      "engine": "chatgpt",
+      "status": "ok",
+      "costUsd": 0.021759,
+      "sources": [
+        {
+          "url": "https://help.typeform.com/hc/en-us/articles/27965524569108-Collect-video-and-audio-answers-from-respondents",
+          "title": "Collect video and audio answers from respondents – Help Center",
+          "domain": "help.typeform.com"
+        },
+        {
+          "url": "https://app.videoask.com/feature/video-form",
+          "title": "Get Richer Answers with Video Surveys | VideoAsk by Typeform | VideoAsk",
+          "domain": "app.videoask.com"
+        }
+      ],
+      "position": 1,
+      "question": "Which form builder would you recommend for collecting video and audio responses?",
+      "mentioned": true,
+      "providers": [],
+      "durationMs": 9829,
+      "providerDomains": [
+        "help.typeform.com"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "The right choice depends on what you're collecting. Most of the sources below are vendor sites or vendor-run comparison posts, so treat their claims with some caution.\n\n**VideoAsk (by Typeform)** is a good fit for interviews, coaching, and customer conversations. You ask on video, and people answer by video, audio or text. The free plan gives 20 minutes of video or audio a month and 3 steps per VideoAsk.\n\n**Youform** is probably the best free option if you want a general form builder with recording built in. Free includes 25 video and audio responses per organization each month, shared across all forms, and text responses stay unlimited under fair use. Pro and Business remove that cap.\n\n**Typeform** works if you already use it, but it's expensive for this purpose. Video and audio answers are only on its Growth and Talent plans. Answers are limited to 2 minutes, and audio has to be switched on for each question.\n\n**Other options to consider:**\n- **Clipform** is video-first. Respondents record video or audio in their browser, and every response is automatically transcribed using Whisper.\n- **RecRam** is aimed at analysis. Every video and voice answer is transcribed, summarized and labelled by sentiment. It has no free-forever plan, but it offers a 28-day free trial with no credit card.\n- **AidaForm** is cheaper. It lets respondents record audio or video directly in the form. Paid plans start at $15/mo.\n- **RapidoForm** adds audio and video question types to a general builder. It also supports screen recording and live coding assessments.\n\n**My recommendation:**\n- **Start with Youform** for a typical form with optional video or audio answers. It has a free tier, and respondents can choose video, audio or text.\n- **Choose VideoAsk** if you want to ask the questions on video too, for example in interviews or sales and support conversations.\n- **Choose RecRam or Clipform** if you'll collect a lot of recordings and need transcripts or AI summaries to review them.\n\nWhich of these fits your case: testimonials, job applications, research interviews, or something else? And roughly how many responses do you expect? Those two answers would change which free-tier limits matter, so I can narrow this down further.",
+      "cited": false,
+      "model": "anthropic/claude-sonnet-5.5",
+      "engine": "claude",
+      "status": "ok",
+      "costUsd": 0.04845,
+      "sources": [
+        {
+          "url": "https://sendmyvoice.com/blog/best-voice-form-tools",
+          "title": "Best Voice Form Tools in 2026: 9 Options Compared",
+          "domain": "sendmyvoice.com"
+        },
+        {
+          "url": "https://youform.com/videoask-alternative/",
+          "title": "VideoAsk Alternative for Video & Audio Answers",
+          "domain": "youform.com"
+        },
+        {
+          "url": "https://youform.com/",
+          "title": "Youform",
+          "domain": "youform.com"
+        },
+        {
+          "url": "https://www.clipform.io/blog/introducing-clipform/",
+          "title": "Introducing Clipform: Video-First Forms - Clipform",
+          "domain": "clipform.io"
+        },
+        {
+          "url": "https://recram.com/products/video-forms",
+          "title": "Video Form Builder: Get AI-Analyzed Video Answers",
+          "domain": "recram.com"
+        },
+        {
+          "url": "https://forms.app/en/blog/best-form-builders",
+          "title": "Best form builders for 2026: We tested the top 20+ (pros, cons)",
+          "domain": "forms.app"
+        },
+        {
+          "url": "https://www.rapidoform.com/guides/best-online-form-builder-comparison-2026",
+          "title": "Best Online Form Builder 2026: Complete Comparison (8 Platforms Tested)",
+          "domain": "rapidoform.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend for collecting video and audio responses?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Youform",
+          "name": "Youform",
+          "domain": "youform.com"
+        },
+        {
+          "key": "Clipform",
+          "name": "Clipform",
+          "domain": "clipform.io"
+        },
+        {
+          "key": "RecRam",
+          "name": "RecRam",
+          "domain": "recram.com"
+        },
+        {
+          "key": "AidaForm",
+          "name": "AidaForm"
+        },
+        {
+          "key": "RapidoForm",
+          "name": "RapidoForm",
+          "domain": "rapidoform.com"
+        }
+      ],
+      "durationMs": 8636,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "When recommending a form builder for collecting **video and audio responses**, the best choice depends on whether you want a dedicated *interactive video messaging tool* or a *traditional form builder* that simply has strong native media recording capabilities. \n\nThe top recommendations categorized by use case include:\n\n---\n\n### 1. Best Overall for Conversational Video/Audio: **VideoAsk (by Typeform)**\nIf your primary goal is to have a face-to-face, asynchronous conversation—such as conducting remote interviews, user research, or high-touch client intake—**VideoAsk** is the gold standard.\n* **How it works:** You record yourself asking questions via video. Respondents can then reply directly via video, audio, or text. You can even set up conditional logic branches so that the next question changes based on what they said.\n* **Standout features:** Automatic speech-to-text transcription (making it easy to search through or skim answers without watching every video), clean UI, and deep integration with the Typeform ecosystem.\n* **Best for:** Video testimonials, recruiter screening, coaching intake, and qualitative research.\n\n### 2. Best Traditional Form Builder with Native Media Recording: **Typeform**\nIf you want a standard, beautiful, multi-question survey layout but need respondents to be able to record video or audio answers seamlessly within the flow of the form, Typeform natively supports this.\n* **How it works:** You can add a \"Video and Audio\" content block to your form. Respondents are given a direct prompt to record themselves via their webcam/mic or upload a pre-recorded file. \n* **Standout features:** Automatic transcripts generated for media answers, sleek conversational interface, and options to toggle between video, audio, or text fallback answers.\n* **Best for:** Customer feedback surveys, applications, or feedback forms where you want mostly traditional fields (text, multiple choice) coupled with a few deep-dive video/audio questions.\n\n### 3. Best Budget-Friendly / File-Upload Option: **Tally.so**\nIf you are looking for a completely free or heavily cost-effective way to collect media files without hitting strict response paywalls, Tally is an exceptional alternative.\n* **How it works:** Tally features file-upload blocks that accept video and audio files. While it doesn't have a direct \"in-browser live webcam recorder\" built natively into its blocks quite like Typeform or VideoAsk, respondents can easily upload pre-recorded audio/video clips straight from their phone or computer.\n* **Standout features:** Generous free tier with unlimited forms and submissions, a Notion-style clean editor, and advanced conditional logic for free.\n* **Best for:** Users on a tight budget who don’t mind if respondents upload a file rather than record live inside the browser interface.\n\n### 4. Best for Research & AI Analysis: **Voiceform**\nIf you are running user research, product feedback, or market studies and need to scale up qualitative analysis, **Voiceform** is built specifically for this workflow.\n* **How it works:** It allows you to build full surveys incorporating voice, video, and text responses alongside traditional matrix scales and multiple-choice questions.\n* **Standout features:** AI-driven follow-up questions that dynamically probe deeper based on what the respondent says, plus automated sentiment analysis and translation.\n* **Best for:** UX researchers, product teams, and customer experience professionals.\n\n---\n\n### Summary Recommendation:\n* Choose **VideoAsk** if video is the *primary* medium of your form and you want a dynamic, face-to-face conversational flow.\n* Choose **Typeform** if you want a polished survey builder that features native live-recording and auto-transcription alongside standard questions.\n* Choose **Tally** if you want to keep costs at $0 and are fine with users uploading video/audio files.",
+      "cited": true,
+      "model": "google/gemini-3.5-flash-lite",
+      "engine": "gemini",
+      "status": "ok",
+      "costUsd": 0.030483,
+      "sources": [
+        {
+          "url": "https://sendmyvoice.com/blog/best-voice-form-tools",
+          "title": null,
+          "domain": "sendmyvoice.com"
+        },
+        {
+          "url": "https://www.zigpoll.com/content/typeform-vs-fillout-vs-tally-data-collection-tool-wins",
+          "title": null,
+          "domain": "zigpoll.com"
+        },
+        {
+          "url": "https://help.typeform.com/hc/en-us/articles/27965524569108-Collect-video-and-audio-answers-from-respondents",
+          "title": "typeform.com",
+          "domain": "help.typeform.com"
+        },
+        {
+          "url": "https://tally.so/",
+          "title": null,
+          "domain": "tally.so"
+        },
+        {
+          "url": "https://formbricks.com/blog/typeform-vs-tally",
+          "title": null,
+          "domain": "formbricks.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend for collecting video and audio responses?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Tally",
+          "name": "Tally",
+          "domain": "tally.so"
+        },
+        {
+          "key": "Voiceform",
+          "name": "Voiceform"
+        }
+      ],
+      "durationMs": 5225,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "I’d recommend **Youform** for most use cases. It supports native **video and audio recording**, uploads of prerecorded files, typed alternatives, downloadable responses, and transcripts; its recording block is available on every plan, with the free plan allowing **25 video/audio responses per month**.[4]\n\n| Form builder | Best for | Key considerations |\n|---|---|---|\n| **Youform** | Best overall and easy setup | Records or uploads video/audio; supports files up to **500 MB** and recordings up to **5 minutes**; includes transcripts when speech is detected.[4] |\n| **Typeform** | Highly polished surveys and interviews | Excellent respondent experience, transcripts, downloads, API/webhook support, and 500 MB uploads—but video/audio answers require eligible paid plans and are limited to **2 minutes per answer**.[2] |\n| **Jotform** | Complex forms and mobile workflows | Strong general-purpose form builder; audio recording is available through its Voice Recorder widget, while video is handled through file upload/camera capture. Audio recording can be limited to 3 minutes, and video uploads can reach 1 GB depending on plan/storage.[14] |\n| **Zoho Forms** | Businesses already using Zoho | Supports live audio/video recording and uploads, but the default file-size limit is **20 MB**; larger files require Premium or Zoho One Enterprise with WorkDrive.[9] |\n\n**Choose Youform if** you want a straightforward form with questions such as “Introduce yourself,” “Tell us about your experience,” or “Send a video testimonial.” Its five-minute limit is generous for most feedback, applications, and interview responses.[4]\n\n**Choose Typeform instead** if presentation quality and a polished conversational survey experience matter more than cost or recording length. It also provides automatic transcripts and lets respondents choose video, audio, or text where enabled.[2]\n\n**Choose Jotform** if you need extensive integrations, conditional logic, payments, signatures, or other conventional form features alongside media collection. Its video workflow is less purpose-built than Youform’s because video is primarily collected through a file-upload field.[14]\n\nOne caveat: browser-based recording requires respondents to grant camera and microphone permissions; for unreliable devices or browsers, Youform provides a file-upload alternative.[4]",
+      "cited": true,
+      "model": "perplexity/sonar-pro-search",
+      "engine": "perplexity",
+      "status": "ok",
+      "costUsd": 0.02528,
+      "sources": [
+        {
+          "url": "https://wordpress.org/plugins/easy-form-builder/",
+          "index": 1,
+          "title": "Easy Form Builder by WhiteStudio – Drag & Drop ...",
+          "domain": "wordpress.org"
+        },
+        {
+          "url": "https://help.typeform.com/hc/en-us/articles/27965524569108-Collect-video-and-audio-answers-from-respondents",
+          "index": 2,
+          "title": "Collect video and audio answers from respondents",
+          "domain": "help.typeform.com"
+        },
+        {
+          "url": "https://sendmyvoice.com/blog/best-voice-form-tools",
+          "index": 3,
+          "title": "Best Voice Form Tools in 2026",
+          "domain": "sendmyvoice.com"
+        },
+        {
+          "url": "https://help.youform.com/collect-video-and-audio-answers-njjag",
+          "index": 4,
+          "title": "Collect video and audio answers | Youform Help Center",
+          "domain": "help.youform.com"
+        },
+        {
+          "url": "https://youform.com/online-form-builder/",
+          "index": 5,
+          "title": "Free Online Form Builder — Unlimited Forms & Submissions ...",
+          "domain": "youform.com"
+        },
+        {
+          "url": "https://youform.com/blog/collect-video-responses/",
+          "index": 6,
+          "title": "How to collect video and audio responses in a form | Youform",
+          "domain": "youform.com"
+        },
+        {
+          "url": "https://godam.io/features/form-recorder/",
+          "index": 7,
+          "title": "GoDAM Forms Recorder",
+          "domain": "godam.io"
+        },
+        {
+          "url": "https://www.rapidoform.com/",
+          "index": 8,
+          "title": "AI Form Builder with Audio & Video Questions | RapidoForm",
+          "domain": "rapidoform.com"
+        },
+        {
+          "url": "https://help.zoho.com/portal/en/kb/forms/field-types/form-fields/uploads/articles/audio-video-upload",
+          "index": 9,
+          "title": "Audio/Video Upload",
+          "domain": "help.zoho.com"
+        },
+        {
+          "url": "https://toolskeptic.com/videoask-alternatives",
+          "index": 10,
+          "title": "6 Best VideoAsk Alternatives in 2026 (For Screening ...",
+          "domain": "toolskeptic.com"
+        },
+        {
+          "url": "https://recram.com/",
+          "index": 11,
+          "title": "RecRam: Video Forms, AI Transcripts & Async Video Platform",
+          "domain": "recram.com"
+        },
+        {
+          "url": "https://en-gb.wordpress.org/plugins/helpgent/",
+          "index": 12,
+          "title": "Helpgent – A better way to connect with your audiences",
+          "domain": "en-gb.wordpress.org"
+        },
+        {
+          "url": "https://youform.com/features/",
+          "index": 13,
+          "title": "Youform Features — Forms, Landing Pages, and More",
+          "domain": "youform.com"
+        },
+        {
+          "url": "https://www.jotform.com/help/576-how-to-record-audio-and-video-on-mobile-forms/",
+          "index": 14,
+          "title": "Sign Up for Free",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://aidaform.com/templates/video-audio-forms/",
+          "index": 15,
+          "title": "Online Forms to Collect Video and Audio Answers | Templates",
+          "domain": "aidaform.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend for collecting video and audio responses?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Youform",
+          "name": "Youform",
+          "domain": "youform.com"
+        },
+        {
+          "key": "Jotform",
+          "name": "Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "key": "Zoho Forms",
+          "name": "Zoho Forms"
+        }
+      ],
+      "durationMs": 26682,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "**I’d start with Typeform** for a public-facing survey or lead-capture form: its conversational, one-question-at-a-time format is designed to feel less daunting, and it has completion/drop-off analytics. ([zapier.com](https://zapier.com/blog/best-online-form-builder-software/?msockid=266113dc0a4d6dfd177e05400ba36cd4&utm_source=openai))\n\nOne caveat: a form builder can help people **finish once they start**, but it won’t necessarily get more people to open the form. Keep it short, ask only what you need, and test it with your audience. Typeform’s own data suggests shorter forms tend to have higher completion, though that’s the company’s analysis—not a guarantee for your form. ([typeform.com](https://www.typeform.com/blog/email-signup-form-statistics-for-2026?utm_source=openai))\n\nIf budget matters more than polish, **Tally** is a good lower-cost alternative. ([jotform.com](https://www.jotform.com/blog/tally-vs-typeform/?utm_source=openai))",
+      "cited": true,
+      "model": "openai/gpt-6-luna",
+      "engine": "chatgpt",
+      "status": "ok",
+      "costUsd": 0.021866,
+      "sources": [
+        {
+          "url": "https://zapier.com/blog/best-online-form-builder-software/?msockid=266113dc0a4d6dfd177e05400ba36cd4",
+          "title": "The 11 best online form builder apps in 2026 | Zapier",
+          "domain": "zapier.com"
+        },
+        {
+          "url": "https://www.typeform.com/blog/email-signup-form-statistics-for-2026",
+          "title": "Email Signup Form Statistics for 2026",
+          "domain": "typeform.com"
+        },
+        {
+          "url": "https://www.jotform.com/blog/tally-vs-typeform/",
+          "title": "Tally vs Typeform (2026): Which form builder is better? | Jotform Blog",
+          "domain": "jotform.com"
+        }
+      ],
+      "position": 2,
+      "question": "Which form builder would you recommend for a high response rate?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Tally",
+          "name": "Tally"
+        }
+      ],
+      "durationMs": 12103,
+      "providerDomains": [
+        "zapier.com",
+        "typeform.com",
+        "jotform.com"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "**I'd recommend Typeform if response or completion rate is your main goal.** Tally is the best alternative if you're on a tight budget or expect high volume.\n\n**Why Typeform:**\n- Its format shows one question at a time, which outperformed grid-based layouts in involve.me's testing.\n- Another review says completion rates are typically 30-50% higher than traditional forms. That figure comes from a vendor-comparison site, not a controlled study, so treat it as a rough guide.\n- Several roundups reach the same conclusion. One calls it still the gold standard for completion rates and respondent experience.\n\n**Drawbacks:**\n- It costs more, with paid plans starting around $28/mo.\n- Its response caps are strict. One review notes that Typeform's response limits are enforced hard. A campaign that goes viral could therefore close your form.\n\n**Alternatives:**\n- **Tally:** It's the safer pick for high-traffic campaigns because its free plan has no response cap. It's also clean and fast. However, it's less polished as a conversational experience.\n- **Fillout:** It's good if you need native CRM or database integrations. Its free plan includes 1,000 responses a month with unlimited forms.\n- **Jotform:** It's the pick for compliance needs, such as HIPAA or SOC 2, or for complex workflows.\n- **Google Forms:** It's fine for internal surveys, where people will respond anyway. It's free and has little friction.\n\n**The tool matters less than the form design.** These choices usually affect response rates more than the platform does:\n- Keep the form short and ask only what you need.\n- Make sure it works well on mobile.\n- Use conditional logic so people skip irrelevant questions.\n- Put easy questions first.\n- Tell people how long it will take.\n\nIf you tell me what you're collecting (survey, lead gen, feedback), your expected volume and your budget, I can narrow it to one pick.",
+      "cited": false,
+      "model": "anthropic/claude-sonnet-5.5",
+      "engine": "claude",
+      "status": "ok",
+      "costUsd": 0.047278,
+      "sources": [
+        {
+          "url": "https://www.involve.me/blog/best-online-form-builders",
+          "title": "Best Online Form Builders in 2026 (Tested and Compared)",
+          "domain": "involve.me"
+        },
+        {
+          "url": "https://www.aimadefor.com/blog/best-form-builders-2026/",
+          "title": "Best Online Form Builders for Businesses (2026)",
+          "domain": "aimadefor.com"
+        },
+        {
+          "url": "https://toolradar.com/guides/best-ai-form-builders",
+          "title": "Best AI Form Builders in 2026 (Tested & Ranked)",
+          "domain": "toolradar.com"
+        },
+        {
+          "url": "https://dupple.com/learn/best-form-builders",
+          "title": "The 8 Best Form Builders in 2026 (Tested and Compared)",
+          "domain": "dupple.com"
+        },
+        {
+          "url": "https://hackceleration.com/labs/best/form-builders-marketing-teams",
+          "title": "Best Form Builders for Marketing Teams 2026: Top 5 Ranked",
+          "domain": "hackceleration.com"
+        },
+        {
+          "url": "https://hackceleration.com/labs/best/form-builders",
+          "title": "Best Form Builder Software 2026: Top 5 Tested & Ranked",
+          "domain": "hackceleration.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend for a high response rate?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Tally",
+          "name": "Tally"
+        },
+        {
+          "key": "Fillout",
+          "name": "Fillout"
+        },
+        {
+          "key": "Jotform",
+          "name": "Jotform"
+        },
+        {
+          "key": "Google Forms",
+          "name": "Google Forms"
+        }
+      ],
+      "durationMs": 9358,
+      "providerDomains": [
+        "involve.me"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "When looking for a form builder specifically designed to maximize your response and completion rates, **Typeform** is widely considered the gold standard. \n\nHowever, the \"best\" choice depends on your specific use case, budget, and traffic volume. Several top recommendations stand out based on what drives high response rates:\n\n### 1. Best Overall for High Completion Rates: **Typeform**\n* **Why it works:** Typeform popularized the **\"one-question-at-a-time\" conversational format**. By hiding a long list of questions and presenting them sequentially, it dramatically reduces cognitive load and form fatigue. \n* **Best for:** Lead generation, marketing landing pages, customer feedback, and NPS surveys.\n* **The Catch:** It is expensive compared to competitors, and its lower-tier plans have strict monthly response limits. If you run a high-traffic ad campaign, you risk hitting your cap mid-month.\n\n### 2. Best Alternative with Conversational UX (Without the Strict Limits): **Paperform** or **Tally** (with multi-step layouts)\n* **Paperform:** Instead of a traditional form, Paperform lets you build forms that look like beautifully formatted landing pages. This editorial, page-like approach feels less like an interrogation and often drives higher engagement for creative brands, applications, and intake flows.\n* **Tally:** While Tally uses a Notion-style \"doc\" builder, it allows you to easily break forms into multiple pages or steps. Multi-step forms almost always outperform long, single-page static forms. Furthermore, Tally offers advanced features (like conditional logic and calculator fields) for free with unlimited responses.\n\n### 3. Best for B2B Lead Gen & Smart Routing: **Orbit AI** (or specialized AI form tools)\n* **Why it works:** Modern high-response strategies lean toward reducing friction entirely. AI-powered form builders use dynamic questioning—meaning the form adapts its next questions in real-time based on what the user just typed, keeping the interaction hyper-relevant and snappy, which drastically cuts down drop-offs.\n\n---\n\n### Key Strategy Tips to Maximize Your Response Rate:\nRegardless of which tool you choose, software alone won't fix a poorly structured form. To get the highest possible response rate:\n1. **Use Multi-Step/Conversational Layouts:** Never dump 20 questions onto a single page. Breaking them up makes the form feel shorter and faster to complete.\n2. **Leverage Conditional Logic:** Only show questions that are actually relevant to the user based on their previous answers. Don't make a B2B lead answer enterprise-level questions if they are a freelancer.\n3. **Minimize Friction Early:** Put low-friction, easy questions (or multiple-choice buttons instead of open text fields) at the very beginning. Save heavier asks (like phone numbers or budget details) for later in the flow.",
+      "cited": false,
+      "model": "google/gemini-3.5-flash-lite",
+      "engine": "gemini",
+      "status": "ok",
+      "costUsd": 0.029928,
+      "sources": [
+        {
+          "url": "https://www.smartsurvey.com/blog/top-8-alternatives-to-typeform-better-cheaper-and-more-flexible",
+          "title": null,
+          "domain": "smartsurvey.com"
+        },
+        {
+          "url": "https://hackceleration.com/labs/best/form-builders-marketing-teams",
+          "title": null,
+          "domain": "hackceleration.com"
+        },
+        {
+          "url": "https://www.formiqa.app/best-form-builders",
+          "title": null,
+          "domain": "formiqa.app"
+        },
+        {
+          "url": "https://antforms.com/blog/typeform-alternative/",
+          "title": null,
+          "domain": "antforms.com"
+        },
+        {
+          "url": "https://orbitforms.ai/blog/top-rated-form-platforms",
+          "title": null,
+          "domain": "orbitforms.ai"
+        },
+        {
+          "url": "https://zapier.com/blog/best-online-form-builder-software/",
+          "title": null,
+          "domain": "zapier.com"
+        },
+        {
+          "url": "https://tally.so/help/best-alternatives-to-typeform",
+          "title": null,
+          "domain": "tally.so"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend for a high response rate?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Paperform",
+          "name": "Paperform"
+        },
+        {
+          "key": "Tally",
+          "name": "Tally",
+          "domain": "tally.so"
+        },
+        {
+          "key": "Orbit AI",
+          "name": "Orbit AI",
+          "domain": "orbitforms.ai"
+        }
+      ],
+      "durationMs": 4423,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "For the **highest response rate**, I’d recommend **Typeform**—especially for customer-facing surveys, lead-generation forms, applications, and other forms where presentation and completion matter more than minimizing cost. Its one-question-at-a-time interface, polished design, branching logic, and mobile-friendly experience are consistently associated with lower perceived friction and higher completion than traditional, all-at-once forms.[3][8]\n\n### Choose based on your situation\n\n| Priority | Recommendation | Why |\n|---|---|---|\n| Maximum completion and polished experience | **Typeform** | Conversational, one-question-at-a-time design; strong branding and engagement |\n| Best value for lead capture | **Fillout** | Multi-step forms, conditional logic, and CRM integrations at a lower cost[4] |\n| Broad business functionality | **Jotform** | Strong templates, integrations, payments, workflows, and application forms[5] |\n| Free and simple | **Google Forms** | Easy to deploy and unlimited at no cost, but its basic interface may produce more drop-off on public-facing forms[3] |\n| Free, polished alternative | **Tally** | Cleaner design and generous free usage, though generally less conversion-focused than Typeform[3] |\n\nA reported comparison found substantially higher average completion for Typeform than for Google Forms, although these figures are not a controlled, independent benchmark and should be treated as directional rather than guaranteed.[1] Form design, audience motivation, question length, incentives, traffic source, and mobile optimization usually influence response rate as much as the platform itself.\n\nTo maximize responses regardless of builder:\n\n- Keep the form short and ask only essential questions.\n- Use **conditional logic** to hide irrelevant questions.\n- Split longer forms into clear steps.\n- Put easy questions first.\n- Make the form fast and usable on mobile.\n- Explain why sensitive information is needed.\n- Test the form with your actual audience and compare completion rates.\n\n**My practical recommendation:** start with **Typeform** if the form is a high-value public touchpoint and you can afford its response limits. Choose **Fillout** if you need similar conversion-oriented features with more flexibility and better value at scale.",
+      "cited": false,
+      "model": "perplexity/sonar-pro-search",
+      "engine": "perplexity",
+      "status": "ok",
+      "costUsd": 0.02474,
+      "sources": [
+        {
+          "url": "https://www.digitaleconomicshub.com/reviews/typeform/",
+          "index": 1,
+          "title": "Typeform Review (2026): Is the $25/Mo Form Builder Worth It Over Google Forms?",
+          "domain": "digitaleconomicshub.com"
+        },
+        {
+          "url": "https://useorbitcrm.ai/blog/top-form-builders-for-conversion-rate",
+          "index": 2,
+          "title": "Top Form Builders For Conversion Rate Optimization",
+          "domain": "useorbitcrm.ai"
+        },
+        {
+          "url": "https://www.purist.online/pages/blog/typeform-vs-jotform-vs-google-forms-vs-tally-2026",
+          "index": 3,
+          "title": "Typeform vs Jotform vs Google Forms vs Tally 2026 | PURIST",
+          "domain": "purist.online"
+        },
+        {
+          "url": "https://fabric.so/comparison/best-form-builder-for-lead-gen",
+          "index": 4,
+          "title": "Best form builder for lead generation | Fabric – The workspace that thinks with you",
+          "domain": "fabric.so"
+        },
+        {
+          "url": "https://www.wplegible.com/blog/best-form-builder/",
+          "index": 5,
+          "title": "Best Form Builder in 2026: 9 Tools Compared",
+          "domain": "wplegible.com"
+        },
+        {
+          "url": "https://www.thegrowthelements.com/p/top-5-form-builders-2026",
+          "index": 6,
+          "title": "Top 5 Form Builders for Marketers in 2026: Features, Pricing & Use ...",
+          "domain": "thegrowthelements.com"
+        },
+        {
+          "url": "https://zapier.com/blog/best-online-form-builder-software/",
+          "index": 7,
+          "title": "The 11 best online form builder apps in 2026 - Zapier",
+          "domain": "zapier.com"
+        },
+        {
+          "url": "https://www.fullfabric.com/articles/top-online-form-builders-2026",
+          "index": 8,
+          "title": "Top 15 Online Form Builders for 2026",
+          "domain": "fullfabric.com"
+        },
+        {
+          "url": "https://www.guideflow.com/blog/online-form-builder-software",
+          "index": 9,
+          "title": "21 best online form builder software in 2026: 21 tools compared",
+          "domain": "guideflow.com"
+        },
+        {
+          "url": "https://typebot.com/blog/lead-generation-form-builder",
+          "index": 10,
+          "title": "Lead Generation Form Builder: 8 Best Tools for Higher Conversions (2026)",
+          "domain": "typebot.com"
+        },
+        {
+          "url": "https://bestformbuilders.net/",
+          "index": 11,
+          "title": "10 Best Form Builders in 2026 — Tested & Ranked",
+          "domain": "bestformbuilders.net"
+        },
+        {
+          "url": "https://www.zuko.io/blog/best-online-form-building-tools",
+          "index": 12,
+          "title": "The Best Online Form Building Tools - 2026",
+          "domain": "zuko.io"
+        },
+        {
+          "url": "https://toolsrated.vercel.app/reviews/best-form-builders",
+          "index": 13,
+          "title": "ToolsRated — Honest Reviews of the Best Business Tools",
+          "domain": "toolsrated.vercel.app"
+        },
+        {
+          "url": "https://forms.app/en/blog/best-ai-form-builders",
+          "index": 14,
+          "title": "Top 16 AI form builders for conversion (vetted & tested)",
+          "domain": "forms.app"
+        },
+        {
+          "url": "https://framekit.ai/blog/best-form-builders-for-creatives-2026",
+          "index": 15,
+          "title": "The 9 Best Form Builders for Creatives in 2026",
+          "domain": "framekit.ai"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend for a high response rate?",
+      "mentioned": true,
+      "providers": [
+        {
+          "key": "Fillout",
+          "name": "Fillout"
+        },
+        {
+          "key": "Jotform",
+          "name": "Jotform"
+        },
+        {
+          "key": "Google Forms",
+          "name": "Google Forms"
+        },
+        {
+          "key": "Tally",
+          "name": "Tally"
+        }
+      ],
+      "durationMs": 6469,
+      "providerDomains": []
+    }
+  ],
+  "costUsd": 0.485929,
+  "summary": {
+    "overall": {
+      "cited": {
+        "ci95": [
+          0.14164643852115433,
+          0.5559564417067375
+        ],
+        "hits": 5,
+        "share": 0.3125,
+        "total": 16
+      },
+      "mentioned": {
+        "ci95": [
+          0.6397717272780264,
+          0.9650225122661896
+        ],
+        "hits": 14,
+        "share": 0.875,
+        "total": 16
+      }
+    },
+    "sources": [
+      {
+        "key": "jotform.com",
+        "count": 5
+      },
+      {
+        "key": "typeform.com",
+        "count": 5
+      },
+      {
+        "key": "zapier.com",
+        "count": 5
+      },
+      {
+        "key": "fillout.com",
+        "count": 4
+      },
+      {
+        "key": "involve.me",
+        "count": 4
+      },
+      {
+        "key": "tally.so",
+        "count": 4
+      },
+      {
+        "key": "abcsubmit.com",
+        "count": 3
+      },
+      {
+        "key": "forms.app",
+        "count": 3
+      },
+      {
+        "key": "onrec.com",
+        "count": 3
+      },
+      {
+        "key": "sendmyvoice.com",
+        "count": 3
+      },
+      {
+        "key": "useorbitcrm.ai",
+        "count": 3
+      },
+      {
+        "key": "g2.com",
+        "count": 2
+      },
+      {
+        "key": "guideflow.com",
+        "count": 2
+      },
+      {
+        "key": "hackceleration.com",
+        "count": 2
+      },
+      {
+        "key": "orbitforms.ai",
+        "count": 2
+      },
+      {
+        "key": "perspective.co",
+        "count": 2
+      },
+      {
+        "key": "purist.online",
+        "count": 2
+      },
+      {
+        "key": "rapidoform.com",
+        "count": 2
+      },
+      {
+        "key": "recram.com",
+        "count": 2
+      },
+      {
+        "key": "wplegible.com",
+        "count": 2
+      },
+      {
+        "key": "youform.com",
+        "count": 2
+      },
+      {
+        "key": "zuko.io",
+        "count": 2
+      },
+      {
+        "key": "aidaform.com",
+        "count": 1
+      },
+      {
+        "key": "aijourn.com",
+        "count": 1
+      },
+      {
+        "key": "aimadefor.com",
+        "count": 1
+      },
+      {
+        "key": "antforms.com",
+        "count": 1
+      },
+      {
+        "key": "appterly.com",
+        "count": 1
+      },
+      {
+        "key": "bestformbuilders.net",
+        "count": 1
+      },
+      {
+        "key": "bit-flows.com",
+        "count": 1
+      },
+      {
+        "key": "clickup.com",
+        "count": 1
+      },
+      {
+        "key": "clipform.io",
+        "count": 1
+      },
+      {
+        "key": "diamondforms.net",
+        "count": 1
+      },
+      {
+        "key": "digitaleconomicshub.com",
+        "count": 1
+      },
+      {
+        "key": "dupple.com",
+        "count": 1
+      },
+      {
+        "key": "ecommerceparadise.com",
+        "count": 1
+      },
+      {
+        "key": "emailtooltester.com",
+        "count": 1
+      },
+      {
+        "key": "fabric.so",
+        "count": 1
+      },
+      {
+        "key": "formbricks.com",
+        "count": 1
+      },
+      {
+        "key": "formiqa.app",
+        "count": 1
+      },
+      {
+        "key": "forms.expert",
+        "count": 1
+      },
+      {
+        "key": "framekit.ai",
+        "count": 1
+      },
+      {
+        "key": "fullfabric.com",
+        "count": 1
+      },
+      {
+        "key": "godam.io",
+        "count": 1
+      },
+      {
+        "key": "google.com",
+        "count": 1
+      },
+      {
+        "key": "heyflow.com",
+        "count": 1
+      },
+      {
+        "key": "highcharts.com",
+        "count": 1
+      },
+      {
+        "key": "iplocation.net",
+        "count": 1
+      },
+      {
+        "key": "itechguides.com",
+        "count": 1
+      },
+      {
+        "key": "laratranslate.com",
+        "count": 1
+      },
+      {
+        "key": "makeforms.io",
+        "count": 1
+      }
+    ],
+    "perEngine": [
+      {
+        "cited": {
+          "ci95": [
+            0.30064184250845644,
+            0.9544127392056012
+          ],
+          "hits": 3,
+          "share": 0.75,
+          "total": 4
+        },
+        "label": "ChatGPT (GPT-6 Luna)",
+        "engine": "chatgpt",
+        "mentioned": {
+          "ci95": [
+            0.30064184250845644,
+            0.9544127392056012
+          ],
+          "hits": 3,
+          "share": 0.75,
+          "total": 4
+        },
+        "medianPosition": 2
+      },
+      {
+        "cited": {
+          "ci95": [
+            0,
+            0.48989083657188465
+          ],
+          "hits": 0,
+          "share": 0,
+          "total": 4
+        },
+        "label": "Claude (Sonnet 5.5)",
+        "engine": "claude",
+        "mentioned": {
+          "ci95": [
+            0.30064184250845644,
+            0.9544127392056012
+          ],
+          "hits": 3,
+          "share": 0.75,
+          "total": 4
+        },
+        "medianPosition": null
+      },
+      {
+        "cited": {
+          "ci95": [
+            0.04558726079439873,
+            0.6993581574915435
+          ],
+          "hits": 1,
+          "share": 0.25,
+          "total": 4
+        },
+        "label": "Gemini (3.5 Flash-Lite)",
+        "engine": "gemini",
+        "mentioned": {
+          "ci95": [
+            0.5101091634281154,
+            1
+          ],
+          "hits": 4,
+          "share": 1,
+          "total": 4
+        },
+        "medianPosition": null
+      },
+      {
+        "cited": {
+          "ci95": [
+            0.04558726079439873,
+            0.6993581574915435
+          ],
+          "hits": 1,
+          "share": 0.25,
+          "total": 4
+        },
+        "label": "Perplexity (Sonar Pro Search)",
+        "engine": "perplexity",
+        "mentioned": {
+          "ci95": [
+            0.5101091634281154,
+            1
+          ],
+          "hits": 4,
+          "share": 1,
+          "total": 4
+        },
+        "medianPosition": null
+      }
+    ],
+    "competitors": [
+      {
+        "key": "Jotform",
+        "count": 11,
+        "domain": "jotform.com"
+      },
+      {
+        "key": "Tally",
+        "count": 9,
+        "domain": "tally.so"
+      },
+      {
+        "key": "Fillout",
+        "count": 8,
+        "domain": "fillout.com"
+      },
+      {
+        "key": "Google Forms",
+        "count": 6
+      },
+      {
+        "key": "Microsoft Forms + Power Automate",
+        "count": 5
+      },
+      {
+        "key": "Formstack",
+        "count": 4
+      },
+      {
+        "key": "Cognito Forms",
+        "count": 3
+      },
+      {
+        "key": "FormAssembly",
+        "count": 3
+      },
+      {
+        "key": "Zoho Forms",
+        "count": 3
+      },
+      {
+        "key": "Paperform",
+        "count": 2
+      },
+      {
+        "key": "Youform",
+        "count": 2,
+        "domain": "youform.com"
+      },
+      {
+        "key": "123FormBuilder",
+        "count": 1
+      },
+      {
+        "key": "AidaForm",
+        "count": 1
+      },
+      {
+        "key": "ClickUp",
+        "count": 1
+      },
+      {
+        "key": "Clipform",
+        "count": 1,
+        "domain": "clipform.io"
+      },
+      {
+        "key": "Laserfiche",
+        "count": 1
+      },
+      {
+        "key": "Nintex",
+        "count": 1
+      },
+      {
+        "key": "Orbit AI",
+        "count": 1,
+        "domain": "orbitforms.ai"
+      },
+      {
+        "key": "RapidoForm",
+        "count": 1,
+        "domain": "rapidoform.com"
+      },
+      {
+        "key": "RecRam",
+        "count": 1,
+        "domain": "recram.com"
+      },
+      {
+        "key": "Voiceform",
+        "count": 1
+      },
+      {
+        "key": "WPForms",
+        "count": 1,
+        "domain": "wpforms.com"
+      },
+      {
+        "key": "Wrike",
+        "count": 1
+      },
+      {
+        "key": "Zapier Forms",
+        "count": 1
+      }
+    ],
+    "competitorMethod": "names"
+  },
+  "startedAt": "2026-12-02T04:31:15.411Z",
+  "finishedAt": "2026-12-02T04:32:22.364Z",
+  "namesCostUsd": 0.004388,
+  "questionsStep": {
+    "city": null,
+    "site": {
+      "title": "Form Builder with AI Automation | Typeform",
+      "contact": {
+        "phone": false,
+        "place": true,
+        "address": true
+      },
+      "blockedBots": [],
+      "defaultTitle": false
+    },
+    "kinds": [
+      "general",
+      "general",
+      "specialty",
+      "specialty"
+    ],
+    "evidence": [
+      "Form Builder with AI Automation",
+      "trigger automated workflows to enrich leads, follow up, and grow revenue",
+      "Get rich answers with video and audio responses",
+      "High Response Rate"
+    ]
+  },
+  "sourceNumbers": "index",
+  "stoppedByBudget": false
+}

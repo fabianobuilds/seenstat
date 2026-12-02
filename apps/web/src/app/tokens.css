@@ -1,0 +1,95 @@
+/*
+  Design tokens: the ONE place for colours, fonts, sizes, radii and spacing.
+  Dark look: Geist and Geist Mono, terminal style. Change values here only; every page
+  and the share image (opengraph-image.tsx reads the --color-* values of this first :root block) follow.
+*/
+:root {
+  /* Colours */
+  --color-bg: #0a0a0a;
+  --color-surface: #111111;
+  --color-fg: #f5f5f4;
+  --color-muted: #a3a3a3;
+  --color-border: #262626;
+  --color-accent: #f5f5f4;
+  --color-accent-fg: #0a0a0a;
+  --color-bar: #f5f5f4;
+  --color-bar-track: #262626;
+  --color-range: #575757;
+  --color-notice-bg: #111111;
+  --color-notice-border: #f5f5f4;
+  --color-error: #ff8a80;
+  --color-focus: #f5f5f4;
+  --color-code-bg: #111111;
+  --color-mark-bg: #f5f5f4;
+  --color-mark-fg: #0a0a0a;
+
+  /* Type: Geist for text, Geist Mono for input, numbers and commands (Fontsource, imported in layout.tsx) */
+  --font-sans: "Geist Variable", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text-xs: 0.8125rem;
+  --text-s: 0.9375rem;
+  --text-m: 1rem;
+  --text-input: 1rem; /* at least 16px, so phones do not zoom into fields */
+  --text-l: 1.1875rem;
+  --text-xl: 1.75rem;
+  --text-2xl: clamp(2.375rem, 6.2vw, 4rem);
+  --text-result: clamp(1.875rem, 5vw, 3rem);
+  --leading-tight: 1.04;
+  --leading: 1.55;
+  --tracking-tight: -0.035em;
+  --weight-regular: 400;
+  --weight-medium: 550;
+  --weight-bold: 700;
+
+  /* Space */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --gutter: 1rem;
+  --card-padding: 1rem;
+
+  /* Shape and size */
+  --radius-s: 4px;
+  --radius-m: 10px;
+  --radius-l: 14px;
+  --border-width: 1px;
+  --focus-width: 2px;
+  --bar-height: 10px;
+  --bar-range-height: 2px;
+  --input-height: 3rem;
+  --content-width: 68rem;
+  --text-width: 42rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 2rem;
+    --card-padding: 1.5rem;
+  }
+}
+
+/* Print: dark text on white paper, thin grey lines. Only colours change; layout rules for print are in globals.css. */
+@media print {
+  :root {
+    --color-bg: #ffffff;
+    --color-surface: #ffffff;
+    --color-fg: #111111;
+    --color-muted: #444444;
+    --color-border: #bbbbbb;
+    --color-accent: #111111;
+    --color-accent-fg: #ffffff;
+    --color-bar: #111111;
+    --color-bar-track: #dddddd;
+    --color-range: #777777;
+    --color-notice-bg: #ffffff;
+    --color-notice-border: #111111;
+    --color-code-bg: #f2f2f2;
+    --color-mark-bg: #e8e8e8;
+    --color-mark-fg: #111111;
+  }
+}

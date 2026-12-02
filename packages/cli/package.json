@@ -1,0 +1,27 @@
+{
+  "name": "seenstat",
+  "version": "0.1.0",
+  "description": "See how often ChatGPT, Claude, Gemini and Perplexity name your company when buyers ask. CLI and MCP server.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "bin": { "seenstat": "dist/index.js" },
+  "files": ["dist"],
+  "engines": { "node": ">=20" },
+  "keywords": ["ai visibility", "geo", "generative engine optimization", "chatgpt", "perplexity", "mcp", "seo"],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@seenstat/core": "0.1.0",
+    "@types/node": "^24.0.0",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

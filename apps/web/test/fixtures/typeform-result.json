@@ -1,0 +1,1936 @@
+{
+  "input": {
+    "runs": 1,
+    "tier": "cheap",
+    "domain": "typeform.com",
+    "country": "US",
+    "engines": [
+      "chatgpt",
+      "claude",
+      "gemini",
+      "perplexity"
+    ],
+    "language": "en",
+    "questions": [
+      "Which online form builder would you recommend for a small business that wants to collect customer information?",
+      "What are the best form tools for running online surveys and questionnaires?",
+      "Which form software would you recommend for a sales team that wants to qualify leads automatically?",
+      "Which form builder would you recommend that adapts its questions to each respondent with AI?"
+    ],
+    "brandTerms": [
+      "Typeform"
+    ]
+  },
+  "answers": [
+    {
+      "run": 1,
+      "text": "**I’d start with Jotform** for a typical small business: it’s flexible enough for customer inquiries, quote requests, intake forms, and website-embedded forms, with integrations to send responses to tools like Excel. Its free plan is limited to **5 forms and 100 submissions a month**, so check the limits before you rely on it. ([jotform.com](https://www.jotform.com/pricing/?utm_source=openai))\n\nIf your needs are very simple and you already use Google, **Google Forms** is a straightforward alternative, with responses viewable in Google Sheets. For a more polished, conversational survey, consider **Typeform**; for a low-cost option, **Tally** offers a free plan with unlimited forms and submissions under its fair-use policy. ([workspace.google.com](https://workspace.google.com/intl/en-US/products/forms/?utm_source=openai))\n\nWhichever you choose, collect only the information you need and include a short privacy notice. If you’ll collect medical or other sensitive information, check the provider’s specific compliance requirements before setting up the form.",
+      "cited": false,
+      "model": "openai/gpt-6-luna",
+      "engine": "chatgpt",
+      "status": "ok",
+      "costUsd": 0.021852,
+      "sources": [
+        {
+          "url": "https://www.jotform.com/pricing/",
+          "index": 1,
+          "title": "Jotform Features and Pricing | Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://workspace.google.com/intl/en-US/products/forms/",
+          "index": 2,
+          "title": "Google Forms: Online Form Builder | Google Workspace",
+          "domain": "workspace.google.com"
+        }
+      ],
+      "position": null,
+      "question": "Which online form builder would you recommend for a small business that wants to collect customer information?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "name": "Google Forms"
+        },
+        {
+          "name": "Tally"
+        }
+      ],
+      "durationMs": 12126,
+      "providerDomains": [
+        "jotform.com"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "**My default pick is Jotform.** It handles the widest range of small-business needs. Which tool is best for you depends on your budget and the tools you already use.\n\n**Recommendations by situation**\n- **General purpose (my default): Jotform.** Jotform suits the widest range of operational forms for a typical small business. It has 200+ integrations, payments, templates, approvals and PDFs. The free plan has limits. Paid plans start around $39/mo.\n- **Tight budget: Tally.** It offers unlimited forms and responses at no cost, and conditional logic works on the free plan.\n- **Already on Google Workspace or Microsoft 365: Google Forms or Microsoft Forms.** Google Forms responses work with Google Sheets and Drive. It isn't the prettiest, but it's free, unlimited and reliable for simple tasks.\n- **Growing volume or database-connected forms: Fillout.** Its 1,000 free responses per month suit businesses that have outgrown Jotform's free cap.\n- **Your site runs on WordPress: WPForms.** One review argues its annual payment costs far less than the monthly subscriptions of Jotform or Typeform.\n- **Polished, branded lead capture: Typeform.** It uses a one-question-at-a-time flow, and paid plans start around $29/mo. It costs more per response than the others.\n\n**Things to check before you commit**\n- **Payments:** Do you need to take payments or deposits? If so, check which gateways are supported on the plan you'd actually buy.\n- **Integrations:** Make sure it connects to your CRM, email tool or spreadsheet.\n- **Submission limits:** Free plans often cap responses, so confirm the cap fits your volume.\n- **Data privacy:** If you collect sensitive customer data, check where it's stored and whether the tool offers the compliance features you need, such as GDPR.\n\nMany \"best of\" lists are written by form-builder vendors, such as forms.app, involve.me and WPForms. Each ranks its own product first, so I weighted the more neutral comparisons more heavily. Most of these tools have free tiers, so you can build the same simple contact form in two or three and see which feels best.\n\nIf you tell me your budget, whether you use WordPress or Google Workspace, and whether you need payments, I can narrow this to one choice.",
+      "cited": false,
+      "model": "anthropic/claude-sonnet-5.5",
+      "engine": "claude",
+      "status": "ok",
+      "costUsd": 0.049644,
+      "sources": [
+        {
+          "url": "https://www.itechguides.com/which-online-form-builder-is-best-for-small-businesses/",
+          "index": 1,
+          "title": "Online Form Builders for Small Businesses: 2026 Guide",
+          "domain": "itechguides.com"
+        },
+        {
+          "url": "https://bestformbuilders.net/best-form-builders-for-small-business/",
+          "index": 2,
+          "title": "6 Best Form Builders for Small Business (2026)",
+          "domain": "bestformbuilders.net"
+        },
+        {
+          "url": "http://onlineformcreators.com/form-creator-for-small-business/",
+          "index": 3,
+          "title": "Best Form Creator for Small Business (2026): 8 Tools Compared",
+          "domain": "onlineformcreators.com"
+        },
+        {
+          "url": "https://forms.app/en/blog/best-form-builders",
+          "index": 4,
+          "title": "Best form builders for 2026: We tested the top 20+ (pros, cons)",
+          "domain": "forms.app"
+        },
+        {
+          "url": "https://wpforms.com/best-online-form-builders/",
+          "index": 5,
+          "title": "16 Best Online Form Builder Software in 2026: My Top Picks",
+          "domain": "wpforms.com"
+        }
+      ],
+      "position": null,
+      "question": "Which online form builder would you recommend for a small business that wants to collect customer information?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Jotform"
+        },
+        {
+          "name": "Tally"
+        },
+        {
+          "name": "Google Forms"
+        },
+        {
+          "name": "Microsoft Forms"
+        },
+        {
+          "name": "Fillout"
+        },
+        {
+          "name": "WPForms",
+          "domain": "wpforms.com"
+        }
+      ],
+      "durationMs": 11297,
+      "providerDomains": [
+        "forms.app",
+        "involve.me"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "For a small business looking to collect customer information, the \"best\" online form builder depends on your specific goals—whether that is keeping costs at zero, maximizing lead conversion through design, or scaling up to handle payment processing and automation. \n\nThe top recommendations for small businesses are categorized below by their strengths:\n\n---\n\n### 1. **Best All-Around for Small Business: Jotform**\nIf you need a form builder that can start simple and grow with your business without hitting a brick wall, **Jotform** is the top choice. \n* **Best for:** Businesses that want a massive library of ready-made templates, payment processing, and advanced workflows.\n* **Why it’s great for customer info:** It features an intuitive drag-and-drop builder that lets you collect contact details, attach files (like client documents), embed e-signatures, and even accept deposits or payments through Stripe or PayPal. \n* **The Catch:** The free tier is limited to a small number of monthly submissions (typically 100), and paid plans can get a bit pricey as you scale.\n\n### 2. **Best Free Option with No Limits: Tally**\nIf you are a startup or small business operating on a strict budget, **Tally** is a game-changer. \n* **Best for:** Clean, minimalist, doc-style forms with generous free features.\n* **Why it’s great for customer info:** Unlike almost every other competitor, Tally’s **free plan offers unlimited forms and unlimited responses**. It also supports conditional logic, file uploads, data calculations, and even allows you to collect payments—features that other platforms lock behind expensive paywalls. It functions similarly to Notion, making embedding forms cleanly into your website very easy.\n* **The Catch:** It lacks some of the hyper-advanced enterprise workflow automations found in tools like Jotform, but for standard customer intake, it covers nearly everything.\n\n### 3. **Best for Lead Generation & Engagement: Typeform**\nIf capturing customer data feels like pulling teeth because your bounce rates are high, look at **Typeform**.\n* **Best for:** Quizzes, interactive surveys, and high-conversion lead capture.\n* **Why it’s great for customer info:** Typeform pioneered the \"one question at a time\" conversational format. It feels much more like a friendly chat than a clinical data sheet, which significantly boosts completion rates—making it ideal for onboarding, customer feedback surveys, or lead qualification quizzes.\n* **The Catch:** Typeform’s free plan is very restrictive (often capped at just 10 responses a month), and removing their branding requires stepping up to expensive paid plans.\n\n### 4. **Best Zero-Cost Basic Option: Google Forms**\nIf you just need a straightforward way to drop a link on social media or your website to gather simple text data, **Google Forms** remains a staple.\n* **Best for:** 100% free, no-frills data collection tied directly to your workflow.\n* **Why it’s great for customer info:** It is completely free with no limits on responses, and every submission flows instantly into a linked Google Sheets spreadsheet, making it easy for small teams to sort and review.\n* **The Catch:** The design customization is heavily limited, meaning you cannot easily make it match high-end branding, and it lacks advanced features like conditional logic routing or native payment collection.\n\n---\n\n### Summary Recommendation: Which should you pick?\n* Choose **Tally** if you want the best balance of advanced features (like logic and payments) and **unlimited submissions for free**.\n* Choose **Jotform** if you want a polished ecosystem with massive template libraries and secure payment/booking integrations.\n* Choose **Typeform** if your primary goal is lead generation and you are willing to pay for a high-end, conversational customer experience.\n* Choose **Google Forms** if you just need something fast, functional, and completely free linked to a spreadsheet.",
+      "cited": false,
+      "model": "google/gemini-3.5-flash-lite",
+      "engine": "gemini",
+      "status": "ok",
+      "costUsd": 0.030775,
+      "sources": [
+        {
+          "url": "https://porsline.com/en/blog/best-software-to-create-forms",
+          "index": 1,
+          "title": null,
+          "domain": "porsline.com"
+        },
+        {
+          "url": "https://ovoform.com/blog/best-online-form-builders-for-small-businesses-2026",
+          "index": 2,
+          "title": null,
+          "domain": "ovoform.com"
+        },
+        {
+          "url": "https://whatayarn.com/blog/best-form-builders-for-small-business",
+          "index": 3,
+          "title": null,
+          "domain": "whatayarn.com"
+        },
+        {
+          "url": "https://zapier.com/blog/best-online-form-builder-software/",
+          "index": 4,
+          "title": null,
+          "domain": "zapier.com"
+        },
+        {
+          "url": "https://tally.so/help/best-free-online-form-builders",
+          "index": 5,
+          "title": null,
+          "domain": "tally.so"
+        },
+        {
+          "url": "https://www.klaviyo.com/blog/best-online-form-builders",
+          "index": 6,
+          "title": null,
+          "domain": "klaviyo.com"
+        }
+      ],
+      "position": null,
+      "question": "Which online form builder would you recommend for a small business that wants to collect customer information?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Jotform"
+        },
+        {
+          "name": "Tally",
+          "domain": "tally.so"
+        },
+        {
+          "name": "Google Forms"
+        }
+      ],
+      "durationMs": 4898,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "For most small businesses, I’d recommend **Jotform**. It offers an easy drag-and-drop builder, thousands of templates, conditional logic, payments, e-signatures, and more than 150 integrations—useful if customer information needs to flow into email marketing, a CRM, spreadsheets, or payment systems.[2]\n\n- **Best overall: Jotform** — A good choice for customer inquiries, bookings, lead capture, orders, applications, and payment-enabled forms. Its free plan includes up to 5 forms and 100 monthly submissions; paid plans begin around $34 per month when billed annually.[2][13]\n- **Best free option: Google Forms** — Choose this for simple contact, feedback, registration, or survey forms. It is free, supports unlimited responses, and sends responses directly to Google Sheets, but offers less branding and workflow sophistication.[4][5]\n- **Best polished customer experience: Typeform** — Its one-question-at-a-time format can feel more engaging and brand-friendly, though its response limits make it less economical for high-volume collection.[4][14]\n- **Best budget-friendly flexible option: Tally** — It offers unlimited forms and submissions under a fair-use policy, with features such as logic and payments available at comparatively low cost.[1][14]\n\n**Practical recommendation:** Start with **Jotform’s free plan** if you need templates, integrations, payments, or signatures. Start with **Google Forms** if you only need a basic customer-information form and want to spend nothing. Because you’ll be collecting personal information, review each provider’s privacy, data-retention, and compliance terms before launching—especially if you will collect health, financial, or other sensitive data.",
+      "cited": false,
+      "model": "perplexity/sonar-pro-search",
+      "engine": "perplexity",
+      "status": "ok",
+      "costUsd": 0.02348,
+      "sources": [
+        {
+          "url": "https://heyflow.com/blog/best-online-form-builders/",
+          "index": 1,
+          "title": "The Best Form Builders in 2026: 12 Online Form Builders Compared",
+          "domain": "heyflow.com"
+        },
+        {
+          "url": "https://www.jotform.com/pricing/",
+          "index": 2,
+          "title": "Jotform Features and Pricing | Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://paperform.com/form-builders/best-form-builders-for-small-businesses/",
+          "index": 3,
+          "title": "Best Form Builders for Small Businesses in 2026: 12 Ranked",
+          "domain": "paperform.com"
+        },
+        {
+          "url": "https://appterly.com/blog/best-form-builders-for-small-business/",
+          "index": 4,
+          "title": "8 Best Form Builders for Small Business in 2026: Tools Compared",
+          "domain": "appterly.com"
+        },
+        {
+          "url": "https://heyflow.com/blog/best-form-builders-small-business/",
+          "index": 5,
+          "title": "The Best Form Builders for Small Businesses in 2026: 8 Tools Compared",
+          "domain": "heyflow.com"
+        },
+        {
+          "url": "https://learn.g2.com/best-free-form-builder",
+          "index": 6,
+          "title": "10 Best Free Online Form Builders for Small Businesses in 2026",
+          "domain": "learn.g2.com"
+        },
+        {
+          "url": "https://theprotoolkit.com/best-online-form-builders-small-business-2026/",
+          "index": 7,
+          "title": "Best Online Form Builders for Small Business 2026",
+          "domain": "theprotoolkit.com"
+        },
+        {
+          "url": "https://www.capterra.com/form-builder-software/s/small-businesses/",
+          "index": 8,
+          "title": "Best Form Builder Software for Small Businesses 2026",
+          "domain": "capterra.com"
+        },
+        {
+          "url": "https://learn.g2.com/best-online-form-builders",
+          "index": 9,
+          "title": "10 Best Online Form Builders I Evaluated in 2026",
+          "domain": "learn.g2.com"
+        },
+        {
+          "url": "https://www.g2.com/categories/online-form-builder/small-business",
+          "index": 10,
+          "title": "Best Online Form Builder Software for Small Business in 2026",
+          "domain": "g2.com"
+        },
+        {
+          "url": "https://statlyst.com/best/best-form-builders",
+          "index": 11,
+          "title": "10 Best Form Builders of 2026",
+          "domain": "statlyst.com"
+        },
+        {
+          "url": "https://zapier.com/blog/best-online-form-builder-software/",
+          "index": 12,
+          "title": "The 11 best online form builder apps in 2026 - Zapier",
+          "domain": "zapier.com"
+        },
+        {
+          "url": "https://theprotoolkit.com/jotform-pricing-small-business/",
+          "index": 13,
+          "title": "Jotform Pricing: Which Plan Fits Your Small Business?",
+          "domain": "theprotoolkit.com"
+        },
+        {
+          "url": "https://saascompared.io/blog/best-online-form-builders-2026/",
+          "index": 14,
+          "title": "Best Online Form Builders in 2026 - SaaS Compared",
+          "domain": "saascompared.io"
+        },
+        {
+          "url": "https://frontdeskreview.com/software/survey-tools/jotform/",
+          "index": 15,
+          "title": "Jotform pricing (2026): from $39/mo, checked 2026-11-26",
+          "domain": "frontdeskreview.com"
+        }
+      ],
+      "position": null,
+      "question": "Which online form builder would you recommend for a small business that wants to collect customer information?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "name": "Google Forms"
+        },
+        {
+          "name": "Tally"
+        }
+      ],
+      "durationMs": 4377,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "“Best” depends on whether you want a quick free questionnaire, a polished customer-facing survey, or research-grade analysis. Here’s a practical shortlist:\n\n| Tool | Best for | Why choose it |\n|---|---|---|\n| **Google Forms** | Simple, free surveys | Easy to build, share, and review responses; good when basic question types and straightforward analysis are enough. ([support.google.com](https://support.google.com/docs/answer/6281888?hl=en&utm_source=openai)) |\n| **Tally** | A flexible free option | Offers unlimited forms and submissions on its free plan, plus logic and customization. ([tally.so](https://tally.so/features?utm_source=openai)) |\n| **SurveyMonkey** | Business surveys and feedback | A strong all-rounder when you need question templates, branching, response analysis, and options for reaching survey participants. Check which capabilities are included in the plan you’re considering. ([surveymonkey.com](https://www.surveymonkey.com/roles/research/?utm_source=openai)) |\n| **Typeform** | Polished, conversational surveys | A good fit when the respondent experience and visual presentation matter; it supports conditional logic. Its plans have response limits, so check those against your expected volume. ([typeform.com](https://www.typeform.com/pricing?utm_source=openai)) |\n| **Jotform** | Forms tied to workflows | Useful for combining surveys with conditional questions, reports, integrations, or follow-up processes. ([jotform.com](https://www.jotform.com/surveys/?utm_source=openai)) |\n| **Microsoft Forms** | Organizations using Microsoft 365 | Convenient for surveys and polls within the Microsoft ecosystem, with response summaries and Excel export. ([support.microsoft.com](https://support.microsoft.com/en-us/forms/check-and-share-your-form-results?ad=us&rs=en-us&ui=en-us&utm_source=openai)) |\n| **Qualtrics** | Advanced or enterprise research | Consider it for sophisticated research and experience-management programs; it’s generally more platform than most simple questionnaires need. ([qualtrics.com](https://www.qualtrics.com/m/assets/certification/Qualtrics%20Online%20CX%201%20Pager%20-%20Americas.pdf?utm_source=openai#page=2)) |\n\n**Quick picks:** Start with **Google Forms** for a basic survey, **Tally** for more flexibility without an initial cost, **Typeform** for a more designed respondent experience, and **SurveyMonkey** or **Qualtrics** when research and analysis needs are more demanding.\n\nBefore choosing, check response caps, branching and export features, branding, and whether you need to recruit respondents—not just collect answers. Pricing and plan limits can change, so verify them on the provider’s site.",
+      "cited": true,
+      "model": "openai/gpt-6-luna",
+      "engine": "chatgpt",
+      "status": "ok",
+      "costUsd": 0.033025,
+      "sources": [
+        {
+          "url": "https://support.google.com/docs/answer/6281888?hl=en",
+          "index": 1,
+          "title": "How to use Google Forms - Computer - Google Docs Editors Help",
+          "domain": "support.google.com"
+        },
+        {
+          "url": "https://tally.so/features",
+          "index": 2,
+          "title": "Explore all Tally features for free online forms and surveys",
+          "domain": "tally.so"
+        },
+        {
+          "url": "https://www.surveymonkey.com/roles/research/",
+          "index": 3,
+          "title": "Research Survey Software | SurveyMonkey",
+          "domain": "surveymonkey.com"
+        },
+        {
+          "url": "https://www.typeform.com/pricing",
+          "index": 4,
+          "title": "Plans & Pricing | Typeform",
+          "domain": "typeform.com"
+        },
+        {
+          "url": "https://www.jotform.com/surveys/",
+          "index": 5,
+          "title": "Free Online Survey Maker for 2026 | Questionnaire Creator | Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/forms/check-and-share-your-form-results?ad=us&rs=en-us&ui=en-us",
+          "index": 6,
+          "title": "Check and share your form results | Microsoft Support",
+          "domain": "support.microsoft.com"
+        },
+        {
+          "url": "https://www.qualtrics.com/m/assets/certification/Qualtrics%20Online%20CX%201%20Pager%20-%20Americas.pdf",
+          "index": 7,
+          "title": "Certification Content",
+          "domain": "qualtrics.com"
+        }
+      ],
+      "position": 3,
+      "question": "What are the best form tools for running online surveys and questionnaires?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Google Forms"
+        },
+        {
+          "name": "Tally",
+          "domain": "tally.so"
+        },
+        {
+          "name": "SurveyMonkey",
+          "domain": "surveymonkey.com"
+        },
+        {
+          "name": "Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "name": "Microsoft Forms",
+          "domain": "microsoft.com"
+        },
+        {
+          "name": "Qualtrics",
+          "domain": "qualtrics.com"
+        }
+      ],
+      "durationMs": 14353,
+      "providerDomains": [
+        "tally.so",
+        "surveymonkey.com",
+        "typeform.com",
+        "jotform.com",
+        "support.microsoft.com",
+        "qualtrics.com"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "The best tool depends on what you're doing. These are the options that come up most often across recent roundups.\n\n## Free and simple\n- **Google Forms** is a completely free tool for simple internal surveys. Google Forms and SurveyPlanet are both unlimited on their free plans. The catch is that it has no analytics depth.\n- **Tally** is often named as the most generous free option. Its free plan has unlimited forms and submissions (fair use applies), conditional logic, and payments and file uploads.\n- **Microsoft Forms** is best for Microsoft users.\n\n## Best for engagement and design\n- **Typeform** is built for conversational, one-question-at-a-time surveys. Its free tier is severely capped at 10 responses a month, so expect to pay if you collect much data.\n- **SurveySparrow** is also conversational and aimed at customer feedback. Paid plans start at $19/mo, and the free plan allows 3 active surveys.\n\n## All-around and research-grade\n- **SurveyMonkey** is the usual general-purpose pick. It leads for general-purpose use, and it offers an audience panel for market research.\n- **Qualtrics** is the choice for enterprise and academic research. Qualtrics and QuestionPro are both built to support statistical rigour and procurement-level security review.\n- **LimeSurvey** is an open-source option for tighter budgets in academic research.\n\n## Specialized\n- **Jotform** is best for robust customization and data collection. It also suits flows that combine payment and survey, using payment gateway integration and e-signatures.\n- **Zoho Survey** suits GDPR-regulated industries and Zoho users.\n- **SurveySparrow, Zonka Feedback and Alchemer** are for customer experience work such as NPS and CSAT. Alchemer is the pick if you want survey data flowing directly into Salesforce or HubSpot with automated follow-ups.\n- **Formbricks** is an open-source survey platform.\n\n## Quick picks\n| Need | Try |\n|---|---|\n| Free and simple | Google Forms, Tally |\n| Most polished respondent experience | Typeform |\n| Everyday business surveys | SurveyMonkey |\n| Academic or enterprise research | Qualtrics, QuestionPro, LimeSurvey |\n| Customer feedback (NPS/CSAT) | SurveySparrow, Zonka Feedback |\n| Forms with payments and workflows | Jotform |\n| Already on Microsoft 365 | Microsoft Forms |\n\nMany of these roundups are published by survey vendors, such as SurveySparrow, Zonka and Sogolytics, which tend to rank themselves highly. Pricing and free-tier limits also change often, so check each vendor's current plans.\n\nIf you tell me your use case, expected response volume and budget, I can narrow this to two or three tools.",
+      "cited": false,
+      "model": "anthropic/claude-sonnet-5.5",
+      "engine": "claude",
+      "status": "ok",
+      "costUsd": 0.053296,
+      "sources": [
+        {
+          "url": "https://surveysparrow.com/blog/online-survey-tools-and-apps/",
+          "index": 1,
+          "title": "15 Best Online Survey Tools and Apps in 2026 (Free + Paid)",
+          "domain": "surveysparrow.com"
+        },
+        {
+          "url": "https://www.proprofssurvey.com/blog/best-online-survey-tools/",
+          "index": 2,
+          "title": "Best Online Survey Tools for Businesses in 2026",
+          "domain": "proprofssurvey.com"
+        },
+        {
+          "url": "https://ecommerceparadise.com/best-survey-tools/",
+          "index": 3,
+          "title": "Best Survey Tools in 2026: 8 Picks Compared",
+          "domain": "ecommerceparadise.com"
+        },
+        {
+          "url": "https://learn.g2.com/best-survey-tools",
+          "index": 4,
+          "title": "7 Best Survey Tools I Trust for All My Survey Needs in 2026",
+          "domain": "learn.g2.com"
+        },
+        {
+          "url": "https://bestsurveytools.net/",
+          "index": 5,
+          "title": "Best Survey Tools (2026) — Top Online Survey Tools Compared",
+          "domain": "bestsurveytools.net"
+        },
+        {
+          "url": "https://www.involve.me/blog/best-survey-tools",
+          "index": 6,
+          "title": "12 Best Survey Tools in 2026 (Tested & Compared)",
+          "domain": "involve.me"
+        },
+        {
+          "url": "https://www.youngurbanproject.com/best-survey-tools/",
+          "index": 7,
+          "title": "Best Survey Tools in 2026: 15 Platforms Compared for Every Use Case",
+          "domain": "youngurbanproject.com"
+        },
+        {
+          "url": "https://www.sogolytics.com/blog/best-online-survey-tools/",
+          "index": 8,
+          "title": "21 Top Online Survey Tools [2026]",
+          "domain": "sogolytics.com"
+        },
+        {
+          "url": "https://www.zonkafeedback.com/blog/online-survey-tools",
+          "index": 9,
+          "title": "24 Best Online Survey Tools in 2026 (Free & Paid)",
+          "domain": "zonkafeedback.com"
+        }
+      ],
+      "position": null,
+      "question": "What are the best form tools for running online surveys and questionnaires?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Google Forms"
+        },
+        {
+          "name": "SurveyPlanet"
+        },
+        {
+          "name": "Tally"
+        },
+        {
+          "name": "Microsoft Forms"
+        },
+        {
+          "name": "SurveySparrow",
+          "domain": "surveysparrow.com"
+        },
+        {
+          "name": "SurveyMonkey"
+        },
+        {
+          "name": "Qualtrics"
+        },
+        {
+          "name": "QuestionPro"
+        },
+        {
+          "name": "LimeSurvey"
+        },
+        {
+          "name": "Jotform"
+        },
+        {
+          "name": "Zoho Survey"
+        },
+        {
+          "name": "Zonka Feedback",
+          "domain": "zonkafeedback.com"
+        },
+        {
+          "name": "Alchemer"
+        },
+        {
+          "name": "Formbricks"
+        }
+      ],
+      "durationMs": 9669,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "The \"best\" form and survey tool depends entirely on your use case, budget, and how deep your analysis needs to go. Different platforms cater to different needs, ranging from simple, free polling to advanced academic and enterprise research. \n\n---\n\n### 1. Best for Quick, Free & Simple Surveys\n* **Google Forms**\n  * **Best for:** Casual polls, internal team forms, event sign-ups, and simple questionnaires.\n  * **Why it stands out:** It is completely free with **no caps on responses or forms**, making it an unmatched value if you need something up and running in minutes. It natively links responses directly to Google Sheets for straightforward analysis.\n  * **Drawbacks:** Very basic design, limited styling options, and rudimentary skip logic/branching.\n* **Microsoft Forms**\n  * **Best for:** Users heavily embedded in the Microsoft 365 ecosystem.\n  * **Why it stands out:** It is included for free with Microsoft accounts, clean to look at, and integrates seamlessly with Excel, SharePoint, and Microsoft Teams.\n\n### 2. Best for Engagement & Conversational Surveys\n* **Typeform**\n  * **Best for:** Marketing landing pages, lead generation, customer feedback (NPS/CSAT), and brand-focused forms.\n  * **Why it stands out:** Typeform popularized the **one-question-at-a-time** conversational format. It makes filling out a form feel like an interactive chat rather than a clinical questionnaire, which dramatically boosts completion rates. \n  * **Drawbacks:** Free and lower-tier plans have strict response caps (often heavily limited per month), and it gets expensive quickly as you scale.\n\n### 3. Best All-Around Business & Professional Standard\n* **SurveyMonkey**\n  * **Best for:** Corporate feedback, market research, and recurring professional survey programs.\n  * **Why it stands out:** As the most recognized brand in the industry, respondents trust its layout, which lowers friction. It features massive question banks, robust built-in data analysis (crosstabs, trend analysis), and **SurveyMonkey Audience**—a built-in global panel if you need to pay for targeted survey respondents instantly.\n  * **Drawbacks:** The free tier is heavily restricted (limiting viewable responses), and paid team tiers can be costly.\n\n### 4. Best Document-Style & Modern Aesthetic (Great Value)\n* **Tally**\n  * **Best for:** Notion-style forms, indie makers, startups, and clean, minimalist questionnaires.\n  * **Why it stands out:** Tally functions like a word processor—you type \"/\" to insert questions, fields, or page breaks. Its free tier is exceptionally generous, offering unlimited forms, questions, and submissions, with advanced features locked behind a reasonably priced pro plan.\n\n### 5. Best Feature-Rich Alternatives & Value Picks\n* **QuestionPro**\n  * **Best for:** Advanced research methodology without the massive enterprise price tag.\n  * **Why it stands out:** Its \"Essentials\" free tier offers features that competitors charge for, such as robust skip logic, branching, and dozens of question types. It is a strong middle-ground option for academic or detailed market research.\n* **Jotform**\n  * **Best for:** Highly customized forms, heavy template usage, and collecting payments.\n  * **Why it stands out:** Jotform boasts thousands of templates and powerful form-building widgets (e.g., e-signatures, file uploads, payment gateways). \n\n### 6. Best for Enterprise & Advanced Experience Management\n* **Qualtrics**\n  * **Best for:** Large corporations, universities, academic researchers, and advanced global studies.\n  * **Why it stands out:** The gold standard for academic and enterprise research. It handles complex experimental designs, advanced quotas, multi-language translation management, rigorous statistical analysis, and top-tier compliance/security requirements.\n  * **Drawbacks:** Extremely steep learning curve and enterprise-level pricing.\n\n---\n\n### Quick Summary: Which one should you pick?\n* Choose **Google Forms or Microsoft Forms** if you want something **completely free** with no response caps.\n* Choose **Typeform** if **user experience, aesthetics, and branding** are your top priorities.\n* Choose **SurveyMonkey** if you want a **trusted corporate tool** with robust analysis and access to respondent panels.\n* Choose **Tally** if you want a **modern, clean, document-like builder** with a great free tier.\n* Choose **Qualtrics** if you are running **academic-grade research or heavy enterprise compliance studies**.",
+      "cited": false,
+      "model": "google/gemini-3.5-flash-lite",
+      "engine": "gemini",
+      "status": "ok",
+      "costUsd": 0.031006,
+      "sources": [
+        {
+          "url": "https://www.empirio.ai/learn/survey-tools",
+          "index": 1,
+          "title": null,
+          "domain": "empirio.ai"
+        },
+        {
+          "url": "https://sprig.com/guides/best-survey-tools-2026",
+          "index": 2,
+          "title": null,
+          "domain": "sprig.com"
+        },
+        {
+          "url": "https://questionstar.com/resources/10-best-survey-tools-compared/",
+          "index": 3,
+          "title": null,
+          "domain": "questionstar.com"
+        },
+        {
+          "url": "https://formmaker.co/blog/the-8-best-online-survey-tools-in-2026",
+          "index": 4,
+          "title": null,
+          "domain": "formmaker.co"
+        },
+        {
+          "url": "https://fomr.io/blog/online-survey-software",
+          "index": 5,
+          "title": null,
+          "domain": "fomr.io"
+        },
+        {
+          "url": "https://zapier.com/blog/best-free-survey-tool-form-app/",
+          "index": 6,
+          "title": null,
+          "domain": "zapier.com"
+        }
+      ],
+      "position": null,
+      "question": "What are the best form tools for running online surveys and questionnaires?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Google Forms"
+        },
+        {
+          "name": "Microsoft Forms"
+        },
+        {
+          "name": "SurveyMonkey"
+        },
+        {
+          "name": "Tally"
+        },
+        {
+          "name": "QuestionPro"
+        },
+        {
+          "name": "Jotform"
+        },
+        {
+          "name": "Qualtrics"
+        }
+      ],
+      "durationMs": 5236,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "The best tool depends on whether you need a **free, simple questionnaire**, a **polished customer-facing survey**, or **advanced research and analytics**. For most users, the strongest shortlist is **Google Forms, Typeform, SurveyMonkey, Jotform, QuestionPro, and Qualtrics**.\n\n| Tool | Best for | Main strengths | Main limitations |\n|---|---|---|---|\n| **Google Forms** | Free internal surveys and basic questionnaires | Free for personal use, easy sharing, real-time responses, Google Sheets integration, basic conditional logic[31] | Basic design and analysis; limited advanced research features |\n| **Typeform** | Branded, engaging customer surveys | Conversational one-question-at-a-time experience, strong visual design, good embedding and integrations | Response limits and advanced research features can require higher plans[1][6] |\n| **SurveyMonkey** | General business surveys and quick polls | Mature platform, broad template library, analytics, integrations, and optional respondent panel | Paid plans can become expensive; response limits vary by plan[1][6] |\n| **Jotform** | Forms connected to workflows, payments, or approvals | Drag-and-drop builder, extensive templates, integrations, payments, tables, and workflow automation; its free plan includes five forms and 100 monthly submissions[16] | Better for operational forms than sophisticated survey research[6] |\n| **QuestionPro** | Market research and method-heavy questionnaires | Large selection of question types, branching, quotas, advanced research methods, and analytics[1][12] | More expensive and complex than basic form builders |\n| **Qualtrics** | Enterprise, academic, and complex research | Powerful survey logic, sophisticated analytics, governance, text analysis, and support for large research programs[1][6] | Typically quote-based, costly, and more difficult to administer |\n| **SurveySparrow** | NPS, CSAT, and customer-experience programs | Conversational surveys, recurring feedback, and distribution through channels such as email, SMS, and WhatsApp[3][6] | Less suitable for advanced academic or market-research methods |\n| **Microsoft Forms** | Organizations already using Microsoft 365 | Simple surveys, Office integration, and convenient collaboration within Microsoft’s ecosystem[6] | Limited logic, analysis, and research functionality |\n\n### My recommendations\n\n- **Best free option:** **Google Forms**. It supports multiple question types, response validation, conditional sections, and live analysis; responses can also be handled through the Google Forms API.[31][32]\n- **Best-looking survey:** **Typeform**. Choose it when respondent experience, branding, and completion flow matter more than advanced statistical analysis.\n- **Best all-purpose business option:** **SurveyMonkey**. It is a safe choice for employee feedback, customer surveys, event feedback, and quick market research.[1][6]\n- **Best for forms plus business processes:** **Jotform**. Use it for registrations, applications, intake forms, payment collection, approvals, and surveys that trigger follow-up workflows.[16][17]\n- **Best for serious research on a moderate budget:** **QuestionPro**. It is stronger than general form builders for quotas, conjoint or MaxDiff studies, and research-oriented analysis.[1][12]\n- **Best for enterprise or academic research:** **Qualtrics**. It is appropriate when you need complex branching, centralized administration, advanced reporting, data governance, or multiple research teams.[1][6]\n- **Best for customer-experience programs:** **SurveySparrow**. It is well suited to NPS, CSAT, CES, and recurring omnichannel feedback.[3][6]\n\n### What to check before choosing\n\n- **Question logic:** Can the tool skip, show, or route questions based on previous answers?\n- **Response limits:** Free plans often restrict monthly responses, active forms, exports, or reporting.\n- **Analysis:** For simple counts and charts, most tools work; for crosstabs, weighting, conjoint, MaxDiff, or text analysis, use a research-oriented platform.\n- **Distribution:** Check support for email, QR codes, website embeds, SMS, social links, and in-app surveys.\n- **Data export and integrations:** Confirm support for CSV/XLSX, Google Sheets, Excel, CRM systems, webhooks, or APIs.\n- **Privacy and compliance:** For sensitive data, verify data residency, access controls, retention policies, encryption, and whether the plan supports requirements such as GDPR, HIPAA, or institutional research policies.\n- **Branding and accessibility:** Check custom domains, logo removal, mobile usability, keyboard navigation, screen-reader support, and multilingual surveys.\n- **Total cost:** Compare the price for your expected number of responses and users—not just the advertised monthly fee. Pricing and response allowances change frequently.[6][12]\n\n**Quick choice:** Use **Google Forms** for a straightforward free questionnaire, **Typeform** for an attractive public-facing survey, **SurveyMonkey** for general business use, **Jotform** for workflow-heavy forms, **QuestionPro** for research depth, and **Qualtrics** for enterprise-grade research.",
+      "cited": false,
+      "model": "perplexity/sonar-pro-search",
+      "engine": "perplexity",
+      "status": "ok",
+      "costUsd": 0.03433,
+      "sources": [
+        {
+          "url": "https://www.globalsurvey.gs/blog/best-online-survey-tools-compared-in-2026/",
+          "index": 1,
+          "title": "Best Online Survey Tools Compared in 2026 Blog",
+          "domain": "globalsurvey.gs"
+        },
+        {
+          "url": "https://www.zonkafeedback.com/blog/online-survey-tools",
+          "index": 2,
+          "title": "24 Best Online Survey Tools in 2026 (Free & Paid)",
+          "domain": "zonkafeedback.com"
+        },
+        {
+          "url": "https://surveysparrow.com/blog/online-survey-tools-and-apps/",
+          "index": 3,
+          "title": "15 Best Online Survey Tools and Apps in 2026 (Free + Paid)",
+          "domain": "surveysparrow.com"
+        },
+        {
+          "url": "https://www.marquiz.io/blog/best-survey-software",
+          "index": 4,
+          "title": "15 best survey software tools in 2026",
+          "domain": "marquiz.io"
+        },
+        {
+          "url": "https://www.smartsurvey.com/blog/best-online-survey-tools",
+          "index": 5,
+          "title": "Survey Tools - SmartSurvey",
+          "domain": "smartsurvey.com"
+        },
+        {
+          "url": "https://sprig.com/guides/best-survey-tools-2026",
+          "index": 6,
+          "title": "The 10 Best Survey Tools in 2026",
+          "domain": "sprig.com"
+        },
+        {
+          "url": "https://www.sogolytics.com/blog/best-online-survey-tools/",
+          "index": 7,
+          "title": "21 Top Online Survey Tools [2026] – Free & Paid | Sogolytics",
+          "domain": "sogolytics.com"
+        },
+        {
+          "url": "https://rankite.com/blog/best-survey-software",
+          "index": 8,
+          "title": "Best Survey Software in 2026: 9 Tools Compared",
+          "domain": "rankite.com"
+        },
+        {
+          "url": "https://www.guideflow.com/blog/survey-software-tools",
+          "index": 9,
+          "title": "17 best survey software tools tested in 2026",
+          "domain": "guideflow.com"
+        },
+        {
+          "url": "https://www.linkedhelper.com/blog/best-online-survey-software",
+          "index": 10,
+          "title": "Best Online Survey Software in 2026",
+          "domain": "linkedhelper.com"
+        },
+        {
+          "url": "https://learn.g2.com/best-survey-tools",
+          "index": 11,
+          "title": "7 Best Survey Tools I Trust for All My Survey Needs in 2026",
+          "domain": "learn.g2.com"
+        },
+        {
+          "url": "https://fomr.io/blog/online-survey-software",
+          "index": 12,
+          "title": "Online survey software: 7 best picks for 2026",
+          "domain": "fomr.io"
+        },
+        {
+          "url": "https://www.gaugius.com/best/questionnaire-building-software/",
+          "index": 13,
+          "title": "Top 10 Best Questionnaire Building Software: 2026 Comparison",
+          "domain": "gaugius.com"
+        },
+        {
+          "url": "https://wpforms.com/the-best-tools-for-building-online-surveys/",
+          "index": 14,
+          "title": "5 Best Online Survey Tools in 2026 (Free and Paid)",
+          "domain": "wpforms.com"
+        },
+        {
+          "url": "https://contentsquare.com/guides/surveys/software/",
+          "index": 15,
+          "title": "The 12 best survey software, tools, and platforms in 2026",
+          "domain": "contentsquare.com"
+        },
+        {
+          "url": "https://www.jotform.com/pricing/",
+          "index": 16,
+          "title": "Jotform Features and Pricing",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/pricing-survey/",
+          "index": 17,
+          "title": "Pricing Survey",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/pricing/?username=afenstermaker",
+          "index": 18,
+          "title": "Jotform Features and Pricing | Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/pricing/?username=HamArtsCouncil",
+          "index": 19,
+          "title": "?username=HamArtsCouncil",
+          "domain": "jotform.com"
+        },
+        {
+          "url": "https://www.jotform.com/pricing/?username=Danenberg",
+          "index": 20,
+          "title": "?username=Danenberg",
+          "domain": "jotform.com"
+        }
+      ],
+      "position": null,
+      "question": "What are the best form tools for running online surveys and questionnaires?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Google Forms"
+        },
+        {
+          "name": "SurveyMonkey"
+        },
+        {
+          "name": "Jotform",
+          "domain": "jotform.com"
+        },
+        {
+          "name": "QuestionPro"
+        },
+        {
+          "name": "Qualtrics"
+        },
+        {
+          "name": "SurveySparrow",
+          "domain": "surveysparrow.com"
+        },
+        {
+          "name": "Microsoft Forms"
+        }
+      ],
+      "durationMs": 12618,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "**My default recommendation: HubSpot Forms**—especially if your team already uses HubSpot CRM. It keeps form answers in the CRM and supports conditional logic, lead scoring, and routing so qualified leads can reach the right rep automatically. Check that your HubSpot subscription includes the specific scoring and routing features you need. ([hubspot.com](https://www.hubspot.com/products/marketing/lead-capture?rel=nofollow))\n\nIf you **don’t use HubSpot**, I’d shortlist:\n\n- **Typeform** for a polished, conversational form. You can score answers, branch qualified prospects to a scheduler, and send scores and responses to a CRM such as Salesforce or HubSpot. ([help.typeform.com](https://help.typeform.com/hc/en-us/articles/16908238047892-Lead-qualification-for-small-and-medium-businesses))\n- **involve.me** for more involved qualification flows—like assessments, calculators, or product-fit quizzes—with scoring and branching built in. ([involve.me](https://www.involve.me/lead-qualification))\n\nWhichever you choose, set up a clear qualification rubric—such as company fit, budget, need, and timeline—and test that each score band lands in the right CRM queue. That’s what turns a form into an automatic sales workflow.",
+      "cited": true,
+      "model": "openai/gpt-6-luna",
+      "engine": "chatgpt",
+      "status": "ok",
+      "costUsd": 0.022043,
+      "sources": [
+        {
+          "url": "https://www.hubspot.com/products/marketing/lead-capture?rel=nofollow",
+          "index": 1,
+          "title": "Lead Capture Software | HubSpot",
+          "domain": "hubspot.com"
+        },
+        {
+          "url": "https://help.typeform.com/hc/en-us/articles/16908238047892-Lead-qualification-for-small-and-medium-businesses",
+          "index": 2,
+          "title": "Lead qualification for small and medium businesses – Help Center",
+          "domain": "help.typeform.com"
+        },
+        {
+          "url": "https://www.involve.me/lead-qualification",
+          "index": 3,
+          "title": "Lead Capture Software That Scores Every Lead | involve.me",
+          "domain": "involve.me"
+        }
+      ],
+      "position": 2,
+      "question": "Which form software would you recommend for a sales team that wants to qualify leads automatically?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "HubSpot Forms",
+          "domain": "hubspot.com"
+        },
+        {
+          "name": "involve.me",
+          "domain": "involve.me"
+        }
+      ],
+      "durationMs": 8800,
+      "providerDomains": [
+        "hubspot.com",
+        "help.typeform.com",
+        "involve.me"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "There isn't one best tool. The right pick depends on your CRM and how your leads arrive. These are the options I'd shortlist.\n\n**By situation**\n\n- **You already use HubSpot:** Use HubSpot's native forms and workflows. It includes lead scoring properties, workflow-based qualification rules, and forms with progressive profiling. Progressive profiling asks returning visitors new questions instead of repeating the old ones. It's the lowest-friction choice if you're already in that ecosystem.\n- **You use Salesforce at enterprise scale:** Salesforce Einstein Lead Scoring is listed as best for enterprise sales teams using Salesforce who need AI-powered predictions at scale.\n- **Speed-to-lead is your main problem:** Chili Piper is the tool most often named for this. It combines lead qualification with instant scheduling and routes qualified prospects directly to the right rep's calendar in real time. It usually works alongside your CRM or form tool rather than replacing it.\n- **You want the form itself to qualify leads:** Newer AI form builders such as Orbit AI and Perspective score and route leads at submission. Typeform works if your qualification is a well-designed questionnaire. One review says it's less suited to deep qualification logic or AI-powered routing. Tally is a free starting point that teams needing advanced qualification will eventually outgrow.\n- **You need enrichment or predictive scoring:** Clearbit adds firmographic data so you can keep forms short. MadKudu does predictive scoring, and LeanData handles routing for RevOps-heavy teams.\n- **You're a small team on a budget:** Freshsales is listed as starting at $9/user/month with built-in scoring and automation.\n\n**My default recommendation:** Use your CRM's native forms and scoring (HubSpot or Salesforce). Add Chili Piper if response time is a bottleneck, and add enrichment if your forms are getting too long. This avoids paying for a standalone tool that duplicates what your CRM does.\n\n**A caveat on the sources:** Many of the \"best of 2026\" lists I found were written by the vendors they rank, including Orbit AI, Perspective, Knock AI and Parsley. Each tends to name itself the winner. Treat those rankings with skepticism and trial two or three tools against your own lead data.\n\nTo narrow it down, tell me:\n1. Which CRM you use.\n2. Your monthly lead volume.\n3. Your budget.\n4. Whether your qualification rules are simple (company size, budget, timeline) or need AI judgment on free-text answers.",
+      "cited": false,
+      "model": "anthropic/claude-sonnet-5.5",
+      "engine": "claude",
+      "status": "ok",
+      "costUsd": 0.049422,
+      "sources": [
+        {
+          "url": "https://www.parsley.id/blog/best-lead-qualification-software-2026",
+          "index": 1,
+          "title": "12 Best Lead Qualification Software Tools (2026)",
+          "domain": "parsley.id"
+        },
+        {
+          "url": "https://orbitforms.ai/blog/lead-qualification-software",
+          "index": 2,
+          "title": "9 Best Lead Qualification Software Tools for 2026!",
+          "domain": "orbitforms.ai"
+        },
+        {
+          "url": "https://orbitforms.ai/blog/best-lead-capture-form-software",
+          "index": 3,
+          "title": "Best Lead Capture Form Software Tools & Tips 2026!",
+          "domain": "orbitforms.ai"
+        },
+        {
+          "url": "https://www.knock-ai.com/blog/lead-qualification-software",
+          "index": 4,
+          "title": "Best Lead Qualification Software in 2026: 12 Tools Compared",
+          "domain": "knock-ai.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form software would you recommend for a sales team that wants to qualify leads automatically?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "HubSpot"
+        },
+        {
+          "name": "Salesforce Einstein Lead Scoring"
+        },
+        {
+          "name": "Chili Piper"
+        },
+        {
+          "name": "Orbit AI",
+          "domain": "orbitforms.ai"
+        },
+        {
+          "name": "Perspective"
+        },
+        {
+          "name": "Tally"
+        },
+        {
+          "name": "Clearbit"
+        },
+        {
+          "name": "MadKudu"
+        },
+        {
+          "name": "LeanData"
+        },
+        {
+          "name": "Freshsales"
+        }
+      ],
+      "durationMs": 11181,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "For a sales team looking to **automatically qualify leads** (filter out bad fits, score responses, and route the right prospects directly to a calendar or CRM), the best software depends heavily on your current stack and how complex your qualification rules are. \n\nThe top recommendations are categorized below by use case:\n\n---\n\n### 1. Best for Conversational Qualification & High Completion Rates: **Typeform**\nIf your lead qualification relies on asking a few targeted questions (e.g., budget, company size, timeline) without overwhelming the user, Typeform is a gold standard.\n* **How it helps qualification:** It uses a one-question-at-a-time, conversational interface that significantly boosts form completion rates compared to long, static forms. \n* **Automation features:** You can use **conditional logic** to branch questions based on previous answers (e.g., if budget is under $5k, route them to a self-serve page; if over $50k, open up enterprise questions). \n* **The Handoff:** Integrates smoothly with CRMs (HubSpot, Salesforce, Pipedrive) and scheduling tools via webhooks or native integrations to pass over the gathered qualification data instantly.\n\n### 2. Best for Instant Booking & Routing (The \"Qualify & Book\" Motion): **Chili Piper** or **Formzz**\nIf your primary goal is to stop making reps chase form fills and instead *automatically evaluate and let qualified leads book a meeting on the spot*, specialized routing tools are ideal.\n* **Chili Piper:** Best if you already have standard web forms (like HubSpot or Marketo) but need an intelligent layer behind them. It instantly reads the form data, scores/qualifies the lead against your territory or company-size rules, and pops up a calendar scheduler matched precisely to the right sales rep.\n* **Formzz / dForms:** Strong options if you want an all-in-one form builder specifically engineered for lead capture, routing, and instant meeting scheduling. They ensure that low-intent leads don't clutter calendars while high-intent leads are booked immediately.\n\n### 3. Best for Ecosystem/CRM-Native Teams: **HubSpot Forms**\nIf your sales team already lives and breathes inside **HubSpot CRM**, using a third-party form builder can sometimes introduce unnecessary friction.\n* **How it helps qualification:** HubSpot Forms come with built-in progressive profiling (asking returning visitors *new* qualification questions instead of repeating old ones) and strong native lead-scoring features.\n* **Automation features:** Based on how a lead fills out the form, HubSpot workflows can automatically assign a score, route the lead to a specific sales queue, send an internal alert, or trigger an automated email sequence.\n\n### 4. Best for Heavy Form Customization & Complex Calculations: **Jotform**\nIf your qualification model requires intricate math (e.g., calculating an estimated project cost or ROI score based on 10 different slider inputs before deciding if they qualify):\n* **How it helps qualification:** Jotform has an advanced calculation widget that lets you assign point values to answers behind the scenes. \n* **The Handoff:** Once a lead hits a specific point threshold, conditional logic can display custom submission messages, route them to different departments, or trigger over 100+ native CRM and app integrations.\n\n---\n\n### Summary Recommendation: Which should you choose?\n* Choose **Typeform** if you want an engaging, human-feeling questionnaire that filters leads smoothly via branching logic.\n* Choose **Chili Piper** if you already have web forms but want to instantly qualify and lock in calendar bookings for inbound traffic.\n* Choose **HubSpot Forms** if you want an out-of-the-box solution tightly coupled with your CRM tracking and lead-scoring data.\n* Choose **Jotform** if your qualification relies heavily on complex backend formulas, calculators, and conditional logic.",
+      "cited": false,
+      "model": "google/gemini-3.5-flash-lite",
+      "engine": "gemini",
+      "status": "ok",
+      "costUsd": 0.03046,
+      "sources": [
+        {
+          "url": "https://dapta.ai/blog-posts/free-form-builders-qualify-leads/",
+          "index": 1,
+          "title": null,
+          "domain": "dapta.ai"
+        },
+        {
+          "url": "https://albato.com/blog/publications/best-form-builder-software",
+          "index": 2,
+          "title": null,
+          "domain": "albato.com"
+        },
+        {
+          "url": "https://www.perspective.co/article/lead-qualification-software",
+          "index": 3,
+          "title": null,
+          "domain": "perspective.co"
+        },
+        {
+          "url": "https://formzz.com/blog/best-form-builders-for-lead-capture/",
+          "index": 4,
+          "title": null,
+          "domain": "formzz.com"
+        },
+        {
+          "url": "https://dapta.ai/blog-posts/best-form-builder-platforms/",
+          "index": 5,
+          "title": null,
+          "domain": "dapta.ai"
+        },
+        {
+          "url": "https://www.scoreapp.com/best-lead-generation-software/",
+          "index": 6,
+          "title": null,
+          "domain": "scoreapp.com"
+        },
+        {
+          "url": "https://www.jotform.com/lead-form-builder/",
+          "index": 7,
+          "title": null,
+          "domain": "jotform.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form software would you recommend for a sales team that wants to qualify leads automatically?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Chili Piper"
+        },
+        {
+          "name": "Formzz",
+          "domain": "formzz.com"
+        },
+        {
+          "name": "dForms"
+        },
+        {
+          "name": "HubSpot Forms"
+        },
+        {
+          "name": "Jotform",
+          "domain": "jotform.com"
+        }
+      ],
+      "durationMs": 4814,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "I’d recommend **Typeform** for most sales teams that want qualification to happen **inside the form**, before a rep manually reviews the submission. It supports AI-assisted form creation, conditional logic, response enrichment, real-time scoring, CRM sync, sales alerts, and direct scheduling for high-priority leads.[1][2]\n\n### Why Typeform is a strong fit\n\n- **Automatic qualification:** Assign points to answers such as company size, budget, use case, and buying timeline, then branch prospects into qualified, nurture, or disqualified paths.[1][2]\n- **Enrichment:** Use an email address to add available company and professional information, reducing the number of fields prospects must complete.[2]\n- **Immediate routing:** Send qualified leads to HubSpot, Salesforce, Pipedrive, Slack, Microsoft Teams, webhooks, or other connected systems.[2]\n- **Faster sales follow-up:** High-scoring leads can be shown a scheduling step immediately, while lower-priority leads receive content or nurture instead.[1][2]\n- **Good respondent experience:** Its conversational, interactive format can be preferable to a long static form, especially for inbound campaigns.\n\n### Choose another option if…\n\n| Situation | Better choice |\n|---|---|\n| Your entire sales and marketing process already runs in HubSpot | **HubSpot Sales Hub** |\n| The main problem is routing leads to the correct rep and booking meetings instantly | **Chili Piper** |\n| You need predictive, account-level qualification for enterprise or ABM sales | **6sense** or **ZoomInfo** |\n| You need a simple, inexpensive qualification funnel rather than a full CRM workflow | **Perspective** |\n\n**HubSpot** is the better all-in-one choice if you already use its CRM: workflows can qualify, score, assign, notify, schedule, and nurture leads without maintaining a separate form-to-CRM system.[3] Its more advanced workflow and scoring capabilities require Professional or Enterprise-level products.[3]\n\n**Chili Piper** is preferable when speed-to-meeting is the priority. It combines inbound qualification, routing, account matching, and immediate calendar booking, but it is generally a more expensive and specialized option than a form builder.[4]\n\nMy practical recommendation: start with **Typeform + your existing CRM**, using three qualification outcomes—**high priority**, **qualified**, and **nurture**. Test the scoring rules against actual sales acceptance and opportunity conversion, rather than assuming that a high form score automatically means a good opportunity.",
+      "cited": true,
+      "model": "perplexity/sonar-pro-search",
+      "engine": "perplexity",
+      "status": "ok",
+      "costUsd": 0.02591,
+      "sources": [
+        {
+          "url": "https://help.typeform.com/hc/en-us/articles/16908238047892-Lead-qualification-for-small-and-medium-businesses",
+          "index": 1,
+          "title": "Superpower your lead...",
+          "domain": "help.typeform.com"
+        },
+        {
+          "url": "https://www.docket.io/blog/lead-qualification-software",
+          "index": 2,
+          "title": "Lead Qualification Software: 9 Tools Compared for 2026",
+          "domain": "docket.io"
+        },
+        {
+          "url": "https://www.typeform.com/connect-category/sales-and-crm",
+          "index": 3,
+          "title": "Sales integration - Connect your Lead generation ... - Typeform",
+          "domain": "typeform.com"
+        },
+        {
+          "url": "https://huperforms.com/blog/7-best-lead-qualification-forms/",
+          "index": 4,
+          "title": "7 Best Lead Qualification Forms for B2B Teams in 2026 | HuperForms",
+          "domain": "huperforms.com"
+        },
+        {
+          "url": "https://blog.hubspot.com/sales/sdr-automation",
+          "index": 5,
+          "title": "SDR automation: How to build an inbound qualification workflow in a CRM",
+          "domain": "blog.hubspot.com"
+        },
+        {
+          "url": "https://www.typeform.com/templates/lead-qualification-form-template",
+          "index": 6,
+          "title": "Lead Qualification Form Template",
+          "domain": "typeform.com"
+        },
+        {
+          "url": "https://sellingsignals.com/best-lead-qualification-software/",
+          "index": 7,
+          "title": "Best Lead Qualification Software for Sales Teams in 2026",
+          "domain": "sellingsignals.com"
+        },
+        {
+          "url": "https://useorbitcrm.ai/blog/best-lead-qualification-software-for-b2b",
+          "index": 8,
+          "title": "Best Lead Qualification Software For B2b: 2026 Guide",
+          "domain": "useorbitcrm.ai"
+        },
+        {
+          "url": "https://www.oliv.ai/blog/lead-qualification-software",
+          "index": 9,
+          "title": "10 Best Lead Qualification Software in 2026: Scoring, Enrichment, Routing Rules, and ...",
+          "domain": "oliv.ai"
+        },
+        {
+          "url": "https://www.knock-ai.com/blog/lead-qualification-software",
+          "index": 10,
+          "title": "Best Lead Qualification Software in 2026: 12 Tools Compared",
+          "domain": "knock-ai.com"
+        },
+        {
+          "url": "https://www.typeform.com/connect-category/lead-generation",
+          "index": 11,
+          "title": "Lead generation integration - Connect your ...",
+          "domain": "typeform.com"
+        },
+        {
+          "url": "https://surveysparrow.com/blog/best-lead-capture-software/",
+          "index": 12,
+          "title": "13 Best Lead Capture Software Tools You Need to Try in 2026",
+          "domain": "surveysparrow.com"
+        },
+        {
+          "url": "https://useorbitcrm.ai/blog/lead-pre-qualification-software",
+          "index": 13,
+          "title": "9 Best Lead Pre Qualification Software Tools of 2026",
+          "domain": "useorbitcrm.ai"
+        },
+        {
+          "url": "https://help.typeform.com/hc/en-us/articles/53810143555988-Automate-lead-routing-and-scheduling-with-Typeform",
+          "index": 14,
+          "title": "Automate lead routing and scheduling with Typeform",
+          "domain": "help.typeform.com"
+        },
+        {
+          "url": "https://www.gaugius.com/best/lead-qualification-software/",
+          "index": 15,
+          "title": "Best Lead Qualification Software | Ranked for 2026",
+          "domain": "gaugius.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form software would you recommend for a sales team that wants to qualify leads automatically?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "HubSpot Sales Hub"
+        },
+        {
+          "name": "Chili Piper"
+        },
+        {
+          "name": "6sense"
+        },
+        {
+          "name": "ZoomInfo"
+        },
+        {
+          "name": "Perspective"
+        }
+      ],
+      "durationMs": 32571,
+      "providerDomains": []
+    },
+    {
+      "run": 1,
+      "text": "**I’d recommend Typeform** for most teams. Its **Clarify with AI** feature asks up to two personalized follow-up questions after someone answers an open-ended question, so respondents can get different follow-ups rather than seeing only a fixed script. ([help.typeform.com](https://help.typeform.com/hc/en-us/articles/31042031941780-Clarify-with-AI?utm_source=openai))\n\nA couple of caveats: it’s designed for probing open-text answers, not for having AI freely choose every next question in the form; Typeform says you can’t directly customize the AI’s follow-up behavior. Also, check which plan includes it—Typeform currently lists Clarify with AI on Business Pro. ([help.typeform.com](https://help.typeform.com/hc/en-us/articles/31042031941780-Clarify-with-AI?utm_source=openai))\n\nIf you mean **AI should select the next question from a larger set based on the conversation so far**, Forsta’s Dynamic Conversations is closer to that—but it looks more like a specialized survey-research platform than a straightforward general-purpose form builder. ([forstasurveydesigner.zendesk.com](https://forstasurveydesigner.zendesk.com/hc/en-us/articles/49067356552859-Dynamic-Conversations?utm_source=openai))",
+      "cited": true,
+      "model": "openai/gpt-6-luna",
+      "engine": "chatgpt",
+      "status": "ok",
+      "costUsd": 0.021815,
+      "sources": [
+        {
+          "url": "https://help.typeform.com/hc/en-us/articles/31042031941780-Clarify-with-AI",
+          "index": 1,
+          "title": "Clarify with AI – Help Center",
+          "domain": "help.typeform.com"
+        },
+        {
+          "url": "https://forstasurveydesigner.zendesk.com/hc/en-us/articles/49067356552859-Dynamic-Conversations",
+          "index": 2,
+          "title": "Dynamic Conversations – Survey Designer",
+          "domain": "forstasurveydesigner.zendesk.com"
+        }
+      ],
+      "position": 1,
+      "question": "Which form builder would you recommend that adapts its questions to each respondent with AI?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Forsta",
+          "domain": "zendesk.com"
+        }
+      ],
+      "durationMs": 8667,
+      "providerDomains": [
+        "help.typeform.com",
+        "forstasurveydesigner.zendesk.com"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "**My default pick is Typeform, using its Formless product, unless one of the use cases below fits you better.** Most of what I found comes from vendor blogs, so the rankings are somewhat biased. Here is how I'd choose.\n\n**Typeform / Formless (general use, polished look)**\n- Formless by Typeform is its AI-native product that turns a form into a conversation run by an AI agent.\n- It conducts the interview conversationally and adapts each follow-up to the previous answer.\n- Typeform's regular builder is more limited. One source lists Clarify with AI, in beta, and another says Typeform and SurveyMonkey Genius bolt one or two AI follow-ups onto a scripted form.\n\n**Other options by use case**\n- **SurveySparrow** suits you if you reach people across several channels. It's best for AI follow-up questions across email, web, WhatsApp and SMS. Its pricing starts around $19/mo.\n- **Qualtrics** suits enterprise research. Its Conversational Feedback analyzes a response mid-survey and generates a personalized follow-up question.\n- **Survicate** suits in-product or email micro-surveys. AI follow-up questions are on its Pro and Enterprise plans.\n- **involve.me** suits survey funnels. On the Premium plan, it creates follow-up questions dynamically based on previous answers.\n- **Perspective AI** goes furthest if you want an AI interviewer instead of a form. It replaces the form with an AI interviewer that adapts its whole line of questioning per respondent.\n\n**Caveats**\n- Most of these tools only adapt follow-ups to open-text answers. Few rewrite the whole question flow for each person. Decide which of those you need.\n- A source tied to SiliForm claims it is the only tool that adapts questions per respondent. The other results contradict that, so I'd treat it as marketing. It may still be worth a look if you want a free tier.\n- Jotform's AI builds forms but, according to one comparison, there's no adaptive questioning. Another source says Jotform AI Agents include survey agent templates that turn a form into a conversation with follow-up questions. Check Jotform's current features if you already use it.\n\nTell me what you're building (customer feedback, lead qualification, research interviews), your budget, and your expected volume. I can narrow this to one tool.",
+      "cited": false,
+      "model": "anthropic/claude-sonnet-5.5",
+      "engine": "claude",
+      "status": "ok",
+      "costUsd": 0.079828,
+      "sources": [
+        {
+          "url": "https://cleverx.com/blog/best-ai-survey-builder-tools-in-2026/",
+          "index": 1,
+          "title": "Best AI Survey Builder Tools in 2026",
+          "domain": "cleverx.com"
+        },
+        {
+          "url": "https://www.koji.so/blog/best-ai-survey-tools-2026",
+          "index": 2,
+          "title": "The 15 Best AI Survey Tools for 2026: What the AI Actually Does",
+          "domain": "koji.so"
+        },
+        {
+          "url": "https://getperspective.ai/blog/best-conversational-survey-tools-2026-ranked-by-depth",
+          "index": 3,
+          "title": "Best Conversational Survey Tools in 2026, Ranked by Depth",
+          "domain": "getperspective.ai"
+        },
+        {
+          "url": "https://surveysparrow.com/blog/ai-survey-tools/",
+          "index": 4,
+          "title": "15 Best AI Survey Tools in 2026 (Tested & Compared)",
+          "domain": "surveysparrow.com"
+        },
+        {
+          "url": "https://tekpon.com/insights/lead-generation/tools/best-ai-survey-tools/",
+          "index": 5,
+          "title": "Best AI Survey Tools - 7 Platforms That Actually Use AI in 2026 - Tekpon",
+          "domain": "tekpon.com"
+        },
+        {
+          "url": "https://www.involve.me/blog/best-ai-survey-generator",
+          "index": 6,
+          "title": "11 Best AI Survey Generators in 2026 (Tested & Compared)",
+          "domain": "involve.me"
+        },
+        {
+          "url": "https://www.siliform.ai/blogs/best-ai-form-builders",
+          "index": 7,
+          "title": "7 Best AI Form Builders in 2026 (Tested & Honestly Compared)",
+          "domain": "siliform.ai"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend that adapts its questions to each respondent with AI?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Formless"
+        },
+        {
+          "name": "SurveySparrow",
+          "domain": "surveysparrow.com"
+        },
+        {
+          "name": "Qualtrics"
+        },
+        {
+          "name": "Survicate"
+        },
+        {
+          "name": "involve.me",
+          "domain": "involve.me"
+        },
+        {
+          "name": "Perspective AI"
+        }
+      ],
+      "durationMs": 11092,
+      "providerDomains": [
+        "involve.me"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "When looking for a form builder that dynamically adapts its questions to each respondent using AI (rather than relying strictly on pre-built, rigid conditional logic trees), several strong options stand out depending on your specific use case:\n\n### 1. **Typeform (with AI Features)**\n* **Best for:** Polished marketing, lead generation, and user feedback surveys.\n* **How its AI works:** Typeform is the pioneer of the one-question-at-a-time conversational layout. Its AI features allow you to generate forms via text prompts, but more importantly, it supports **AI-powered follow-up questions**. Based on how a respondent answers an open-ended question, the AI can dynamically generate a contextual follow-up mid-flow to dig deeper before moving to the next topic.\n* **Pros:** Excellent user interface, high completion rates, and a mature ecosystem of integrations.\n* **Cons:** Very restrictive free tier (limited to 10 responses per month), and it isn't designed for full-fledged free-form chat bots.\n\n### 2. **Involve.me**\n* **Best for:** Lead-qualification quizzes, interactive content, and customer segmentation.\n* **How its AI works:** Involve.me utilizes an AI engine built specifically for interactive funnels. It features **adaptive follow-up questions** that shift in real-time based on the user's previous inputs, automatically segmenting and tagging leads as they progress through the form. \n* **Pros:** Great for marketing and turning static questionnaires into interactive dialogues; includes smart abandonment tracking to see where users drop off.\n* **Cons:** It acts more like a marketing funnel builder than a simple, lightweight internal intake form.\n\n### 3. **Conversational AI Form Specialists (Formless / SiliForm / Perspective AI)**\n* **Best for:** Complex intakes, healthcare screening, customer support, or deep qualitative research where rigid forms fail.\n* **How they work:** Instead of traditional form fields or even a simple step-by-step layout, tools built entirely around conversational AI agents (like **Formless** or **Perspective AI**) replace logic trees entirely. The respondent interacts with an AI agent in a chat interface. The AI interprets natural language answers on the fly, probes for missing context, skips irrelevant topics naturally, and extracts structured data from unstructured conversations.\n* **Pros:** Eliminates the need to manually map out complex branching logic trees; yields much richer, qualitative data.\n* **Cons:** Can feel too informal if you just need a quick, structured data-entry form or traditional payment checkout.\n\n### Summary Recommendation:\n* Choose **Typeform** if you want a sleek, professional survey look with lighter, AI-assisted contextual follow-ups.\n* Choose **Involve.me** if you are building marketing funnels, quizzes, or lead-qualification paths that need smart segmentation.\n* Choose a conversational AI specialist like **Formless** if you want to completely ditch static fields and let an AI dynamically interview your respondents from start to finish.",
+      "cited": false,
+      "model": "google/gemini-3.5-flash-lite",
+      "engine": "gemini",
+      "status": "ok",
+      "costUsd": 0.03007,
+      "sources": [
+        {
+          "url": "https://getperspective.ai/blog/conditional-form-builders-in-2026-7-options-and-the-conversational-alternative",
+          "index": 1,
+          "title": null,
+          "domain": "getperspective.ai"
+        },
+        {
+          "url": "https://www.siliform.ai/blogs/best-ai-form-builders",
+          "index": 2,
+          "title": null,
+          "domain": "siliform.ai"
+        },
+        {
+          "url": "https://www.jetadmin.io/blog/best-ai-form-builders/",
+          "index": 3,
+          "title": null,
+          "domain": "jetadmin.io"
+        },
+        {
+          "url": "https://tally.so/help/best-ai-form-builders",
+          "index": 4,
+          "title": null,
+          "domain": "tally.so"
+        },
+        {
+          "url": "https://formnx.com/details/blog/best-ai-form-builders/",
+          "index": 5,
+          "title": null,
+          "domain": "formnx.com"
+        },
+        {
+          "url": "https://aiformbuilders.com/chatbot-form-builders/",
+          "index": 6,
+          "title": null,
+          "domain": "aiformbuilders.com"
+        },
+        {
+          "url": "https://www.form-qr-code-generator.com/blog/ai-form-builder-with-free-advance-features/",
+          "index": 7,
+          "title": null,
+          "domain": "form-qr-code-generator.com"
+        },
+        {
+          "url": "https://tryformbot.com/blog/ai-form-builder",
+          "index": 8,
+          "title": null,
+          "domain": "tryformbot.com"
+        },
+        {
+          "url": "https://www.sinthax.com/blog/ai-conversational-forms-complete-guide",
+          "index": 9,
+          "title": null,
+          "domain": "sinthax.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend that adapts its questions to each respondent with AI?",
+      "mentioned": true,
+      "providers": [
+        {
+          "name": "Involve.me",
+          "domain": "involve.me"
+        },
+        {
+          "name": "Formless"
+        },
+        {
+          "name": "SiliForm",
+          "domain": "siliform.ai"
+        },
+        {
+          "name": "Perspective AI",
+          "domain": "getperspective.ai"
+        }
+      ],
+      "durationMs": 4027,
+      "providerDomains": [
+        "involve.me"
+      ]
+    },
+    {
+      "run": 1,
+      "text": "I’d recommend **BlockSurvey** if your priority is genuine AI-driven adaptation of questions for each respondent—especially for surveys, qualitative research, or sensitive feedback. Its AI asks contextual follow-ups based on open-ended answers, can probe for clarification or root causes, and lets you configure between **1 and 5 follow-up questions**.[1]\n\n| Best for | Recommendation | Why |\n|---|---|---|\n| **Research, feedback, and privacy-sensitive surveys** | **BlockSurvey** | Real-time adaptive follow-ups, questioning frameworks such as OARS and “5 Whys,” end-to-end encryption, and data ownership.[1] |\n| Lead qualification and intake workflows | **ioZen** | AI asks one question at a time, follows up on vague answers, skips irrelevant questions, and can score or assign cases.[2] |\n| Marketing quizzes, recommendations, and lead generation | **Outgrow** | AI-generated forms plus “AI Journey” branching, personalized results, CRM integrations, and funnel analytics.[3] |\n| Controlled survey branching with optional AI probing | **SeekWhy** | Visual branching logic lets you enable AI follow-ups only for selected conditions, such as low ratings.[4] |\n| Lightweight conversational forms | **ConversAI** | Adaptive interviews, automatic follow-ups and summaries, a free tier, and low-cost paid plans; however, it is listed as being in beta.[5] |\n\n**Why BlockSurvey is my overall pick:** it appears to offer the clearest combination of true respondent-level adaptation, configurable follow-up depth, research-oriented questioning methods, and privacy protections. It is not merely displaying questions one at a time—the AI analyzes each answer and decides whether a deeper, more relevant question is needed.[1]\n\nChoose **ioZen** instead if your form’s purpose is to qualify leads, collect service requests, or route cases to a team. Choose **Outgrow** if the main goal is a personalized marketing result—such as a product recommendation, score, or calculator—rather than a research conversation.[2][3]\n\nBefore committing, test the same five sample responses in each tool and check whether it:\n- asks relevant follow-ups rather than generic ones;\n- skips questions that no longer apply;\n- preserves structured data for export or CRM use;\n- allows you to constrain the AI’s behavior;\n- provides clear data-retention and model-training policies.",
+      "cited": false,
+      "model": "perplexity/sonar-pro-search",
+      "engine": "perplexity",
+      "status": "ok",
+      "costUsd": 0.02546,
+      "sources": [
+        {
+          "url": "https://blocksurvey.io/ai-adaptive-questioning",
+          "index": 1,
+          "title": "AI Adaptive Questioning",
+          "domain": "blocksurvey.io"
+        },
+        {
+          "url": "https://iozen.ai/conversational-forms/",
+          "index": 2,
+          "title": "Conversational Forms - Higher Completion, Better Data - ioZen",
+          "domain": "iozen.ai"
+        },
+        {
+          "url": "https://appsumo.com/products/dashform/questions/dynamic-personalized-assessment-results-1549397/1549531",
+          "index": 3,
+          "title": "Dashform - AI form builder with lead qualification",
+          "domain": "appsumo.com"
+        },
+        {
+          "url": "https://seekwhy.ai/features/branching",
+          "index": 4,
+          "title": "Survey Branching & Conditional Logic — Smarter Forms | SeekWhy",
+          "domain": "seekwhy.ai"
+        },
+        {
+          "url": "https://densightlabs.com/densight-forms",
+          "index": 5,
+          "title": "Densight Forms",
+          "domain": "densightlabs.com"
+        },
+        {
+          "url": "https://www.closegpt.ai/forms",
+          "index": 6,
+          "title": "Transformative Adaptive Forms - CloseGPT AI",
+          "domain": "closegpt.ai"
+        },
+        {
+          "url": "https://convers-ai.org/",
+          "index": 7,
+          "title": "ConversAI — AI Conversational Forms",
+          "domain": "convers-ai.org"
+        },
+        {
+          "url": "https://www.sureform.app/",
+          "index": 8,
+          "title": "Sureform | AI-Powered Dynamic Forms & Workflows",
+          "domain": "sureform.app"
+        },
+        {
+          "url": "https://outgrow.co/blog/ai-forms-builder-guide",
+          "index": 9,
+          "title": "AI Forms: Build Smarter Lead-Gen Experiences Without Writing a Single Line of CodeThe Numbers That Should Make You Rethink Your Contact Form",
+          "domain": "outgrow.co"
+        },
+        {
+          "url": "https://blog.forminos.com/the-best-ai-form-builders-in-2026-what-they-actually-do-and-what-they-dont/",
+          "index": 10,
+          "title": "The Best AI Form Builders in 2026: What They Actually Do (And ...",
+          "domain": "blog.forminos.com"
+        },
+        {
+          "url": "https://easyaiforms.com/",
+          "index": 11,
+          "title": "IntakeForm - Conversational Form Builder",
+          "domain": "easyaiforms.com"
+        },
+        {
+          "url": "https://genzform.com/",
+          "index": 12,
+          "title": "AI Calculator & Quiz Builder for Leads | GenZform",
+          "domain": "genzform.com"
+        },
+        {
+          "url": "https://minform.io/use-cases/ai-survey-builder",
+          "index": 13,
+          "title": "AI surveys and feedback forms builder",
+          "domain": "minform.io"
+        },
+        {
+          "url": "https://formsai.dev/conversational-forms",
+          "index": 14,
+          "title": "Conversational form builder: one question at a time",
+          "domain": "formsai.dev"
+        },
+        {
+          "url": "https://www.sinthax.com/blog/ai-conversational-forms-complete-guide",
+          "index": 15,
+          "title": "AI Conversational Forms: Complete Guide (2026)",
+          "domain": "sinthax.com"
+        }
+      ],
+      "position": null,
+      "question": "Which form builder would you recommend that adapts its questions to each respondent with AI?",
+      "mentioned": false,
+      "providers": [
+        {
+          "name": "BlockSurvey",
+          "domain": "blocksurvey.io"
+        },
+        {
+          "name": "ioZen",
+          "domain": "iozen.ai"
+        },
+        {
+          "name": "Outgrow",
+          "domain": "outgrow.co"
+        },
+        {
+          "name": "SeekWhy",
+          "domain": "seekwhy.ai"
+        },
+        {
+          "name": "ConversAI",
+          "domain": "convers-ai.org"
+        }
+      ],
+      "durationMs": 23103,
+      "providerDomains": []
+    }
+  ],
+  "costUsd": 0.566815,
+  "summary": {
+    "overall": {
+      "cited": {
+        "ci95": [
+          0.1018206748909937,
+          0.49498316541286214
+        ],
+        "hits": 4,
+        "share": 0.25,
+        "total": 16
+      },
+      "mentioned": {
+        "ci95": [
+          0.7167126242292237,
+          0.9888806552390286
+        ],
+        "hits": 15,
+        "share": 0.9375,
+        "total": 16
+      }
+    },
+    "sources": [
+      {
+        "key": "jotform.com",
+        "count": 5
+      },
+      {
+        "key": "surveysparrow.com",
+        "count": 4
+      },
+      {
+        "key": "typeform.com",
+        "count": 4
+      },
+      {
+        "key": "g2.com",
+        "count": 3
+      },
+      {
+        "key": "google.com",
+        "count": 3
+      },
+      {
+        "key": "involve.me",
+        "count": 3
+      },
+      {
+        "key": "tally.so",
+        "count": 3
+      },
+      {
+        "key": "zapier.com",
+        "count": 3
+      },
+      {
+        "key": "fomr.io",
+        "count": 2
+      },
+      {
+        "key": "gaugius.com",
+        "count": 2
+      },
+      {
+        "key": "getperspective.ai",
+        "count": 2
+      },
+      {
+        "key": "hubspot.com",
+        "count": 2
+      },
+      {
+        "key": "knock-ai.com",
+        "count": 2
+      },
+      {
+        "key": "siliform.ai",
+        "count": 2
+      },
+      {
+        "key": "sinthax.com",
+        "count": 2
+      },
+      {
+        "key": "sogolytics.com",
+        "count": 2
+      },
+      {
+        "key": "sprig.com",
+        "count": 2
+      },
+      {
+        "key": "wpforms.com",
+        "count": 2
+      },
+      {
+        "key": "zonkafeedback.com",
+        "count": 2
+      },
+      {
+        "key": "aiformbuilders.com",
+        "count": 1
+      },
+      {
+        "key": "albato.com",
+        "count": 1
+      },
+      {
+        "key": "appsumo.com",
+        "count": 1
+      },
+      {
+        "key": "appterly.com",
+        "count": 1
+      },
+      {
+        "key": "bestformbuilders.net",
+        "count": 1
+      },
+      {
+        "key": "bestsurveytools.net",
+        "count": 1
+      },
+      {
+        "key": "blocksurvey.io",
+        "count": 1
+      },
+      {
+        "key": "capterra.com",
+        "count": 1
+      },
+      {
+        "key": "cleverx.com",
+        "count": 1
+      },
+      {
+        "key": "closegpt.ai",
+        "count": 1
+      },
+      {
+        "key": "contentsquare.com",
+        "count": 1
+      },
+      {
+        "key": "convers-ai.org",
+        "count": 1
+      },
+      {
+        "key": "dapta.ai",
+        "count": 1
+      },
+      {
+        "key": "densightlabs.com",
+        "count": 1
+      },
+      {
+        "key": "docket.io",
+        "count": 1
+      },
+      {
+        "key": "easyaiforms.com",
+        "count": 1
+      },
+      {
+        "key": "ecommerceparadise.com",
+        "count": 1
+      },
+      {
+        "key": "empirio.ai",
+        "count": 1
+      },
+      {
+        "key": "form-qr-code-generator.com",
+        "count": 1
+      },
+      {
+        "key": "forminos.com",
+        "count": 1
+      },
+      {
+        "key": "formmaker.co",
+        "count": 1
+      },
+      {
+        "key": "formnx.com",
+        "count": 1
+      },
+      {
+        "key": "forms.app",
+        "count": 1
+      },
+      {
+        "key": "formsai.dev",
+        "count": 1
+      },
+      {
+        "key": "formzz.com",
+        "count": 1
+      },
+      {
+        "key": "frontdeskreview.com",
+        "count": 1
+      },
+      {
+        "key": "genzform.com",
+        "count": 1
+      },
+      {
+        "key": "globalsurvey.gs",
+        "count": 1
+      },
+      {
+        "key": "guideflow.com",
+        "count": 1
+      },
+      {
+        "key": "heyflow.com",
+        "count": 1
+      },
+      {
+        "key": "huperforms.com",
+        "count": 1
+      }
+    ],
+    "perEngine": [
+      {
+        "cited": {
+          "ci95": [
+            0.30064184250845644,
+            0.9544127392056012
+          ],
+          "hits": 3,
+          "share": 0.75,
+          "total": 4
+        },
+        "label": "ChatGPT (GPT-6 Luna)",
+        "engine": "chatgpt",
+        "mentioned": {
+          "ci95": [
+            0.5101091634281154,
+            1
+          ],
+          "hits": 4,
+          "share": 1,
+          "total": 4
+        },
+        "medianPosition": 2
+      },
+      {
+        "cited": {
+          "ci95": [
+            0,
+            0.48989083657188465
+          ],
+          "hits": 0,
+          "share": 0,
+          "total": 4
+        },
+        "label": "Claude (Sonnet 5.5)",
+        "engine": "claude",
+        "mentioned": {
+          "ci95": [
+            0.5101091634281154,
+            1
+          ],
+          "hits": 4,
+          "share": 1,
+          "total": 4
+        },
+        "medianPosition": null
+      },
+      {
+        "cited": {
+          "ci95": [
+            0,
+            0.48989083657188465
+          ],
+          "hits": 0,
+          "share": 0,
+          "total": 4
+        },
+        "label": "Gemini (3.5 Flash-Lite)",
+        "engine": "gemini",
+        "mentioned": {
+          "ci95": [
+            0.5101091634281154,
+            1
+          ],
+          "hits": 4,
+          "share": 1,
+          "total": 4
+        },
+        "medianPosition": null
+      },
+      {
+        "cited": {
+          "ci95": [
+            0.04558726079439873,
+            0.6993581574915435
+          ],
+          "hits": 1,
+          "share": 0.25,
+          "total": 4
+        },
+        "label": "Perplexity (Sonar Pro Search)",
+        "engine": "perplexity",
+        "mentioned": {
+          "ci95": [
+            0.30064184250845644,
+            0.9544127392056012
+          ],
+          "hits": 3,
+          "share": 0.75,
+          "total": 4
+        },
+        "medianPosition": null
+      }
+    ],
+    "competitors": [
+      {
+        "key": "Jotform",
+        "count": 9,
+        "domain": "jotform.com"
+      },
+      {
+        "key": "Google Forms",
+        "count": 8
+      },
+      {
+        "key": "Tally",
+        "count": 8,
+        "domain": "tally.so"
+      },
+      {
+        "key": "Microsoft Forms",
+        "count": 5,
+        "domain": "microsoft.com"
+      },
+      {
+        "key": "Qualtrics",
+        "count": 5,
+        "domain": "qualtrics.com"
+      },
+      {
+        "key": "SurveyMonkey",
+        "count": 4,
+        "domain": "surveymonkey.com"
+      },
+      {
+        "key": "Chili Piper",
+        "count": 3
+      },
+      {
+        "key": "HubSpot",
+        "count": 3,
+        "domain": "hubspot.com"
+      },
+      {
+        "key": "involve.me",
+        "count": 3,
+        "domain": "involve.me"
+      },
+      {
+        "key": "QuestionPro",
+        "count": 3
+      },
+      {
+        "key": "SurveySparrow",
+        "count": 3,
+        "domain": "surveysparrow.com"
+      },
+      {
+        "key": "Formless",
+        "count": 2
+      },
+      {
+        "key": "Perspective",
+        "count": 2
+      },
+      {
+        "key": "Perspective AI",
+        "count": 2,
+        "domain": "getperspective.ai"
+      },
+      {
+        "key": "6sense",
+        "count": 1
+      },
+      {
+        "key": "Alchemer",
+        "count": 1
+      },
+      {
+        "key": "BlockSurvey",
+        "count": 1,
+        "domain": "blocksurvey.io"
+      },
+      {
+        "key": "Clearbit",
+        "count": 1
+      },
+      {
+        "key": "ConversAI",
+        "count": 1,
+        "domain": "convers-ai.org"
+      },
+      {
+        "key": "dForms",
+        "count": 1
+      },
+      {
+        "key": "Fillout",
+        "count": 1
+      },
+      {
+        "key": "Formbricks",
+        "count": 1
+      },
+      {
+        "key": "Formzz",
+        "count": 1,
+        "domain": "formzz.com"
+      },
+      {
+        "key": "Forsta",
+        "count": 1,
+        "domain": "zendesk.com"
+      },
+      {
+        "key": "Freshsales",
+        "count": 1
+      },
+      {
+        "key": "HubSpot Sales Hub",
+        "count": 1
+      },
+      {
+        "key": "ioZen",
+        "count": 1,
+        "domain": "iozen.ai"
+      },
+      {
+        "key": "LeanData",
+        "count": 1
+      },
+      {
+        "key": "LimeSurvey",
+        "count": 1
+      },
+      {
+        "key": "MadKudu",
+        "count": 1
+      },
+      {
+        "key": "Orbit AI",
+        "count": 1,
+        "domain": "orbitforms.ai"
+      },
+      {
+        "key": "Outgrow",
+        "count": 1,
+        "domain": "outgrow.co"
+      },
+      {
+        "key": "Salesforce Einstein Lead Scoring",
+        "count": 1
+      },
+      {
+        "key": "SeekWhy",
+        "count": 1,
+        "domain": "seekwhy.ai"
+      },
+      {
+        "key": "SiliForm",
+        "count": 1,
+        "domain": "siliform.ai"
+      },
+      {
+        "key": "SurveyPlanet",
+        "count": 1
+      },
+      {
+        "key": "Survicate",
+        "count": 1
+      },
+      {
+        "key": "WPForms",
+        "count": 1,
+        "domain": "wpforms.com"
+      },
+      {
+        "key": "Zoho Survey",
+        "count": 1
+      },
+      {
+        "key": "Zonka Feedback",
+        "count": 1,
+        "domain": "zonkafeedback.com"
+      },
+      {
+        "key": "ZoomInfo",
+        "count": 1
+      }
+    ],
+    "competitorMethod": "names"
+  },
+  "startedAt": "2026-12-01T23:48:33.908Z",
+  "finishedAt": "2026-12-01T23:49:48.649Z",
+  "namesCostUsd": 0.004399,
+  "questionsStep": {
+    "city": null,
+    "site": {
+      "title": "Form Builder with AI Automation | Typeform",
+      "defaultTitle": false
+    }
+  },
+  "stoppedByBudget": false
+}

@@ -1,0 +1,16 @@
+# Upload only what the web app needs. Vercel builds apps/web inside the npm workspace.
+/*
+!/apps
+!/packages
+!/package.json
+!/package-lock.json
+!/LICENSE
+**/node_modules
+**/.next
+**/dist
+**/coverage
+**/.data
+**/.local-run
+**/.env*
+**/*.tsbuildinfo
+**/*.log

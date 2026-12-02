@@ -1,0 +1,153 @@
+{
+ "note": "Real response of perplexity/sonar-pro-search through OpenRouter, 2026-12-02, question about solid wood furniture made to measure. Shortened: only the lines with footnotes, ids and usage removed. Names, web addresses and people of the small businesses replaced by invented ones (no real business of these names).",
+ "model": "perplexity/sonar-pro-search",
+ "choices": [
+  {
+   "message": {
+    "role": "assistant",
+    "content": "**Meine erste Wahl wäre Holz-Kumpel** – besonders, wenn du einen etablierten Anbieter mit großer Auswahl, Maßanfertigung und vielen dokumentierten Kundenbewertungen suchst. Der Anbieter fertigt in Bayern, bietet Möbel und Holzdetails nach Maß an und weist 12.480 Rezensionen mit durchschnittlich 4,70/5 aus.[10]\n| **Holz-Kumpel** | Tische, Regale und Wohnmöbel online | Sehr viele Kundenbewertungen, Maßanfertigungen, Fertigung in Bayern[10] |\n| **FaserHolz** | Möbel aus regionaler deutscher Eiche | Eigene Werkstatt in Berlin-Brandenburg, deutsche Eiche aus kontrollierter Forstwirtschaft, individuelle Fertigung nach Bestellung[1][4] |\n| **Die Möbeltüftler** | Konsequente Regionalität und individuelle Einzelanfertigungen | Holz aus der Frankenalb, eigener Zuschnitt und Verarbeitung, regionale Fertigung seit 1994[7] |\n| **Schreinerei Lindenkamp** | Individuelle Komplettlösungen in klassischer Schreinerqualität | Maßanfertigung, teils Holz aus eigenem Wald, sehr viele angegebene Kundenbewertungen[5] |\n| **OakAndOwl** | Hochwertige Esstische aus Eiche oder Nussbaum | Handgefertigt auf Bestellung, Holz aus dem Schwarzwald, Lieferung direkt aus der Werkstatt[2] |",
+    "annotations": [
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://faser-holz.de/faq-qualitaet-nachhaltigkeit/",
+       "title": "FAQ Qualität & Nachhaltigkeit – Nachhaltige Vollholzmöbel",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.oak-and-owl.com/",
+       "title": "OakAndOwl: Maßgefertigte Vollholzmöbel",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://kernholzwerk.de/informationen/13-unternehmen",
+       "title": "Unternehmen - Kernholzwerk",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://faser-holz.de/",
+       "title": "Vollholzmöbel nach Maß aus Eiche | Manufaktur FaserHolz",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://schreinerei-lindenkamp.de/vollholzmoebel/",
+       "title": "Schreiner Vollholzmöbel nach Maß in der Eifel | Lindenkamp",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://wohnfaden.de/",
+       "title": "Vollholzmöbel nach Maß gefertigt [WOHNFADEN]",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.die-moebeltueftler.de/startseite.html",
+       "title": "Vollholzmöbel und Vollholzküchen in Einzelanfertigung",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.trustpilot.com/review/kernmoebel24.de",
+       "title": "Read Customer Service Reviews of kernmoebel24.de",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.onkel-fritz.com/",
+       "title": "Onkel Fritz Möbelmanufaktur: Nachhaltige Möbel aus Vollholz",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.holz-kumpel.de/produkt-kategorie/haus-und-wohnen/",
+       "title": "Möbel aus Vollholz für dein Zuhause | Holz-Kumpel",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://holzmanufaktur-krummholz.de/collections/alle-produkte",
+       "title": "Unsere Produktkategorien",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://velto-manufaktur.de/moebel/esszimmer/esstische/vollholztisch-premium-nach-mass-oxford.html",
+       "title": "Vollholztisch premium nach Maß Oxford - Velto-Manufaktur.de",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.rautenwerk-design.com/de/vollholzmoebel-nach-mass/",
+       "title": "Exquisite Vollholzmöbel nach Maß",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.onkel-fritz.com/nachhaltig-wohnen-mit-moebeln-aus-vollholz/",
+       "title": "Nachhaltige Möbel für ökologisches Wohnen | Bio Möbel",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.reiher-moebelwerkstatt.de/",
+       "title": "Individuelle Vollholzküchen und Vollholzmöbel nach Maß",
+       "start_index": 0,
+       "end_index": 0
+      }
+     }
+    ]
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "cost": 0.02843
+ }
+}

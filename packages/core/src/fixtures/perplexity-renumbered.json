@@ -1,0 +1,153 @@
+{
+ "note": "Real response of perplexity/sonar-pro-search through OpenRouter, 2026-12-02, question: Welchen Schreiner im Emmental würdest du für massgefertigte Möbel empfehlen? Shortened: ids and usage details removed. Names, web addresses and people of the small businesses replaced by invented ones (no real business of these names).",
+ "model": "perplexity/sonar-pro-search",
+ "choices": [
+  {
+   "message": {
+    "role": "assistant",
+    "content": "Für **massgefertigte Möbel im Emmental** würde ich als erste Adresse die **Brunnhalder Schreinerei AG in Langnau** anfragen – besonders, wenn du Wert auf **Tannenholz, individuelle Gestaltung und Fertigung in der eigenen Werkstatt** legst. Das Unternehmen begleitet Kundinnen und Kunden bei Design, Oberflächen, Farben und Formen und fertigt daraus langlebige Einzelstücke.[1]\n\nJe nach Projekt kommen auch diese Betriebe infrage:\n\n- **Schreinerei Gaukler GmbH, Sumiswald:** Gute Wahl für individuelle Möbel, Einbauschränke und umfassenden Innenausbau. Der Betrieb bietet Beratung, Planung und Ausführung aus einer Hand an.[2]\n- **Wydenmatt Schreinerei und Holzbau GmbH, Wasen im Emmental:** Interessant für Möbel nach Mass, Spezialanfertigungen und Projekte, bei denen zusätzlich Innenausbau oder Renovationsarbeiten nötig sind. Der Familienbetrieb verfügt laut eigener Angabe über mehr als 40 Jahre Erfahrung.[3]\n- **Gerzbacher Schreinerei AG, Häusernmoos:** Spezialisiert auf individuelle Möbel und massgefertigte Türen; laut Anbieter werden auch Einzelstücke realisiert, die im Handel nicht erhältlich sind.[4]\n- **HL Hubelmatter Holzhandwerk GmbH, Bärau:** Bietet individuelle Möbel, Küchen sowie weitere Schreinerarbeiten und eignet sich daher gut für ein grösseres Innenausbauprojekt.[5]\n\n**Meine konkrete Empfehlung:**\n\n- Für einen **Esstisch, ein Sideboard oder einen Schrank aus Tannenholz:** Brunnhalder.\n- Für einen **Einbauschrank oder ein Möbel im Rahmen eines Umbaus:** Gaukler oder Wydenmatt.\n- Für ein **komplettes Innenausbauprojekt:** HL Hubelmatter oder Gerzbacher.\n\nIch würde bei zwei bis drei Betrieben dieselbe Anfrage mit **Massen, gewünschtem Holz, Oberflächenbehandlung, Fotos des Raums und Budgetrahmen** einreichen. So lassen sich Preis, Gestaltungsvorschlag und Lieferfrist fair vergleichen. Die Anbieterinformationen belegen Angebot und Spezialisierung, ersetzen aber keine Prüfung aktueller Referenzen oder einer verbindlichen Offerte.",
+    "annotations": [
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://hubelmatter-holzhandwerk.ch/schreinerei-emmental",
+       "title": "Schreinerei, Parkett, Fenster und Türen",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.ofri.ch/suche/BE/Langnau-im-Emmental/Schreinerei",
+       "title": "Suchen Sie Schreinereien in Langnau im Emmental?",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.wydenmatt-holz.ch/",
+       "title": "Wydenmatt Schreinerei und Holzbau GmbH",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.gerzbacher-schreinerei.ch/",
+       "title": "Schreiner - Gerzbacher Schreinerei AG - Emmental",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.schreinerei-holvima.ch/",
+       "title": "Holvima AG: Ihre führende Schreinerei | Emmen",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.brettcam.ch/",
+       "title": "bei der Schreinerei Brättlisberger - brettcams Webseite!",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.kerbwerk.ch/referenzen/diverse-schreinerarbeiten",
+       "title": "Schreinerei kerbwerk - Küchen, Möbel, Innenausbau - Langnau im Emmental",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.brunnhalder-schreinerei.ch/angebot/tannenholzmoebel",
+       "title": "Tannenholzmöbel - Brunnhalder Schreinerei AG",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.local.ch/de/d/rueegsauschachen/3415/schreinerei/schreinerei-baertholzer-gmbh-Zx8yW6vU4tS2rQ0pO9nM7l",
+       "title": "Schreinerei Bärtholzer GmbH - Rüegsauschachen",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.marktindex.ch/bauen-wohnen/schoener-wohnen/praechtige-tannenholzschraenke-nach-mass/",
+       "title": "Möbel Fluehbacher: Prächtige Tannenholzschränke nach Mass",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.wohnstudiobodenacher.ch/",
+       "title": "wohnstudiobodenacher.ch; Küchenbau I Möbel nach Mass, Bern, Biel, Burgdorf, Emmental | Wohnstudio Bodenacher AG",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.schreinerei-gaukler.ch/",
+       "title": "Schreinerei Gaukler GmbH",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.holzfux-schreiner.ch/",
+       "title": "holzfux schreiner – Tannenholz Schreinerei – natürlich geschreinert",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://handwerker.ch/firmen/schreinerei-spaenli-gmbh/1234",
+       "title": "Schreinerei Spänli GmbH | SBI-Rating: 6.31 / 10 | Degersheim Schreiner, ...",
+       "start_index": 0,
+       "end_index": 0
+      }
+     },
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.ofri.ch/suche/lu/emmen/schreinerei",
+       "title": "Die 10 besten Schreinereien in Emmen",
+       "start_index": 0,
+       "end_index": 0
+      }
+     }
+    ]
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "cost": 0.02671
+ }
+}

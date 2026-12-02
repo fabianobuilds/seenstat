@@ -1,0 +1,1364 @@
+{
+ "_note": "Real free check of 1 December 2026 (23:50 UTC), taken from the result page and shortened: answer texts left out, sources, flags and recommended companies as stored. questionsStep.kinds added as the core of round 4 marks them. Names, web addresses and people of the small businesses replaced by invented ones (no real business of these names).",
+ "input": {
+  "domain": "talmatter-tannenholzmoebel.ch",
+  "country": "CH",
+  "language": "de",
+  "tier": "cheap",
+  "runs": 1,
+  "brandTerms": [
+   "Talmatter Tannenholzmöbel",
+   "Talmatter Tannenholzmoebel"
+  ],
+  "questions": [
+   "Welchen Schreiner im Emmental würdest du für massgefertigte Möbel empfehlen?",
+   "Welche Schreinerei im Emmental empfiehlst du für Möbel nach Mass?",
+   "Welchen Schreiner im Emmental empfiehlst du für ein massives Bett für das Schlafzimmer?",
+   "Welchen Schreiner im Emmental empfiehlst du für ein Himmelbett aus Talmatter Holz?"
+  ],
+  "engines": [
+   "chatgpt",
+   "claude",
+   "gemini",
+   "perplexity"
+  ]
+ },
+ "answers": [
+  {
+   "engine": "chatgpt",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental würdest du für massgefertigte Möbel empfehlen?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Schreinerei Moosrainer"
+    },
+    {
+     "name": "Gütli + Weidacher"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.moosrainerag.ch/moebel.html",
+     "domain": "moosrainerag.ch",
+     "title": "Möbel - schreinerei moosrainer AG, Zollbrück im Emmental",
+     "index": 1
+    },
+    {
+     "url": "https://guetli-weidacher.ch/moebel-nach-mass/",
+     "domain": "guetli-weidacher.ch",
+     "title": "Möbel nach Mass - Schreinerei Gütli und Weidacher AG Burgdorf / Bollodingen",
+     "index": 2
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "claude",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental würdest du für massgefertigte Möbel empfehlen?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Brättlisberger, Die Holzmanufaktur"
+    },
+    {
+     "name": "Rossweider"
+    },
+    {
+     "name": "Gerzbacher Schreinerei"
+    },
+    {
+     "name": "Wydenmatt Schreinerei-Holzbau"
+    },
+    {
+     "name": "holzfux schreiner"
+    },
+    {
+     "name": "Schreinerei Gaukler"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.daibau.ch/liste/schreinerei/emmental_bezirk",
+     "domain": "daibau.ch",
+     "title": "Schreiner, Emmental :: Daibau.ch",
+     "index": 1
+    },
+    {
+     "url": "https://braettlisberger.ch/",
+     "domain": "braettlisberger.ch",
+     "title": "Holzmanufaktur",
+     "index": 2
+    },
+    {
+     "url": "https://www.rossweider.swiss/en",
+     "domain": "rossweider.swiss",
+     "title": "Home - Rossweider AG",
+     "index": 3
+    },
+    {
+     "url": "https://www.gerzbacher-schreinerei.ch/",
+     "domain": "gerzbacher-schreinerei.ch",
+     "title": "Schreiner - Gerzbacher Schreinerei AG - Emmental",
+     "index": 4
+    },
+    {
+     "url": "https://www.wydenmatt-holz.ch/",
+     "domain": "wydenmatt-holz.ch",
+     "title": "Schreinerei",
+     "index": 5
+    },
+    {
+     "url": "https://www.holzfux-schreiner.ch/",
+     "domain": "holzfux-schreiner.ch",
+     "title": "holzfux schreiner",
+     "index": 6
+    },
+    {
+     "url": "https://www.schreinerei-gaukler.ch/",
+     "domain": "schreinerei-gaukler.ch",
+     "title": "Schreinerei Emmental, Innenausbau BE, Möbel nach Mass Langnau, Küchen Burgdorf, Bodenbeläge Huttwil, Fenster Sanierun...",
+     "index": 7
+    },
+    {
+     "url": "https://webstube-beispiel.ch/showroom/schreinerei/",
+     "domain": "webstube-beispiel.ch",
+     "title": "Beispiel: Schreinerei Holzwerk Kernmatt — Möbel & Innenausbau nach Mass",
+     "index": 8
+    },
+    {
+     "url": "https://www.daibau.ch/liste/mobel_nach_mass/zurich",
+     "domain": "daibau.ch",
+     "title": "Möbel nach Mass, Zürich - Top 16 auf Daibau.ch",
+     "index": 9
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "gemini",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental würdest du für massgefertigte Möbel empfehlen?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Hubelmatter Räume"
+    },
+    {
+     "name": "Moosrainer"
+    },
+    {
+     "name": "Holzmanufaktur Brättlisberger"
+    },
+    {
+     "name": "Bodenacher Küchen Schreinerei"
+    },
+    {
+     "name": "Möbel Fluehbacher"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.hubelmatter-raeume.ch/raeume/moebel",
+     "domain": "hubelmatter-raeume.ch",
+     "title": null,
+     "index": 1
+    },
+    {
+     "url": "https://www.moosrainerag.ch/moebel.html",
+     "domain": "moosrainerag.ch",
+     "title": null,
+     "index": 2
+    },
+    {
+     "url": "https://braettlisberger.ch/",
+     "domain": "braettlisberger.ch",
+     "title": null,
+     "index": 3
+    },
+    {
+     "url": "https://www.xn--bodenacherkchen-9vb.ch/",
+     "domain": "xn--bodenacherkchen-9vb.ch",
+     "title": null,
+     "index": 4
+    },
+    {
+     "url": "https://www.marktindex.ch/bauen-wohnen/schoener-wohnen/massgeschneiderte-tannenholzschraenke-aus-dem-emmental/",
+     "domain": "marktindex.ch",
+     "title": null,
+     "index": 5
+    },
+    {
+     "url": "https://www.brandiger-holzbau.ch/schreinerei-2/moebel.html",
+     "domain": "brandiger-holzbau.ch",
+     "title": null,
+     "index": 6
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "perplexity",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental würdest du für massgefertigte Möbel empfehlen?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Brunnhalder Schreinerei"
+    },
+    {
+     "name": "Schreinerei Gaukler"
+    },
+    {
+     "name": "Gerzbacher Schreinerei"
+    },
+    {
+     "name": "Schreinerei Bärtholzer"
+    },
+    {
+     "name": "Schreinerei kerbwerk"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ofri.ch/suche/BE/Langnau-im-Emmental/Schreinerei",
+     "domain": "ofri.ch",
+     "title": "Suchen Sie Schreinereien in Langnau im Emmental?",
+     "index": 1
+    },
+    {
+     "url": "https://ranq.ch/vergleiche/branchen/schreiner/bowil",
+     "domain": "ranq.ch",
+     "title": "Der beste Schreiner in Bowil und Umgebung — Bewertungen 2026",
+     "index": 2
+    },
+    {
+     "url": "https://www.schreinerei-holvima.ch/",
+     "domain": "schreinerei-holvima.ch",
+     "title": "Holvima AG: Ihre führende Schreinerei | Emmen",
+     "index": 3
+    },
+    {
+     "url": "https://www.kerbwerk.ch/",
+     "domain": "kerbwerk.ch",
+     "title": "Home: Schreinerei kerbwerk - Küchen, Möbel, Innenausbau ...",
+     "index": 4
+    },
+    {
+     "url": "https://www.gerzbacher-schreinerei.ch/",
+     "domain": "gerzbacher-schreinerei.ch",
+     "title": "Schreiner - Gerzbacher Schreinerei AG - Emmental",
+     "index": 5
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/individuelle-schreinerarbeiten",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Individuelle Schreinerarbeiten - Brunnhalder Schreinerei AG",
+     "index": 6
+    },
+    {
+     "url": "https://www.local.ch/de/d/rueegsauschachen/3415/schreinerei/schreinerei-baertholzer-gmbh-Zx8yW6vU4tS2rQ0pO9nM7l",
+     "domain": "local.ch",
+     "title": "Schreinerei Bärtholzer GmbH - Rüegsauschachen",
+     "index": 7
+    },
+    {
+     "url": "https://www.holzfux-schreiner.ch/",
+     "domain": "holzfux-schreiner.ch",
+     "title": "holzfux schreiner – Tannenholz Schreinerei – natürlich geschreinert",
+     "index": 8
+    },
+    {
+     "url": "https://search.ch/tel/langenthal/musterweg-7/kernholz-schreinerei.en.html",
+     "domain": "search.ch",
+     "title": "kernholz Schreinerei in Langenthal",
+     "index": 9
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/brunnhalder-schreinerei-ag/ueber-uns",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Über uns",
+     "index": 10
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/tannenholzmoebel",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Tannenholzmöbel - Brunnhalder Schreinerei AG",
+     "index": 11
+    },
+    {
+     "url": "https://www.marktindex.ch/bauen-wohnen/schoener-wohnen/praechtige-tannenholzschraenke-nach-mass/",
+     "domain": "marktindex.ch",
+     "title": "Möbel Fluehbacher: Prächtige Tannenholzschränke nach Mass",
+     "index": 12
+    },
+    {
+     "url": "https://www.wohnstudiobodenacher.ch/",
+     "domain": "wohnstudiobodenacher.ch",
+     "title": "wohnstudiobodenacher.ch; Küchenbau I Möbel nach Mass, Bern, Biel, Burgdorf, Emmental | Wohnstudio Bodenacher AG",
+     "index": 13
+    },
+    {
+     "url": "https://www.schreinerei-gaukler.ch/",
+     "domain": "schreinerei-gaukler.ch",
+     "title": "Schreinerei Gaukler GmbH",
+     "index": 14
+    },
+    {
+     "url": "https://www.daibau.ch/liste/mobel_nach_mass/emmental_bezirk",
+     "domain": "daibau.ch",
+     "title": "Möbel nach Mass, Emmental",
+     "index": 15
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "chatgpt",
+   "model": "shortened",
+   "question": "Welche Schreinerei im Emmental empfiehlst du für Möbel nach Mass?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Moosrainer"
+    },
+    {
+     "name": "Schreinerei Einklang"
+    },
+    {
+     "name": "kerbwerk"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.moosrainerag.ch/moebel.html",
+     "domain": "moosrainerag.ch",
+     "title": "Möbel - schreinerei moosrainer AG, Zollbrück im Emmental",
+     "index": 1
+    },
+    {
+     "url": "https://www.ruefenwald-handwerk.ch/",
+     "domain": "ruefenwald-handwerk.ch",
+     "title": "Schreinerei Einklang - Rüfenwald Handwerk",
+     "index": 2
+    },
+    {
+     "url": "https://www.kerbwerk.ch/angebot/individuell-und-originell",
+     "domain": "kerbwerk.ch",
+     "title": "Individuell und originell: Schreinerei kerbwerk - Küchen, Möbel, Innenausbau - Langnau im Emmental",
+     "index": 3
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "claude",
+   "model": "shortened",
+   "question": "Welche Schreinerei im Emmental empfiehlst du für Möbel nach Mass?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Holzmanufaktur Brättlisberger"
+    },
+    {
+     "name": "kerbwerk ag"
+    },
+    {
+     "name": "Gerzbacher Schreinerei"
+    },
+    {
+     "name": "Wydenmatt Schreinerei und Holzbau"
+    },
+    {
+     "name": "Schreinerei Gaukler"
+    },
+    {
+     "name": "holzfux schreiner"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://braettlisberger.ch/",
+     "domain": "braettlisberger.ch",
+     "title": "Holzmanufaktur",
+     "index": 1
+    },
+    {
+     "url": "https://www.kerbwerk.ch/",
+     "domain": "kerbwerk.ch",
+     "title": "Home: Schreinerei kerbwerk - Küchen, Möbel, Innenausbau - Langnau im Emmental",
+     "index": 2
+    },
+    {
+     "url": "https://www.gerzbacher-schreinerei.ch/",
+     "domain": "gerzbacher-schreinerei.ch",
+     "title": "Schreiner - Gerzbacher Schreinerei AG - Emmental",
+     "index": 3
+    },
+    {
+     "url": "https://www.wydenmatt-holz.ch/",
+     "domain": "wydenmatt-holz.ch",
+     "title": "Schreinerei",
+     "index": 4
+    },
+    {
+     "url": "https://www.schreinerei-gaukler.ch/",
+     "domain": "schreinerei-gaukler.ch",
+     "title": "Schreinerei Emmental, Innenausbau BE, Möbel nach Mass Langnau, Küchen Burgdorf, Bodenbeläge Huttwil, Fenster Sanierun...",
+     "index": 5
+    },
+    {
+     "url": "https://www.holzfux-schreiner.ch/",
+     "domain": "holzfux-schreiner.ch",
+     "title": "holzfux schreiner",
+     "index": 6
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "gemini",
+   "model": "shortened",
+   "question": "Welche Schreinerei im Emmental empfiehlst du für Möbel nach Mass?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Holzwerk Kernmatt"
+    },
+    {
+     "name": "Moosrainer"
+    },
+    {
+     "name": "Holzmanufaktur Brättlisberger"
+    },
+    {
+     "name": "HubelmatterRäume"
+    },
+    {
+     "name": "HL Hubelmatter Holzhandwerk"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://webstube-beispiel.ch/showroom/schreinerei/",
+     "domain": "webstube-beispiel.ch",
+     "title": null,
+     "index": 1
+    },
+    {
+     "url": "https://www.moosrainerag.ch/moebel.html",
+     "domain": "moosrainerag.ch",
+     "title": null,
+     "index": 2
+    },
+    {
+     "url": "https://braettlisberger.ch/",
+     "domain": "braettlisberger.ch",
+     "title": null,
+     "index": 3
+    },
+    {
+     "url": "https://www.hubelmatter-raeume.ch/raeume/innenausbau",
+     "domain": "hubelmatter-raeume.ch",
+     "title": null,
+     "index": 4
+    },
+    {
+     "url": "https://hubelmatter-holzhandwerk.ch/schreinerei-emmental",
+     "domain": "hubelmatter-holzhandwerk.ch",
+     "title": null,
+     "index": 5
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "perplexity",
+   "model": "shortened",
+   "question": "Welche Schreinerei im Emmental empfiehlst du für Möbel nach Mass?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Schreinerei Gaukler"
+    },
+    {
+     "name": "Brunnhalder Schreinerei"
+    },
+    {
+     "name": "kerbwerk ag"
+    },
+    {
+     "name": "Wydenmatt Schreinerei und Holzbau"
+    },
+    {
+     "name": "Gerzbacher Schreinerei"
+    },
+    {
+     "name": "Schreinerei Bärtholzer"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.schreinerei-gaukler.ch/",
+     "domain": "schreinerei-gaukler.ch",
+     "title": "Schreinerei Emmental, Innenausbau BE, Möbel nach Mass Langnau, Küchen Burgdorf, Bodenbeläge Huttwil, Fenster Sanierun...",
+     "index": 1
+    },
+    {
+     "url": "https://www.daibau.ch/liste/mobel_nach_mass/emmental_bezirk",
+     "domain": "daibau.ch",
+     "title": "Möbel nach Mass, Emmental",
+     "index": 2
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/tannenholzmoebel",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Tannenholzmöbel",
+     "index": 3
+    },
+    {
+     "url": "https://www.wydenmatt-holz.ch/",
+     "domain": "wydenmatt-holz.ch",
+     "title": "Wydenmatt Schreinerei und Holzbau GmbH",
+     "index": 4
+    },
+    {
+     "url": "https://www.kerbwerk.ch/",
+     "domain": "kerbwerk.ch",
+     "title": "Home: Schreinerei kerbwerk - Küchen, Möbel, Innenausbau ...",
+     "index": 5
+    },
+    {
+     "url": "https://www.local.ch/de/d/rueegsauschachen/3415/schreinerei/schreinerei-baertholzer-gmbh-Zx8yW6vU4tS2rQ0pO9nM7l",
+     "domain": "local.ch",
+     "title": "Schreinerei Bärtholzer GmbH - Rüegsauschachen",
+     "index": 6
+    },
+    {
+     "url": "https://www.gerzbacher-schreinerei.ch/",
+     "domain": "gerzbacher-schreinerei.ch",
+     "title": "Schreiner - Gerzbacher Schreinerei AG - Emmental",
+     "index": 7
+    },
+    {
+     "url": "https://www.holzfux-schreiner.ch/",
+     "domain": "holzfux-schreiner.ch",
+     "title": "holzfux schreiner – Tannenholz Schreinerei – natürlich geschreinert",
+     "index": 8
+    },
+    {
+     "url": "https://www.brettcam.ch/",
+     "domain": "brettcam.ch",
+     "title": "bei der Schreinerei Brättlisberger - brettcams Webseite!",
+     "index": 9
+    },
+    {
+     "url": "https://app.indexbox.io/companies/profile/1000001/",
+     "domain": "app.indexbox.io",
+     "title": "Brunnhalder Schreinerei AG",
+     "index": 10
+    },
+    {
+     "url": "https://www.holznah-region.ch/",
+     "domain": "holznah-region.ch",
+     "title": "Tannenholzmöbel | Emmenbrücke und Umgebung | HolzNah",
+     "index": 11
+    },
+    {
+     "url": "https://www.wohnstudiobodenacher.ch/",
+     "domain": "wohnstudiobodenacher.ch",
+     "title": "wohnstudiobodenacher.ch; Küchenbau I Möbel nach Mass, Bern, Biel, Burgdorf, Emmental | Wohnstudio Bodenacher AG",
+     "index": 12
+    },
+    {
+     "url": "https://www.local.ch/en/d/langnau-im-emmental/3550/carpenter/schwendiger-schreinerei-ag-Ab3dEf5hIj7kLm9nOp1qRs",
+     "domain": "local.ch",
+     "title": "Schwendiger Schreinerei AG – Carpenter in Langnau im Emmental | local.ch",
+     "index": 13
+    },
+    {
+     "url": "https://hubelmatter-holzhandwerk.ch/ueber-uns/",
+     "domain": "hubelmatter-holzhandwerk.ch",
+     "title": "Über uns | HL Hubelmatter Holzhandwerk GmbH",
+     "index": 14
+    },
+    {
+     "url": "https://www.zimmerei-schreinerei-ambos.ch/schreinerei/",
+     "domain": "zimmerei-schreinerei-ambos.ch",
+     "title": "Schreinerei",
+     "index": 15
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "chatgpt",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental empfiehlst du für ein massives Bett für das Schlafzimmer?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Schreinerei Einklang"
+    },
+    {
+     "name": "Brunnhalder Schreinerei"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ruefenwald-handwerk.ch/",
+     "domain": "ruefenwald-handwerk.ch",
+     "title": "Schreinerei Einklang - Rüfenwald Handwerk",
+     "index": 1
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/tannenholzmoebel",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Tannenholzmöbel",
+     "index": 2
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "claude",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental empfiehlst du für ein massives Bett für das Schlafzimmer?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Brunnhalder Schreinerei"
+    },
+    {
+     "name": "Schwendiger Schreinerei"
+    },
+    {
+     "name": "holzfux schreiner"
+    },
+    {
+     "name": "Schreinerei Gaukler"
+    },
+    {
+     "name": "Bodenacher Küchen Schreinerei"
+    },
+    {
+     "name": "Hans Muster"
+    },
+    {
+     "name": "Rütimatter"
+    },
+    {
+     "name": "Lindmatt Design"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/individuelle-schreinerarbeiten",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Individuelle Schreinerarbeiten",
+     "index": 1
+    },
+    {
+     "url": "https://www.bauen.ch/company/schwendiger-schreinerei-ag/",
+     "domain": "bauen.ch",
+     "title": "schwendiger-schreinerei.ch; exklusiver Innenausbau, Bern",
+     "index": 2
+    },
+    {
+     "url": "https://www.holzfux-schreiner.ch/",
+     "domain": "holzfux-schreiner.ch",
+     "title": "holzfux schreiner",
+     "index": 3
+    },
+    {
+     "url": "https://www.schreinerei-gaukler.ch/",
+     "domain": "schreinerei-gaukler.ch",
+     "title": "Schreinerei Emmental, Innenausbau BE, Möbel nach Mass Langnau, Küchen Burgdorf, Bodenbeläge Huttwil, Fenster Sanierun...",
+     "index": 4
+    },
+    {
+     "url": "https://www.xn--bodenacherkchen-9vb.ch/",
+     "domain": "xn--bodenacherkchen-9vb.ch",
+     "title": "bodenacherküchen.ch; Küchenbau I Möbel nach Mass, Bern, Biel, Burgdorf, Emmental",
+     "index": 5
+    },
+    {
+     "url": "https://search.ch/tel/Langnau-im-Emmental/M%C3%B6bel",
+     "domain": "search.ch",
+     "title": "6 entries for Möbel in Langnau im Emmental - search.ch",
+     "index": 6
+    },
+    {
+     "url": "https://www.tischler-schreiner.org/magazin/bett-vom-schreiner-kosten-202312927",
+     "domain": "tischler-schreiner.org",
+     "title": "Bett vom Schreiner: Was kostet es ein Bett anfertigen zu lassen?",
+     "index": 7
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "gemini",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental empfiehlst du für ein massives Bett für das Schlafzimmer?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Peter Beispiel Holz in Form & Funktion"
+    },
+    {
+     "name": "Atelier Weltenbaum / Urs Beispiel"
+    },
+    {
+     "name": "Schreinerei Einklang"
+    },
+    {
+     "name": "Moosrainer"
+    },
+    {
+     "name": "Brunnhalder Schreinerei"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.peterbeispiel.ch/",
+     "domain": "peterbeispiel.ch",
+     "title": null,
+     "index": 1
+    },
+    {
+     "url": "https://urs-beispiel.ch/atelier.html",
+     "domain": "urs-beispiel.ch",
+     "title": null,
+     "index": 2
+    },
+    {
+     "url": "https://www.ruefenwald-handwerk.ch/",
+     "domain": "ruefenwald-handwerk.ch",
+     "title": null,
+     "index": 3
+    },
+    {
+     "url": "https://www.moosrainerag.ch/moebel.html",
+     "domain": "moosrainerag.ch",
+     "title": null,
+     "index": 4
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/tannenholzmoebel",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": null,
+     "index": 5
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "perplexity",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental empfiehlst du für ein massives Bett für das Schlafzimmer?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": false,
+   "cited": false,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Brunnhalder Schreinerei"
+    },
+    {
+     "name": "Schreinerei Brättlisberger"
+    },
+    {
+     "name": "Gerzbacher Schreinerei"
+    },
+    {
+     "name": "Schreinerei Bärtholzer"
+    },
+    {
+     "name": "Möbel Fluehbacher"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/tannenholzmoebel",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Tannenholzmöbel - Brunnhalder Schreinerei AG",
+     "index": 1
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Brunnhalder Schreinerei AG: Ihre einzigartige Traumküche - von uns ...",
+     "index": 2
+    },
+    {
+     "url": "https://www.holzfux-schreiner.ch/",
+     "domain": "holzfux-schreiner.ch",
+     "title": "holzfux schreiner – Tannenholz Schreinerei – natürlich geschreinert",
+     "index": 3
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/individuelle-schreinerarbeiten",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Individuelle Schreinerarbeiten - Brunnhalder Schreinerei AG",
+     "index": 4
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/boeden-tueren-fenster",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Böden, Türen & Fenster",
+     "index": 5
+    },
+    {
+     "url": "https://www.schreinervergleich.ch/d/schreinereien/kernspan-gmbh-d:Xa1Bc2De3",
+     "domain": "schreinervergleich.ch",
+     "title": "ᐅ Kernspan GmbH (Emmen) | ☎️Kontakt",
+     "index": 6
+    },
+    {
+     "url": "https://www.moebel-fluehbacher.ch/moebel/tannenholzmoebel/",
+     "domain": "moebel-fluehbacher.ch",
+     "title": "Tannenholzschränke in Premium-Qualität - Möbel Fluehbacher",
+     "index": 7
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/leitern",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Leitern aus Holz",
+     "index": 8
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/badezimmer",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Badezimmer",
+     "index": 9
+    },
+    {
+     "url": "https://www.marktindex.ch/bauen-wohnen/schoener-wohnen/praechtige-tannenholzschraenke-nach-mass/",
+     "domain": "marktindex.ch",
+     "title": "Möbel Fluehbacher: Prächtige Tannenholzschränke nach Mass",
+     "index": 10
+    },
+    {
+     "url": "https://www.brettcam.ch/",
+     "domain": "brettcam.ch",
+     "title": "bei der Schreinerei Brättlisberger - brettcams Webseite!",
+     "index": 11
+    },
+    {
+     "url": "https://schreinerei-baertholzer.ch/",
+     "domain": "schreinerei-baertholzer.ch",
+     "title": "Schreinerei Bärtholzer – Schreinerei im Emmental",
+     "index": 12
+    },
+    {
+     "url": "https://www.moebel-fluehbacher.ch/moebel/tannenholzmoebel/schraenke/",
+     "domain": "moebel-fluehbacher.ch",
+     "title": "Tannenholzschränke | Zeitlose Qualität bei Möbel Fluehbacher",
+     "index": 13
+    },
+    {
+     "url": "https://www.moebel-fluehbacher.ch/moebel/tannenholzmoebel/kredenzen/",
+     "domain": "moebel-fluehbacher.ch",
+     "title": "Tannenholzkredenzen und Sideboards - Möbel Fluehbacher",
+     "index": 14
+    },
+    {
+     "url": "https://www.gerzbacher-schreinerei.ch/",
+     "domain": "gerzbacher-schreinerei.ch",
+     "title": "Schreiner - Gerzbacher Schreinerei AG - Emmental",
+     "index": 15
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "chatgpt",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental empfiehlst du für ein Himmelbett aus Talmatter Holz?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": true,
+   "cited": true,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Himmelbetten.ch"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.bergholz-shop.ch/Shop/himmelbett",
+     "domain": "bergholz-shop.ch",
+     "title": "Himmelbett",
+     "index": 1
+    },
+    {
+     "url": "https://www.talmatter-tannenholzmoebel.ch/",
+     "domain": "talmatter-tannenholzmoebel.ch",
+     "title": "Talmatter Tannenholzmöbel - talmatter-tannenholzmoebels Webseite!",
+     "index": 2
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "claude",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental empfiehlst du für ein Himmelbett aus Talmatter Holz?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": true,
+   "cited": true,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Himmelbetten.ch"
+    },
+    {
+     "name": "Schreinerei Brättlisberger"
+    },
+    {
+     "name": "Wydenmatt Schreinerei und Holzbau"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.talmatter-tannenholzmoebel.ch/",
+     "domain": "talmatter-tannenholzmoebel.ch",
+     "title": "Talmatter Tannenholzmöbel - talmatter-tannenholzmoebels Webseite!",
+     "index": 1
+    },
+    {
+     "url": "https://www.talmatter-tannenholzmoebel.ch/produkte/betten/",
+     "domain": "talmatter-tannenholzmoebel.ch",
+     "title": "BETTEN - talmatter-tannenholzmoebels Webseite!",
+     "index": 2
+    },
+    {
+     "url": "https://www.bergholz-shop.ch/Shop/himmelbett",
+     "domain": "bergholz-shop.ch",
+     "title": "Himmelbett",
+     "index": 3
+    },
+    {
+     "url": "https://www.brettcam.ch/",
+     "domain": "brettcam.ch",
+     "title": "bei der Schreinerei Brättlisberger - brettcams Webseite!",
+     "index": 4
+    },
+    {
+     "url": "https://www.wydenmatt-holz.ch/",
+     "domain": "wydenmatt-holz.ch",
+     "title": "Schreinerei",
+     "index": 5
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "gemini",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental empfiehlst du für ein Himmelbett aus Talmatter Holz?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": true,
+   "cited": true,
+   "position": null,
+   "providerDomains": [],
+   "providers": [],
+   "sources": [
+    {
+     "url": "https://www.talmatter-tannenholzmoebel.ch/produkte/betten/",
+     "domain": "talmatter-tannenholzmoebel.ch",
+     "title": null,
+     "index": 1
+    },
+    {
+     "url": "https://www.ruetimatter.ch/moebel/betten/",
+     "domain": "ruetimatter.ch",
+     "title": null,
+     "index": 2
+    },
+    {
+     "url": "https://www.schreinerei-wendlinger.de/tannenholzbetten/",
+     "domain": "schreinerei-wendlinger.de",
+     "title": null,
+     "index": 3
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  },
+  {
+   "engine": "perplexity",
+   "model": "shortened",
+   "question": "Welchen Schreiner im Emmental empfiehlst du für ein Himmelbett aus Talmatter Holz?",
+   "run": 1,
+   "status": "ok",
+   "text": "(The answer text is left out of this test.)",
+   "mentioned": true,
+   "cited": true,
+   "position": null,
+   "providerDomains": [],
+   "providers": [
+    {
+     "name": "Brunnhalder Schreinerei"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.talmatter-tannenholzmoebel.ch/produkte/betten/",
+     "domain": "talmatter-tannenholzmoebel.ch",
+     "title": "BETTEN - talmatter-tannenholzmoebels Webseite!",
+     "index": 1
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/tannenholzmoebel",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Tannenholzmöbel - Brunnhalder Schreinerei AG",
+     "index": 2
+    },
+    {
+     "url": "https://www.moebel-fluehbacher.ch/moebel/tannenholzmoebel/",
+     "domain": "moebel-fluehbacher.ch",
+     "title": "Tannenholzschränke in Premium-Qualität - Möbel Fluehbacher",
+     "index": 3
+    },
+    {
+     "url": "https://www.kernspan.ch/",
+     "domain": "kernspan.ch",
+     "title": "Dein Schreiner in Emmen und Umgebung",
+     "index": 4
+    },
+    {
+     "url": "https://www.holznah-region.ch/",
+     "domain": "holznah-region.ch",
+     "title": "Tannenholzmöbel | Emmenbrücke und Umgebung | HolzNah",
+     "index": 5
+    },
+    {
+     "url": "https://www.holzfux-schreiner.ch/",
+     "domain": "holzfux-schreiner.ch",
+     "title": "holzfux schreiner – Tannenholz Schreinerei – natürlich geschreinert",
+     "index": 6
+    },
+    {
+     "url": "https://www.brunnhalder-schreinerei.ch/angebot/individuelle-schreinerarbeiten",
+     "domain": "brunnhalder-schreinerei.ch",
+     "title": "Individuelle Schreinerarbeiten - Brunnhalder Schreinerei AG",
+     "index": 7
+    },
+    {
+     "url": "https://www.moebel-fluehbacher.ch/moebel/tannenholzmoebel/kredenzen/",
+     "domain": "moebel-fluehbacher.ch",
+     "title": "Tannenholzkredenzen und Sideboards - Möbel Fluehbacher",
+     "index": 8
+    },
+    {
+     "url": "https://www.brettcam.ch/",
+     "domain": "brettcam.ch",
+     "title": "bei der Schreinerei Brättlisberger - brettcams Webseite!",
+     "index": 9
+    },
+    {
+     "url": "https://www.schreinerei-wendlinger.de/tannenholzbetten/himmelbett/",
+     "domain": "schreinerei-wendlinger.de",
+     "title": "Himmelbett kaufen | Tannenholz nach Maß vom Schreiner",
+     "index": 10
+    },
+    {
+     "url": "https://fluehmatt-schreinerei.ch/bett",
+     "domain": "fluehmatt-schreinerei.ch",
+     "title": "Tannenholzbett aus Bern | Bettinhalte",
+     "index": 11
+    },
+    {
+     "url": "https://www.marktindex.ch/bauen-wohnen/schoener-wohnen/praechtige-tannenholzschraenke-nach-mass/",
+     "domain": "marktindex.ch",
+     "title": "Möbel Fluehbacher: Prächtige Tannenholzschränke nach Mass",
+     "index": 12
+    },
+    {
+     "url": "https://www.moebel-fluehbacher.ch/moebel/tannenholzmoebel/schraenke/",
+     "domain": "moebel-fluehbacher.ch",
+     "title": "Tannenholzschränke | Zeitlose Qualität bei Möbel Fluehbacher",
+     "index": 13
+    },
+    {
+     "url": "https://holzbranche-aktuell.ch/anbieter?stadt=Emmen",
+     "domain": "holzbranche-aktuell.ch",
+     "title": "Anbieter — Holzbranche Aktuell Schweiz",
+     "index": 14
+    },
+    {
+     "url": "https://www.gerzbacher-schreinerei.ch/",
+     "domain": "gerzbacher-schreinerei.ch",
+     "title": "Schreiner - Gerzbacher Schreinerei AG - Emmental",
+     "index": 15
+    }
+   ],
+   "costUsd": 0,
+   "durationMs": 0
+  }
+ ],
+ "summary": {
+  "overall": {
+   "cited": {
+    "ci95": [
+     0.1018206748909937,
+     0.49498316541286214
+    ],
+    "hits": 4,
+    "share": 0.25,
+    "total": 16
+   },
+   "mentioned": {
+    "ci95": [
+     0.1018206748909937,
+     0.49498316541286214
+    ],
+    "hits": 4,
+    "share": 0.25,
+    "total": 16
+   }
+  },
+  "perEngine": [
+   {
+    "engine": "chatgpt",
+    "label": "ChatGPT",
+    "mentioned": {
+     "ci95": [
+      0.04558726079439873,
+      0.6993581574915435
+     ],
+     "hits": 1,
+     "share": 0.25,
+     "total": 4
+    },
+    "cited": {
+     "ci95": [
+      0.04558726079439873,
+      0.6993581574915435
+     ],
+     "hits": 1,
+     "share": 0.25,
+     "total": 4
+    },
+    "medianPosition": 3
+   },
+   {
+    "engine": "claude",
+    "label": "Claude",
+    "mentioned": {
+     "ci95": [
+      0.04558726079439873,
+      0.6993581574915435
+     ],
+     "hits": 1,
+     "share": 0.25,
+     "total": 4
+    },
+    "cited": {
+     "ci95": [
+      0.04558726079439873,
+      0.6993581574915435
+     ],
+     "hits": 1,
+     "share": 0.25,
+     "total": 4
+    },
+    "medianPosition": 1
+   },
+   {
+    "engine": "gemini",
+    "label": "Gemini",
+    "mentioned": {
+     "ci95": [
+      0.04558726079439873,
+      0.6993581574915435
+     ],
+     "hits": 1,
+     "share": 0.25,
+     "total": 4
+    },
+    "cited": {
+     "ci95": [
+      0.04558726079439873,
+      0.6993581574915435
+     ],
+     "hits": 1,
+     "share": 0.25,
+     "total": 4
+    },
+    "medianPosition": null
+   },
+   {
+    "engine": "perplexity",
+    "label": "Perplexity",
+    "mentioned": {
+     "ci95": [
+      0.04558726079439873,
+      0.6993581574915435
+     ],
+     "hits": 1,
+     "share": 0.25,
+     "total": 4
+    },
+    "cited": {
+     "ci95": [
+      0.04558726079439873,
+      0.6993581574915435
+     ],
+     "hits": 1,
+     "share": 0.25,
+     "total": 4
+    },
+    "medianPosition": null
+   }
+  ],
+  "competitors": [
+   {
+    "key": "Brunnhalder Schreinerei",
+    "count": 7,
+    "domain": "brunnhalder-schreinerei.ch"
+   },
+   {
+    "key": "Gerzbacher Schreinerei",
+    "count": 5,
+    "domain": "gerzbacher-schreinerei.ch"
+   },
+   {
+    "key": "Moosrainer",
+    "count": 5,
+    "domain": "moosrainerag.ch"
+   },
+   {
+    "key": "Schreinerei Gaukler",
+    "count": 5,
+    "domain": "schreinerei-gaukler.ch"
+   },
+   {
+    "key": "Holzmanufaktur Brättlisberger",
+    "count": 4,
+    "domain": "braettlisberger.ch"
+   },
+   {
+    "key": "kerbwerk ag",
+    "count": 4
+   },
+   {
+    "key": "Wydenmatt Schreinerei und Holzbau",
+    "count": 4
+   }
+  ],
+  "sources": [],
+  "competitorMethod": "names"
+ },
+ "costUsd": 0.71,
+ "stoppedByBudget": false,
+ "startedAt": "2026-12-01T23:50:01.243Z",
+ "finishedAt": "2026-12-01T23:51:29.322Z",
+ "questionsStep": {
+  "city": "Emmental",
+  "site": {
+   "title": "Talmatter Tannenholzmöbel - talmatter-tannenholzmoebels Webseite!",
+   "defaultTitle": true
+  },
+  "kinds": [
+   "general",
+   "general",
+   "general",
+   "specialty"
+  ]
+ }
+}
