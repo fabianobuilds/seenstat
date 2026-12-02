@@ -6,6 +6,7 @@ import { exampleTexts } from "@/lib/example";
 import { CACHE_DAYS, CHECKS_PER_IP_PER_DAY, ENGINES, IP_HASH_KEEP_DAYS, QUESTION_COUNT, RESULT_KEEP_DAYS } from "@/lib/limits";
 import { modelsText } from "@/lib/models";
 import { reportEmail } from "@/lib/operator";
+import { jsonLd, structuredData } from "@/lib/seo";
 import { LICENSE_URL, REPO_URL } from "@/lib/site";
 
 // The model names appear once on this page, in the answer to "Which models do you ask?".
@@ -13,6 +14,8 @@ const FREE_MODELS = modelsText("cheap");
 const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
 const word = (n: number) => WORDS[n] ?? String(n);
 const EXAMPLE = exampleTexts();
+const DESCRIPTION =
+  "Free check: see how often ChatGPT, Claude, Gemini and Perplexity name your company when a customer asks, and whom they recommend instead.";
 
 const FAQ: { q: string; a: string; points?: string[]; removal?: boolean }[] = [
   {
@@ -65,6 +68,7 @@ export default function HomePage() {
   const email = reportEmail();
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(structuredData(DESCRIPTION)) }} />
       <section className="container hero">
         <div className="hero-text">
           <h1>Do AI assistants recommend your company?</h1>

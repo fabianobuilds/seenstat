@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { siteVerification } from "@/lib/seo";
 import { LICENSE_URL, REPO_URL, siteUrl } from "@/lib/site";
 import "@fontsource-variable/geist";
 import "@fontsource-variable/geist-mono";
@@ -16,7 +17,8 @@ export const metadata: Metadata = {
   description:
     "Free check: see how often ChatGPT, Claude, Gemini and Perplexity name your company when a customer asks, and whom they recommend instead.",
   openGraph: { siteName: "Seenstat", type: "website" },
-  twitter: { card: "summary_large_image" },
+  twitter: { card: "summary_large_image", site: "@fabianobuilds" },
+  verification: siteVerification(),
 };
 
 export const viewport: Viewport = {

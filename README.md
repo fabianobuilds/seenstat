@@ -1,6 +1,16 @@
 # Seenstat
 
+<p>
+  <a href="https://seenstat.com"><img alt="Free check at seenstat.com" src="https://img.shields.io/badge/free%20check-seenstat.com-111111?style=flat"></a>
+  <a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-111111?style=flat"></a>
+  <a href="https://x.com/fabianobuilds"><img alt="Follow @fabianobuilds on X" src="https://img.shields.io/badge/X-%40fabianobuilds-111111?style=flat&logo=x&logoColor=white"></a>
+</p>
+
 Measure how often ChatGPT, Claude, Gemini and Perplexity name your company when potential customers ask them.
+
+<img src="docs/terminal.svg" alt="Seenstat checks typeform.com: ChatGPT names it in 3 of 4 answers, Claude 3 of 4, Gemini 4 of 4, Perplexity 4 of 4" width="100%">
+
+<sub>The numbers above are from a real check of typeform.com on 2 December 2026 (four questions, one answer per AI and question); the full report is under [Example](#example).</sub>
 
 Seenstat asks neutral buyer questions ("Which project tool would you recommend for a small agency?") to each AI with web search turned on, then counts in how many answers your company is **named**, whether your site is **cited** as a source, **who is recommended instead** and **where the AIs read**. It runs on your own OpenRouter key: you pay the AI providers directly, usually a few cents per answer.
 
