@@ -10,11 +10,15 @@ describe("what search engines read", () => {
     expect(String(robots().sitemap)).toMatch(/\/sitemap\.xml$/);
   });
   it("describes the app without the operator and escapes the JSON for a script tag", () => {
+    const before = process.env.OPERATOR_NAME;
+    process.env.OPERATOR_NAME = "Example Operator Ltd";
     const data = structuredData("Free check </script><script>alert(1)</script>");
+    if (before === undefined) delete process.env.OPERATOR_NAME;
+    else process.env.OPERATOR_NAME = before;
     const text = jsonLd(data);
     expect(text).not.toContain("</script>");
     expect(JSON.parse(text)["@type"]).toBe("SoftwareApplication");
-    expect(JSON.stringify(data)).not.toMatch(/frascati|gmbh/i);
+    expect(JSON.stringify(data)).not.toContain("Example Operator");
   });
   it("sets verification tags only from plausible values", () => {
     expect(siteVerification({})).toEqual({});
