@@ -969,8 +969,11 @@ describe("the kind of each question, the category in every question and no word 
     expect(result.brandTerms).toEqual(["Talmatter Tannenholzmöbel"]);
     // The prompt forbids every word of the name, also the one that says what the business makes.
     expect(fake.calls[0]?.prompt).toContain('not even inside a longer word, without exception: "talmatter", "tannenholzmoebel"');
-    expect(fake.calls[0]?.prompt).toContain("They are words of the name: never use them in a question.");
     expect(fake.calls[0]?.prompt).not.toContain("may be used in general questions");
+    // The words of the name it lists as words of the offer are no rule for the questions: the forbidden ones are listed above,
+    // and the kind of business may be used (round 9: "never use them" made the model avoid "Analytics" and "Forms").
+    expect(fake.calls[0]?.prompt).not.toContain("They are words of the name: never use them in a question.");
+    expect(fake.calls[0]?.prompt).toContain('Words that only say what kind of software or business it is ("forms", "analytics", "scheduling", "Schreinerei") are no words of the name');
     // Neither a street address, nor a phone number, nor the region as a word of its own on the page.
     expect(result.site?.contact).toEqual({ address: false, phone: false, place: false });
   });
@@ -1088,5 +1091,137 @@ describe("the kind of each question, the category in every question and no word 
     const category = categoryOf({ url: "", title: "Form Builder with AI Automation | Formwerk", description: "Build forms. We focus on research teams.", siteName: null, headings: [], lang: "en", places: [], text: null });
     expect([...category.focusWords]).toEqual(["research", "teams"]);
     expect(category.words.has("research")).toBe(false);
+  });
+});
+
+describe("drafts for well-known kinds of websites (round 9)", () => {
+  // Like a big free form builder on 2026-12-02: 3 of 4 real drafts failed with "only 0 general questions". The model listed
+  // "Forms" as a word of the name and, told never to use those, asked for survey and questionnaire builders instead.
+  const quillo = `<html lang="en"><head><title>Quillo - Create Beautiful Forms for Free | Unlimited Forms &amp; Submissions</title>
+<meta name="description" content="The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed."></head>
+<body><h1>The simplest way to create forms</h1><h2>A form builder like no other</h2><p>Say goodbye to boring forms and surveys. Build everything from surveys to quizzes to lead generation forms. Collect files, signatures and payments.</p></body></html>`;
+  const reply = (questions: DraftedQuestion[]) =>
+    jsonResponse(completion(JSON.stringify({ brand: "Quillo", brandTerms: ["Quillo"], category: "online form builder", local: false, city: null, otherBrands: ["Typeform", "Google Forms"], categoryWords: ["Forms"], questions }), { cost: 0.002 }));
+
+  it("tells the next draft why each question was dropped and which words of the category a general question may use", async () => {
+    let n = 0;
+    const fake = fakeFetch({
+      homepage: quillo,
+      chat: () => {
+        n += 1;
+        return n === 1
+          ? reply([
+              general("Which online survey builder would you recommend?", "Build everything from surveys to quizzes"),
+              general("Which online questionnaire builder would you recommend?", "The simplest way to create forms"),
+              general("Which online form builder would you recommend?", "The simplest way to create beautiful, professional forms in seconds."),
+              general("Which online form builder would you recommend for a small team?", "The simplest way to create forms"),
+              specialty("Which online form builder would you recommend for collecting files?", "Collect files, signatures and payments."),
+            ])
+          : reply([
+              general("Which free form builder would you recommend for unlimited submissions?", "Unlimited forms, unlimited submissions, forever free."),
+              specialty("Which online form builder would you recommend for collecting signatures?", "Collect files, signatures and payments."),
+            ]);
+      },
+    });
+    const result = await suggestQuestions({ domain: "quillo.so", count: 4 }, { openrouterKey: TEST_KEY, fetch: fake.fetch });
+    expect(fake.calls).toHaveLength(2);
+    // The first prompt no longer forbids the words of the name that say what it offers, and allows the kind of software.
+    expect(fake.calls[0]?.prompt).not.toContain("Only 0 general");
+    expect(fake.calls[0]?.prompt).toContain('Words that only say what kind of software or business it is ("forms", "analytics"');
+    const second = fake.calls[1]?.prompt ?? "";
+    expect(second).toContain('- Which online survey builder would you recommend? (does not name the category of the website ("forms"))');
+    expect(second).toContain("- Which online questionnaire builder would you recommend? (uses words that are not on the page: questionnaire)");
+    // The plain question and the one for a small team are one: one general question passed.
+    expect(second).toContain("Only 1 general question passed the checks, at least 2 are needed");
+    expect(second).toContain('"Forms", "Free", "Unlimited", "Submissions"');
+    expect(second).toContain('Every question, general or not, must contain one of these words for the kind of software or business, as it is: "forms".');
+    expect(result.questions).toEqual([
+      "Which online form builder would you recommend?",
+      "Which free form builder would you recommend for unlimited submissions?",
+      "Which online form builder would you recommend for collecting files?",
+      "Which online form builder would you recommend for collecting signatures?",
+    ]);
+    expect(result.questionKinds).toEqual(["general", "general", "specialty", "specialty"]);
+    expect(result.costUsd).toBe(0.004);
+  });
+
+  it("drafts a third time when the second draft brought new questions that the checks dropped", async () => {
+    // Like a big scheduling tool on 2026-12-02: the second draft left out "scheduling" in every question, and the code stopped.
+    const slotwise = `<html lang="en"><head><title>Meeting Scheduling Software and AI Meeting Tools | Slotwise</title>
+<meta name="description" content="Slotwise connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up."></head>
+<body><h1>All the work around meetings, handled.</h1><h2>Built for people whose work runs on meetings</h2><p>Share a booking link with anyone.</p></body></html>`;
+    const answer = (questions: DraftedQuestion[]) =>
+      jsonResponse(completion(JSON.stringify({ brand: "Slotwise", brandTerms: ["Slotwise"], category: "meeting scheduling software", local: false, city: null, otherBrands: [], categoryWords: [], questions }), { cost: 0.002 }));
+    let n = 0;
+    const fake = fakeFetch({
+      homepage: slotwise,
+      chat: () => {
+        n += 1;
+        if (n === 1) {
+          return answer([
+            general("Which meeting scheduling software would you recommend?", "Meeting Scheduling Software and AI Meeting Tools"),
+            // The same need: one general question.
+            general("Which meeting scheduling software would you recommend for people whose work runs on meetings?", "Built for people whose work runs on meetings"),
+            specialty("Which meeting scheduling software would you recommend for sharing a booking link?", "Share a booking link with anyone."),
+          ]);
+        }
+        if (n === 2) {
+          return answer([
+            general("Which meeting management software would you recommend?", "contact management, and follow-up."),
+            general("Which meeting notetaking software would you recommend?", "meeting prep to notetaking"),
+          ]);
+        }
+        return answer([general("Which scheduling software would you recommend for meeting payments?", "from scheduling, payments, and meeting prep")]);
+      },
+    });
+    const result = await suggestQuestions({ domain: "slotwise.com", count: 4 }, { openrouterKey: TEST_KEY, fetch: fake.fetch });
+    expect(fake.calls).toHaveLength(3);
+    expect(fake.calls[2]?.prompt).toContain('- Which meeting management software would you recommend? (does not name the category of the website ("scheduling"))');
+    expect(result.questions).toEqual([
+      "Which meeting scheduling software would you recommend?",
+      "Which scheduling software would you recommend for meeting payments?",
+      "Which meeting scheduling software would you recommend for sharing a booking link?",
+    ]);
+    expect(result.questionKinds).toEqual(["general", "general", "specialty"]);
+    expect(result.costUsd).toBe(0.006);
+  });
+
+  it("asks a page whose title names no kind of software by a word of its description", async () => {
+    // Like a big note and wiki app: the title is advertising, the description says what it is.
+    const mindhall = `<html lang="en"><head><title>A shared brain for your team and agents | Mindhall</title>
+<meta name="description" content="Mindhall is where your company’s knowledge and context lives so your team and agents can get more done, faster."></head>
+<body><h1>A shared brain for your team and agents.</h1><h2>Bring all your context together</h2><p>With docs, projects, meetings, and tools together, your team and agents work off the same info.</p></body></html>`;
+    const fake = fakeFetch({
+      homepage: mindhall,
+      chat: () =>
+        jsonResponse(
+          completion(
+            JSON.stringify({
+              brand: "Mindhall",
+              brandTerms: ["Mindhall"],
+              category: "team knowledge software",
+              local: false,
+              city: null,
+              otherBrands: [],
+              categoryWords: [],
+              questions: [
+                general("Which team knowledge software would you recommend?", "your company’s knowledge and context lives"),
+                // The description only in the use: no kind of software is asked for.
+                general("Which software would you recommend for keeping company knowledge in one place?", "your company’s knowledge and context lives"),
+                general("Which software would you recommend as a shared brain for a team?", "A shared brain for your team and agents."),
+                specialty("Which knowledge software would you recommend for docs and projects?", "With docs, projects, meetings, and tools together"),
+              ],
+            }),
+            { cost: 0.002 },
+          ),
+        ),
+    });
+    const result = await suggestQuestions({ domain: "mindhall.so", count: 4 }, { openrouterKey: TEST_KEY, fetch: fake.fetch });
+    expect(result.questions).toEqual([
+      "Which team knowledge software would you recommend?",
+      "Which software would you recommend as a shared brain for a team?",
+      "Which knowledge software would you recommend for docs and projects?",
+    ]);
+    expect(result.questionKinds).toEqual(["general", "general", "specialty"]);
   });
 });

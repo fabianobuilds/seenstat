@@ -82,9 +82,9 @@ export function retryFrom(createdAt: Date | string): Date {
  */
 export const AGENCY_PLAN = {
   status: "planned",
-  currency: "CHF",
+  currency: "USD",
   basePerMonth: 49,
-  perClientPerMonth: 39,
+  perClientPerMonth: 19,
   questionsPerClient: 10,
   frequency: "weekly",
   reportLanguages: ["English", "German"],

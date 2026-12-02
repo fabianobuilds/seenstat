@@ -62,8 +62,8 @@ describe("texts of the site", () => {
     expect(features).toMatch(/competitors you choose/);
     expect(features).toMatch(/history/);
     expect(features).toContain("A monthly report as PDF with your own logo, in English and German");
-    expect(AGENCY_PRICE).toBe("Planned price: CHF 49 per month, plus CHF 39 per client per month. For 10 clients that is CHF 439 per month.");
-    expect(agencyMonthly(12)).toBe(49 + 12 * 39);
+    expect(AGENCY_PRICE).toBe("Planned price: $49 per month, plus $19 per client per month. For 10 clients that is $239 per month.");
+    expect(agencyMonthly(12)).toBe(49 + 12 * 19);
     expect(AGENCY_STATUS).toMatch(/^Planned/);
     expect(CLIENT_LIST_PROMISE).toBe("We never contact your clients and never use your client list for anything else.");
     // No price written anywhere else

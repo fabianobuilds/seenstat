@@ -48,8 +48,11 @@
 //   - a local business gets its town or region in the questions, an online business none;
 //   - the brand is kept only when it fits the domain or the page title, has at most 60 characters and 6 words, no run of
 //     digits and nothing coarse; otherwise it is made from the domain.
-// Dropped questions are replaced by one more call when the budget allows. When fewer than 2 questions pass (1 when only 1 was
-// asked for), suggestQuestions throws QuestionsError with the money already spent.
+// Dropped questions are replaced by up to two more calls when the budget allows. Each is told why the checks dropped a question
+// or counted it as a specialty ("uses words that are not on the page: questionnaire", "does not name the category of the website
+// ("forms")") and, when too few general questions passed, which words of the title, first heading and description a general
+// question may use. When fewer than 2 questions pass (1 when only 1 was asked for), or fewer than 2 general ones, suggestQuestions
+// throws QuestionsError with the money already spent.
 
 import { domainsInText, termInText } from "./analyze";
 import { effectiveBudget, HARD_BUDGET_CAP_USD } from "./cost";
@@ -61,6 +64,7 @@ import { PAGE_TEXT_CHARS, readHomepage, type PageInfo } from "./page";
 import {
   asksForAnyProvider,
   asksForCategory,
+  categoryTerms,
   categoryText,
   evidenceNamesNeed,
   focusWordsOf,
@@ -72,6 +76,9 @@ import {
   similarityTest,
   SMALL_WORDS,
   textWords,
+  kindPhrasesOf,
+  titleKindsOf,
+  usesAdWords,
   usesNameWord,
   wordMatchesPage,
   wordOnPage,
@@ -403,6 +410,13 @@ export interface SuggestPromptInput {
   count: number;
   /** Questions already taken or rejected: the reply must bring different ones. */
   avoid?: readonly string[];
+  /** Why the checks dropped a question of `avoid`, or counted it as another kind, in plain words (text to reason). */
+  reasons?: ReadonlyMap<string, string>;
+  /**
+   * Too few general questions passed: how many did, how many are needed, the words of the category of the page (title, first
+   * heading, description without its specialty; categoryTerms) and the kinds of software or business its title names.
+   */
+  general?: { have: number; need: number; terms: readonly string[]; kinds: readonly string[]; local?: boolean };
   /** Words of the company name and the domain, as written: no question may use them. */
   nameWords?: readonly string[];
 }
@@ -469,12 +483,24 @@ export function suggestPrompt(input: SuggestPromptInput): string {
     : ["The homepage could not be read, so there is no page text to quote: return an empty list of questions."];
   const kinds = draftedKinds(input.count);
   const n = kinds.general + kinds.need + kinds.specialty;
-  const avoid = (input.avoid ?? []).map((q) => cleanForPrompt(q, MAX_QUESTION_CHARS)).filter((q) => q !== "");
+  const reasons = input.reasons ?? new Map<string, string>();
+  const avoid = (input.avoid ?? [])
+    .map((q) => ({ q: cleanForPrompt(q, MAX_QUESTION_CHARS), reason: reasons.get(q) }))
+    .filter(({ q }) => q !== "");
+  const short = input.general && input.general.have < input.general.need ? input.general : null;
+  const termList = (words: readonly string[]) => words.map((w) => cleanForPrompt(w, 40)).filter((w) => w !== "").map((w) => `"${w}"`).join(", ");
   const avoidLines = avoid.length
     ? [
         "",
-        "These questions are already taken or were rejected (a brand or a word of the name, no word-for-word evidence from the page, or the same meaning as another). Write NEW, different questions that follow every rule, with the same kinds, only about offers the page names:",
-        ...avoid.map((q) => `- ${q}`),
+        "These questions are already taken or were rejected (a brand or a word of the name, no word-for-word evidence from the page, or the same meaning as another; the reason is given where the checks named one). Write NEW, different questions that follow every rule, with the same kinds, only about offers the page names:",
+        ...avoid.map(({ q, reason }) => (reason ? `- ${q} (${cleanForPrompt(reason, 200)})` : `- ${q}`)),
+        ...(short
+          ? [
+              short.local
+                ? `Only ${short.have} general question${short.have === 1 ? "" : "s"} passed the checks, at least ${short.need} are needed: write ${kinds.general} new general questions first. A general question of a local business asks for the kind of business by its usual name with the town or region, once alone and then with what the title, the first heading or the description say it makes, in other words than the business name${short.terms.length ? ` (words there: ${termList(short.terms)})` : ""}.`
+                : `Only ${short.have} general question${short.have === 1 ? "" : "s"} passed the checks, at least ${short.need} are needed: write ${kinds.general} new general questions first. A general question asks for the category in plain words and for nothing else: every word of it that names what is asked for must be one of these words of the title, the first heading or the description (in any form, also singular or plural): ${termList(short.terms)}.${short.kinds.length ? ` Every question, general or not, must contain one of these words for the kind of software or business, as it is: ${termList(short.kinds)}.` : ""}`,
+            ]
+          : []),
       ]
     : [];
   const banned = (input.nameWords ?? []).map((w) => cleanForPrompt(w, 60)).filter((w) => w !== "").slice(0, 12);
@@ -495,7 +521,7 @@ export function suggestPrompt(input: SuggestPromptInput): string {
     '4. "local": true when customers come to the business or it comes to them in one area: trades, workshops, carpenters and other makers, shops, restaurants, practices, local services, also when they deliver further. A town or region in the name, the domain or the text (for example "Emmentaler" in the name) is a strong sign of a local business. false only for online shops, software and services offered to a whole country or the world without a home region.',
     '5. "city": when "local" is true, the town or region its customers search in, as people name it, taken from the address, the name, the domain or the text of the site (a town, a valley, a district; "Emmental" for "Emmentaler"). Otherwise null.',
     '6. "otherBrands": up to 15 names of well-known competitors, products, apps and platforms in this field. They are only used to check that no question names them.',
-    '7. "categoryWords": the words of the business name that say what it offers, a product, a material or a service ("Massivholzmöbel" in "Talmatter Massivholzmöbel", "Analytics" in "Lindberg Analytics"), only to know that such a word alone is not the name. Never a family name, a town or region or an adjective made of one, or a made-up brand word. They are words of the name: never use them in a question. An empty list for a one-word name or a name that says nothing of the kind.',
+    '7. "categoryWords": the words of the business name that say what it offers, a product, a material or a service ("Massivholzmöbel" in "Talmatter Massivholzmöbel", "Analytics" in "Lindberg Analytics"), only to know that such a word alone is not the name. Never a family name, a town or region or an adjective made of one, or a made-up brand word. An empty list for a one-word name or a name that says nothing of the kind.',
     `8. "questions": up to ${n} different questions that a potential customer who does NOT know this business yet would type into an AI assistant to find a provider of what this business offers. Ask ONLY about what page_content shows the business offers, never about a neighbouring product or service the page does not name. Each one is {"kind": "...", "text": "...", "evidence": "..."}:`,
     `   - ${kinds.general} of kind "general": the broad question most customers ask first: the KIND of business and what people generally need it for, the CATEGORY of the website as its title, first heading or description name it, in the plain words customers use when they start looking ("Which online form builder would you recommend?" for a form builder, "Welche Schreinerei im Emmental empfiehlst du für Möbel nach Mass?" for a carpenter whose page says "Massivholzmöbel nach Kundenwunsch", "Which to-do list app would you recommend?"). Use the words of the category, not the advertising words of the page ("AI-powered", "nach Kundenwunsch", "innovative"), and no customer group, use or occasion the title, description or first heading do not name (no teachers, students or market research for a form builder whose title names none). What the title names as what the business is, is general ("Parkett" and "Möbel nach Mass" in a title "Parkett Thun, Möbel nach Mass Thun, Schreinerei …"). NEVER a single product, model or piece the page shows (a bench, a bed, a coffee table, video answers), and never what the page says it is specialized in: those are of kind "specialty". Never about something the page does not name (no interior fit-out, kitchen or furnishing of a whole room for a carpenter whose page names only furniture). Always write all ${kinds.general} general questions, also when the page names only one category: for a local business first the kind of business alone in its town or region ("Welche Schreinerei im Emmental empfiehlst du?", "Which plumber in Austin would you recommend?"), then the kind of business with what it generally offers, each time another part of the category in other plain words ("für Möbel nach Mass", "für Möbel aus Holz"; "Which form builder with automated workflows would you recommend?" for a page whose description names them). Two general questions never differ only by a size or a customer group ("Which online form builder would you recommend?" and "Which online form builder would you recommend for a small business?" are one question).`,
     ...(kinds.need > 0 ? [`   - ${kinds.need} of kind "need": one offer the page names, for one typical customer group, size or occasion THE PAGE NAMES; vary them.`] : []),
@@ -509,6 +535,7 @@ export function suggestPrompt(input: SuggestPromptInput): string {
     "   Every word of a question that names a need, a product, a customer group or an occasion must be a word of page_content (also in another form: tables for table): no teacher, student, garden or wedding when the page names none. Only the question words, words like recommend, best, company, provider, software, tool, service, small business, the town or region, the kind of business and the country may be other words.",
     "   NEVER name any company, brand, product, app, platform or website in a question: not this business and not any other.",
     ...bannedLine,
+    '   Words that only say what kind of software or business it is ("forms", "analytics", "scheduling", "Schreinerei") are no words of the name, also when the name or another brand contains them ("Google Analytics"): use them, every general question needs the kind.',
     "   Never put a phone number, an e-mail address, a web address or a long number into a question.",
     '   When "local" is true, EVERY question names the town or region from "city", never only the country, and asks for the kind of business by its name ("Welchen Schreiner", "Welche Schreinerei", "Which plumber"), never for "a business", "a company" or "einen Betrieb". When it is false, name no town or region; name the country only when the offer depends on it (law, tax, delivery).',
     ...avoidLines,
@@ -669,6 +696,14 @@ export interface FilterOptions {
   countryWords?: ReadonlySet<string>;
   /** A local business: a question that asks for "a business" instead of the kind of business is dropped. */
   local?: boolean;
+  /** Told why each dropped question was dropped, in plain words for the prompt of a further draft. */
+  onDrop?: (question: DraftedQuestion, reason: string) => void;
+}
+
+/** The words of a question as written that are among these folded words ("Questionnaire" for "questionnaire"). */
+function shownWords(question: string, folded: readonly string[]): string[] {
+  const raw = question.split(/[^\p{L}\p{N}]+/u).filter((w) => w !== "");
+  return folded.map((f) => raw.find((r) => foldWord(r) === f) ?? f);
 }
 
 /** Text fit for our result page as a question: no phone, e-mail, "@", run of 5 digits, coarse word; at most 200 characters. */
@@ -701,22 +736,36 @@ export function filterQuestions(questions: ReadonlyArray<string | DraftedQuestio
     const hits = cleaned.filter((q) => termInText(q.text, [brand])).length;
     return !(cleaned.length >= 3 && hits > cleaned.length / 2);
   });
+  const reasonFor = (q: DraftedQuestion): string | null => {
+    if (!questionLooksSafe(q.text)) return "longer than 200 characters, or with a long number, an e-mail address or a coarse word";
+    if (!isRecommendationQuestion(q.text)) return "asks for no recommendation";
+    if (termInText(q.text, blocked)) return "names the business";
+    const nameWord = usesNameWord(q.text, ownWords, places);
+    if (nameWord !== null) return `uses "${nameWord}", a word of the business name`;
+    if (domainsInText(q.text).length > 0) return "names a web address";
+    if (termInText(q.text, QUESTION_BRANDS) || termInText(q.text, others)) return "names a brand, a product or a platform";
+    if (options.language && addressForm(q.text, options.language) === "formal") return "addresses the assistant formally";
+    if (options.pageText && !(q.evidence !== undefined && evidenceLooksSafe(q.evidence) && evidenceOnPage(q.evidence, options.pageText))) {
+      return "its evidence is not copied word for word from page_content";
+    }
+    if (options.pageWords) {
+      const missing = wordsNotOnPage(q.text, options.pageWords, places, options.countryWords);
+      if (missing.length > 0) return `uses words that are not on the page: ${shownWords(q.text, missing).join(", ")}`;
+      if (q.evidence !== undefined && !evidenceNamesNeed(q.text, q.evidence, places, options.countryWords)) return "its evidence does not name what the question asks about";
+    }
+    if (options.local && asksForAnyProvider(q.text)) return "asks for any business instead of the kind of business";
+    return null;
+  };
   const seen = new Set<string>();
   const out: DraftedQuestion[] = [];
   for (const q of cleaned) {
     const key = q.text.toLowerCase();
     if (seen.has(key)) continue;
-    if (!questionLooksSafe(q.text)) continue;
-    if (!isRecommendationQuestion(q.text)) continue;
-    if (termInText(q.text, blocked)) continue;
-    if (usesNameWord(q.text, ownWords, places) !== null) continue;
-    if (domainsInText(q.text).length > 0) continue;
-    if (termInText(q.text, QUESTION_BRANDS) || termInText(q.text, others)) continue;
-    if (options.language && addressForm(q.text, options.language) === "formal") continue;
-    if (options.pageText && !(q.evidence !== undefined && evidenceLooksSafe(q.evidence) && evidenceOnPage(q.evidence, options.pageText))) continue;
-    if (options.pageWords && wordsNotOnPage(q.text, options.pageWords, places, options.countryWords).length > 0) continue;
-    if (options.pageWords && q.evidence !== undefined && !evidenceNamesNeed(q.text, q.evidence, places, options.countryWords)) continue;
-    if (options.local && asksForAnyProvider(q.text)) continue;
+    const reason = reasonFor(q);
+    if (reason !== null) {
+      options.onDrop?.(q, reason);
+      continue;
+    }
     seen.add(key);
     out.push(q);
   }
@@ -740,14 +789,25 @@ export interface PageCategory {
  */
 export function categoryOf(page: PageInfo | null): PageCategory {
   if (!page) return { words: new Set(), titleWords: new Set(), focusWords: new Set() };
-  const heading = page.firstHeading !== undefined ? page.firstHeading : (page.headings[0] ?? null);
-  const title = cleanForPrompt(page.title ?? "", PROMPT_CHARS.title);
-  const h1 = cleanForPrompt(heading ?? "", PROMPT_CHARS.heading);
+  const [title = "", h1 = "", category = ""] = categoryTextsOf(page);
   const description = cleanForPrompt(page.description ?? "", PROMPT_CHARS.description);
   const titleWords = new Set([...textWords(title), ...textWords(h1)]);
-  const words = new Set([...titleWords, ...textWords(categoryText(description))]);
+  const words = new Set([...titleWords, ...textWords(category)]);
   const focusWords = focusWordsOf([description, ...(page.headings ?? []).slice(0, PROMPT_CHARS.headings), cleanForPrompt(page.text ?? "", PROMPT_CHARS.text)]);
   return { words, titleWords, focusWords };
+}
+
+/**
+ * The texts that say what the category of a website is, as in the prompt: the title, the first h1 (without one, the first
+ * heading) and the description without its sentences about a specialty and its examples (categoryText). PURE.
+ */
+export function categoryTextsOf(page: PageInfo): [string, string, string] {
+  const heading = page.firstHeading !== undefined ? page.firstHeading : (page.headings[0] ?? null);
+  return [
+    cleanForPrompt(page.title ?? "", PROMPT_CHARS.title),
+    cleanForPrompt(heading ?? "", PROMPT_CHARS.heading),
+    categoryText(cleanForPrompt(page.description ?? "", PROMPT_CHARS.description)),
+  ];
 }
 
 /** The words of the category of a website (categoryOf). PURE. */
@@ -814,11 +874,18 @@ export interface KindOptions {
   focusWords?: ReadonlySet<string>;
   /** Words of the name that stay forbidden: they do not make a title name a category. */
   nameWords?: readonly NameWord[];
+  /** Kinds of software the title or h1 names in two words of which the first is general ("web platform"; kindPhrasesOf). */
+  titlePhrases?: ReadonlyArray<readonly string[]>;
   places?: readonly string[];
   countryWords?: ReadonlySet<string>;
   local?: boolean;
   /** The parts of the homepage the model saw (pageTextFor): a specialty about an offer the page marks as new is dropped. */
   pageText?: readonly string[];
+  /**
+   * Told why a question was dropped, or why a question the model drafted as general counts as a specialty, in plain words for the
+   * prompt of a further draft.
+   */
+  onReason?: (question: DraftedQuestion, reason: string) => void;
 }
 
 /** Words with which a page marks an offer as new, written as on a badge: "Growth Flow New", "NEU", "Beta". */
@@ -869,10 +936,14 @@ export function kindsFromCategory(questions: readonly DraftedQuestion[], options
   const specialties: Array<{ q: DraftedQuestion; rank: number; i: number }> = [];
   const focus = options.focusWords ?? new Set<string>();
   const aboutFocus = (q: DraftedQuestion) => focus.size > 0 && needWords(q.text, places, options.countryWords).some((w) => wordOnPage(w, focus));
+  const kinds = options.titleWords !== undefined ? titleKindsOf(options.titleWords, options.nameWords ?? [], options.countryWords) : [];
   questions.forEach((q, i) => {
     // Every question stays in the category of the website, also a specialty.
-    const category = { places, countryWords: options.countryWords, local: options.local, nameWords: options.nameWords, focusWords: focus };
-    if (options.titleWords !== undefined && !namesCategory(q.text, options.titleWords, options.categoryWords, category)) return;
+    const category = { places, countryWords: options.countryWords, local: options.local, nameWords: options.nameWords, focusWords: focus, titlePhrases: options.titlePhrases };
+    if (options.titleWords !== undefined && !namesCategory(q.text, options.titleWords, options.categoryWords, category)) {
+      options.onReason?.(q, `does not name the category of the website${kinds.length ? ` (${kinds.map((k) => `"${k}"`).join(" or ")})` : ""}`);
+      return;
+    }
     // The model's specialty is general only when the title or h1 name it as what the business is ("Parkett" in a title
     // "Parkett Thun, Möbel nach Mass Thun, Schreinerei …"); its other questions when the category does. Never what the page
     // says it is specialized in.
@@ -883,7 +954,21 @@ export function kindsFromCategory(questions: readonly DraftedQuestion[], options
       general.push(q.kind === "general" ? q : { ...q, kind: "general" });
       return;
     }
-    if (options.pageText && q.evidence !== undefined && markedNew(q.evidence, options.pageText)) return;
+    if (options.pageText && q.evidence !== undefined && markedNew(q.evidence, options.pageText)) {
+      options.onReason?.(q, "asks about an offer the page marks as new");
+      return;
+    }
+    if (q.kind === "general" && options.onReason) {
+      const outside = within === undefined ? [] : needWords(q.text, places, options.countryWords).filter((w) => !wordOnPage(w, within));
+      const why = onFocus
+        ? "what the page says it is specialized in"
+        : usesAdWords(q.text)
+          ? "it uses an advertising word of the page"
+          : outside.length > 0
+            ? `${shownWords(q.text, outside).map((w) => `"${w}"`).join(", ")} ${outside.length === 1 ? "is" : "are"} not in the title, the first heading or the description`
+            : "it names no word of the category";
+      options.onReason(q, `counted as a specialty, not as general: ${why}`);
+    }
     const kind: DraftedQuestion = q.kind === "specialty" ? q : { ...q, kind: "specialty" };
     specialties.push({ q: onFocus ? { ...kind, focus: true } : kind, rank: (onFocus ? 0 : 2) + (q.kind === "specialty" ? 0 : 1), i });
   });
@@ -1056,10 +1141,14 @@ export async function suggestQuestions(
   // say what the business offers (categoryNameWords) are no brand terms on their own, and no question uses them either.
   let ownWords = nameWords([], domainLabel(domain)).map((w) => w.shown);
   let offerWords: string[] = [];
+  // Why the checks dropped a question or counted it as another kind, and the words of the category: for the next draft.
+  const reasons = new Map<string, string>();
+  let banned: NameWord[] = nameWords([], domainLabel(domain));
   for (let attempt = 1; attempt <= MAX_DRAFT_CALLS; attempt += 1) {
     if (attempt > 1 && !options.sandbox && costUsd + SUGGEST_ESTIMATE_USD > budget + 1e-9) break;
     // Only questions fit to show go back into the prompt as "already taken or rejected".
     const avoid = parsed ? drafted.map((q) => q.text).filter(questionLooksSafe) : undefined;
+    const general = parsed && sameLanguage ? { have: generalCount(pickDrafted(usable, count, pick)), need: minGeneral(count), terms: categoryTerms(categoryTextsOf(page), banned), kinds: titleKindsOf(pageCategory.titleWords, banned, countryWords), local: parsed.local } : undefined;
     let result: Awaited<ReturnType<typeof fetchAnswer>>;
     try {
       result = await fetchAnswer(
@@ -1068,7 +1157,7 @@ export async function suggestQuestions(
         {
           model: SUGGEST_MODEL,
           search: "none",
-          prompt: suggestPrompt({ domain, country, language, page, count, avoid, nameWords: ownWords }),
+          prompt: suggestPrompt({ domain, country, language, page, count, avoid, reasons, general, nameWords: ownWords }),
           temperature: 0.4,
           maxTokens: SUGGEST_MAX_TOKENS,
           reasoning: { effort: "low" },
@@ -1092,19 +1181,37 @@ export async function suggestQuestions(
     const first: ParsedSuggestion | null = parsed;
     parsed = first ? { ...first, otherBrands: [...first.otherBrands, ...reply.otherBrands], categoryWords: [...first.categoryWords, ...reply.categoryWords] } : reply;
     brand = acceptBrand(parsed.brand, domain, page) ?? brandFromDomain(domain, page);
+    const repeated = new Set(drafted.map((q) => q.text.replace(/\s+/g, " ").trim().toLowerCase()));
     drafted = [...drafted, ...reply.questions];
     pick = { local: parsed.local, places: [parsed.city, ...(page.places ?? [])].filter((p): p is string => typeof p === "string" && p !== ""), language };
     offerWords = categoryNameWords(parsed.categoryWords, brand, domain, page, pick.places, parsed.otherBrands);
     const terms = relatedBrandTerms(uniqueTerms([brand, parsed.brand, ...parsed.brandTerms], 6), brand, domain).kept;
-    const banned = nameWords([brand], domainLabel(domain));
+    banned = nameWords([brand], domainLabel(domain));
     const before = usable.length;
-    const kept = filterQuestions(drafted, domain, terms, { otherBrands: parsed.otherBrands, language, places: pick.places, brand, pageText, pageWords, countryWords, local: parsed.local });
+    reasons.clear();
+    const note = (q: DraftedQuestion, reason: string) => {
+      if (!reasons.has(q.text)) reasons.set(q.text, reason);
+    };
+    const kept = filterQuestions(drafted, domain, terms, { otherBrands: parsed.otherBrands, language, places: pick.places, brand, pageText, pageWords, countryWords, local: parsed.local, onDrop: note });
     usable = sameLanguage
-      ? kindsFromCategory(kept, { categoryWords: pageCategory.words, titleWords: pageCategory.titleWords, focusWords: pageCategory.focusWords, nameWords: banned, places: pick.places, countryWords, local: parsed.local, pageText })
+      ? kindsFromCategory(kept, {
+          categoryWords: pageCategory.words,
+          titleWords: pageCategory.titleWords,
+          focusWords: pageCategory.focusWords,
+          nameWords: banned,
+          titlePhrases: kindPhrasesOf(categoryTextsOf(page).slice(0, 2), banned),
+          places: pick.places,
+          countryWords,
+          local: parsed.local,
+          pageText,
+          onReason: note,
+        })
       : kept;
     ownWords = banned.map((w) => w.shown);
-    // A replacement that brought nothing new will not do better on a third try.
-    if (attempt > 1 && usable.length === before && before > 0) break;
+    // A replacement that only repeated earlier questions will not do better on a third try. One that brought new questions the
+    // checks dropped may: the next prompt says why each was dropped (measured 2026-12-02: a second draft for a scheduling tool
+    // left out "scheduling" in every question).
+    if (attempt > 1 && usable.length === before && before > 0 && reply.questions.every((q) => repeated.has(q.text.replace(/\s+/g, " ").trim().toLowerCase()))) break;
     if (complete(usable, count, pick)) break;
   }
   if (!parsed) throw failure("Drafting questions failed: the model did not return the expected JSON. Pass your own questions instead.", "no_json");

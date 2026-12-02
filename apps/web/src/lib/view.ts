@@ -309,8 +309,10 @@ export const ERROR_MESSAGES: Record<string, string> = {
   timeout: "The check took too long and was stopped. Please try again later.",
   engine_error: "The AIs could not be asked right now. Please try again later.",
   not_configured: "Checks are not available right now. Please try again later.",
+  // Not "the homepage needs to say what the business offers": the drafts of well-known homepages that say it plainly failed
+  // too (round 9). The checks of the questions, or the drafting call, are the usual cause.
   questions_failed:
-    "We could not write questions from this website. Its homepage needs to say in text what the business offers and where.",
+    "We could not write enough questions about this website this time. Each question may only use words from its homepage and must not name a brand, and too few passed these checks, or the AI that writes them gave no usable answer. This says nothing about the website itself.",
   page_unreadable:
     "We could not read the homepage of this website, or it has almost no text. Some websites turn automated visitors away. We only write questions about what the homepage says the business offers.",
 };

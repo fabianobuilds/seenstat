@@ -283,6 +283,8 @@ export const GENERAL_WORDS: ReadonlySet<string> = new Set([
   "they", "their", "its", "been", "being", "was", "were", "will", "may", "might", "must", "should", "let", "lets", "able",
   "suit", "fit", "offer", "provide", "give", "choice", "pick", "go", "say", "think", "know", "come", "show", "bring", "keep", "see",
   "look", "tell", "mine", "yours", "ours", "web", "internet",
+  // What a piece of software is called besides "tool" and "app": a "form builder" is form software, a "workspace" a platform.
+  "builder", "builders", "maker", "makers", "workspace", "workspaces", "whole", "entire",
   // German
   "anwendung", "anwendungen", "plattform", "dienst", "dienste", "dienstleister", "dienstleistung", "dienstleistungen", "angebot",
   "angebote", "loesung", "loesungen", "programm", "kleine", "kleinen", "kleiner", "kleines", "klein", "grosse", "grossen", "grosser",
@@ -293,7 +295,8 @@ export const GENERAL_WORDS: ReadonlySet<string> = new Set([
   "ohne", "waehrend", "zwischen", "vor", "bis", "seit", "durch", "gegen", "wegen", "ganz", "ganze", "ganzen", "eigene", "eigenen",
   "eigener", "eigenes", "nur", "noch", "schon", "sowie", "sowohl", "sich", "nicht", "kein", "keine", "keinen", "viel", "viele",
   "vielen", "mehr", "alle", "allen", "jeder", "jede", "jedes", "jeden", "dein", "deine", "deinen", "diese", "diesen", "dieser",
-  "dieses", "welche", "dafuer", "damit", "darf", "kann", "koennen", "hat", "haben", "wird", "werden", "selbst",
+  "dieses", "welche", "dafuer", "damit", "darf", "kann", "koennen", "hat", "haben", "wird", "werden", "selbst", "brauchst",
+  "brauchen", "benoetige", "benoetigst", "benoetigen", "suchst", "moechtest", "willst",
   // French, Italian, Spanish, Dutch
   "logiciel", "outil", "outils", "entreprise", "entreprises", "petite", "petites", "petit", "petits", "strumento", "azienda",
   "aziende", "piccola", "piccole", "herramienta", "empresa", "empresas", "pequena", "bedrijf", "bedrijven", "kleine",
@@ -336,12 +339,16 @@ const stemOf = (word: string): string => {
 /**
  * Does the word of a question match this word of a page? Equal; one form of the other ("forms", "Tische", "studies" and "study",
  * "generates" and "generated");
- * the question word from 5 letters on the start of the page word ("Balkenbett" in "Balkenbetten") or the end of a compound
- * ("Möbel" in "Massivholzmöbel"). Not a question word that adds to a page word: "Gartenbank" is not "Bank". PURE.
+ * the question word from 5 letters on the start of the page word ("Balkenbett" in "Balkenbetten") or, also in another form,
+ * the end of a compound ("Möbel" and "Möbeln" in "Massivholzmöbel"). Not a question word that adds to a page word: "Gartenbank"
+ * is not "Bank". PURE.
  */
 export function wordMatchesPage(word: string, pageWord: string): boolean {
   if (word === pageWord) return true;
   if (word.length >= 5 && (pageWord.startsWith(word) || pageWord.endsWith(word))) return true;
+  // A form of the word as the end of a compound: "Möbeln" and "Massivholzmöbel", "Möbel" and "Massivholzmöbels".
+  const stem = stemOf(word);
+  if (stem.length >= 5 && (pageWord.endsWith(stem) || stemOf(pageWord).endsWith(stem))) return true;
   // Forms of one word, also with the umlaut of a plural ("Bank" and "Bänke", folded "baenke").
   for (const [a, b] of [[word, pageWord], [plainUmlauts(word), plainUmlauts(pageWord)]] as const) {
     if (stemOf(a) === stemOf(b)) return true;
@@ -513,31 +520,29 @@ const DEFAULT_TITLE_WORDS: ReadonlySet<string> = new Set([
  * …") or what it makes, a word of the category or of its specialty ("Möbel", "Balkenbett"). An online business whose title or
  * first h1 names a kind of software ("Form Builder with AI Automation"): that kind ("form", "forms"); "Which software would you
  * recommend for automated customer follow-ups?" is none, the assistants answer it with CRM software. Otherwise a word of the
- * title or h1, or a kind of business among the category words. When the title and h1 name nothing but the company and what a
- * website builder writes ("Startseite", "Webseite!"), the description is the category: one of its words. Words of the company
- * name never count. PURE.
+ * title or h1, a kind of business among the category words, or a word of the description (without its specialty) in what the
+ * question asks for before its use ("Which team knowledge software would you recommend?" for "A shared brain for your team and
+ * agents | …" whose description says "where your company's knowledge … lives"; not "Which tool do you recommend for client
+ * work?"). When the title and h1 name nothing but the company and what a website builder writes ("Startseite", "Webseite!"),
+ * the description is the category: one of its words anywhere. Words of the company name never count. PURE.
  */
 export function namesCategory(
   question: string,
   titleWords: ReadonlySet<string>,
   categoryWords: ReadonlySet<string>,
-  options: { places?: ReadonlySet<string>; countryWords?: ReadonlySet<string>; local?: boolean; nameWords?: readonly NameWord[]; focusWords?: ReadonlySet<string> } = {},
+  options: {
+    places?: ReadonlySet<string>;
+    countryWords?: ReadonlySet<string>;
+    local?: boolean;
+    nameWords?: readonly NameWord[];
+    focusWords?: ReadonlySet<string>;
+    /** kindPhrasesOf the title and first h1: "web platform". */
+    titlePhrases?: ReadonlyArray<readonly string[]>;
+  } = {},
 ): boolean {
   const countryWords = options.countryWords ?? new Set<string>();
   const banned = options.nameWords ?? [];
-  const usable = (words: ReadonlySet<string>) =>
-    new Set(
-      [...words].filter(
-        (w) =>
-          !SMALL_WORDS.has(w) &&
-          !QUESTION_WORDS.has(w) &&
-          !DEFAULT_TITLE_WORDS.has(w) &&
-          !COUNTRY_WORDS.has(w) &&
-          !countryWords.has(w) &&
-          !plainForms(w).some((x) => GENERAL_WORDS.has(x)) &&
-          !banned.some((n) => sameStart([w], n.forms)),
-      ),
-    );
+  const usable = (words: ReadonlySet<string>) => usableCategoryWords(words, banned, countryWords);
   const needs = needWords(question, options.places, countryWords);
   const kinds = rawWords(question).map(foldWord).filter((w) => TRADE_WORDS.has(w));
   const category = usable(categoryWords);
@@ -545,12 +550,119 @@ export function namesCategory(
     const offer = new Set([...category, ...usable(options.focusWords ?? new Set())]);
     return kinds.length > 0 || needs.some((w) => wordOnPage(w, offer));
   }
-  const title = usable(titleWords);
-  const titleKinds = [...title].filter((w) => TRADE_WORDS.has(w));
+  const titleKinds = titleKindsOf(titleWords, banned, countryWords);
   if (titleKinds.length > 0) return kinds.some((w) => titleKinds.some((t) => wordMatchesPage(w, t) || wordMatchesPage(t, w)));
-  if (title.size > 0) return needs.some((w) => wordOnPage(w, title)) || kinds.some((w) => wordOnPage(w, categoryWords));
+  const titleAll = usable(titleWords);
+  const named = kinds.some((w) => wordOnPage(w, categoryWords));
+  // No kind of software in the title: a word of the title or the first h1 anywhere in the question, or a word of the description
+  // in what the question asks for, before its use ("Which team knowledge software …" for a title "A shared brain for your team
+  // and agents" whose description says "where your company's knowledge … lives"; not "Which tool … for client work?"). A word
+  // that only describes ("modern", "agentic") names no category: "Which platform would you recommend for modern businesses?" for
+  // "The agentic web platform for modern businesses" asks for anything; "Which web platform …" names what the title names.
+  if (titleAll.size > 0) {
+    const title = new Set([...titleAll].filter((w) => !DESCRIBING_WORDS.has(w)));
+    const head = needWords(headOf(question), options.places, countryWords);
+    const describes = new Set([...category].filter((w) => !DESCRIBING_WORDS.has(w)));
+    return named || needs.some((w) => wordOnPage(w, title)) || head.some((w) => wordOnPage(w, describes)) || (options.titlePhrases ?? []).some((p) => hasPhrase(question, p));
+  }
+  // A title of only the name and what a website builder writes: the description is the category.
   if (category.size === 0) return true;
-  return needs.some((w) => wordOnPage(w, category)) || kinds.some((w) => wordOnPage(w, categoryWords));
+  return named || needs.some((w) => wordOnPage(w, category));
+}
+
+/** Words that only describe, of a title or description: they name no category on their own. Folded. */
+const DESCRIBING_WORDS: ReadonlySet<string> = new Set([
+  "modern", "agentic", "beautiful", "powerful", "smart", "intuitive", "simple", "simplest", "easy", "easiest", "fast", "faster",
+  "best", "leading", "ultimate", "effortless", "flexible", "complete", "perfect", "new", "next", "better",
+]);
+
+/** Nouns for a piece of software that a title combines with a general word: "web platform", "web app". Folded. */
+const SOFTWARE_NOUNS: ReadonlySet<string> = new Set(["platform", "platforms", "app", "apps", "software", "tool", "tools", "builder", "system", "suite", "workspace"]);
+
+/**
+ * Two words in a row of the title or first h1 that name a kind of software though the first is a general word ("web platform" in
+ * "The agentic web platform for modern businesses"): a word of at least 3 letters that is no small, question or describing word
+ * and no word of the name, then a noun for software. Folded. PURE.
+ */
+export function kindPhrasesOf(texts: readonly string[], banned: readonly NameWord[] = []): string[][] {
+  const out: string[][] = [];
+  for (const text of texts) {
+    const words = rawWords(text).map(foldWord);
+    for (let i = 0; i + 1 < words.length; i += 1) {
+      const [first = "", noun = ""] = [words[i], words[i + 1]];
+      if (!SOFTWARE_NOUNS.has(noun) || first.length < 3 || /\d/.test(first)) continue;
+      if (SMALL_WORDS.has(first) || QUESTION_WORDS.has(first) || DESCRIBING_WORDS.has(first) || DEFAULT_TITLE_WORDS.has(first)) continue;
+      if (banned.some((n) => sameStart([first], n.forms))) continue;
+      if (!out.some((p) => p[0] === first && p[1] === noun)) out.push([first, noun]);
+    }
+  }
+  return out;
+}
+
+/** The phrase (folded words) stands in the question as words in a row. */
+function hasPhrase(question: string, phrase: readonly string[]): boolean {
+  const words = rawWords(question).map(foldWord);
+  for (let i = 0; i + phrase.length <= words.length; i += 1) if (phrase.every((p, j) => words[i + j] === p)) return true;
+  return false;
+}
+
+/** Words that end what a question asks for and start its use: "Which tool do you recommend | for client work?". Folded. */
+const HEAD_END: ReadonlySet<string> = new Set([
+  "for", "to", "with", "that", "when", "if", "fuer", "zum", "zur", "um", "mit", "wenn", "damit", "pour", "avec", "afin", "per", "con",
+  "para", "voor", "met", "om",
+]);
+
+/** The question up to the first word that starts its use (HEAD_END): "Which knowledge software would you recommend". */
+function headOf(question: string): string {
+  const words = rawWords(question);
+  const end = words.findIndex((w, i) => i > 0 && HEAD_END.has(foldWord(w)));
+  return (end < 0 ? words : words.slice(0, end)).join(" ");
+}
+
+/** Words of a set that can name a category: no small, question, website-builder, general or country word, none of the name. */
+function usableCategoryWords(words: Iterable<string>, banned: readonly NameWord[], countryWords: ReadonlySet<string>): Set<string> {
+  return new Set(
+    [...words].filter(
+      (w) =>
+        !SMALL_WORDS.has(w) &&
+        !QUESTION_WORDS.has(w) &&
+        !DEFAULT_TITLE_WORDS.has(w) &&
+        !COUNTRY_WORDS.has(w) &&
+        !countryWords.has(w) &&
+        !plainForms(w).some((x) => GENERAL_WORDS.has(x)) &&
+        !banned.some((n) => sameStart([w], n.forms)),
+    ),
+  );
+}
+
+/** Words of a description that say nothing about the offer ("Gerne erfüllen wir Ihren Wunsch", "Join them"). Folded. */
+const FILLER_WORDS: ReadonlySet<string> = new Set([
+  "gerne", "ihr", "ihre", "ihren", "ihrem", "ihrer", "ihres", "erfuellen", "bieten", "bietet", "seit", "willkommen", "join", "them",
+  "turn", "lives", "done", "faster", "needed", "forever", "nous", "vous", "votre", "vos", "notre", "nos",
+]);
+
+/** The kinds of software or business the title or first h1 names ("forms" in "Create Beautiful Forms for Free"), folded. PURE. */
+export function titleKindsOf(titleWords: ReadonlySet<string>, banned: readonly NameWord[] = [], countryWords: ReadonlySet<string> = new Set()): string[] {
+  return [...usableCategoryWords(titleWords, banned, countryWords)].filter((w) => TRADE_WORDS.has(w));
+}
+
+/**
+ * The words of these texts (title, first h1, description without its specialty) that a general question may use for what it
+ * asks about, as written on the page: no small, question, general or country word, no word of the name, no advertising word,
+ * each word once. For the prompt of a further draft. PURE.
+ */
+export function categoryTerms(texts: readonly string[], banned: readonly NameWord[] = [], max = 30): string[] {
+  const out: string[] = [];
+  const seen = new Set<string>();
+  for (const raw of texts.flatMap(rawWords)) {
+    const key = foldWord(raw);
+    if (key.length < 3 || /\d/.test(key) || seen.has(key) || AD_WORDS.has(key) || FILLER_WORDS.has(key) || DESCRIBING_WORDS.has(key)) continue;
+    seen.add(key);
+    if (usableCategoryWords([key], banned, new Set()).size === 0) continue;
+    out.push(raw);
+    if (out.length >= max) break;
+  }
+  return out;
 }
 
 /** Nouns that ask for any provider without saying which kind: "Welchen Betrieb", "which company". Folded. */

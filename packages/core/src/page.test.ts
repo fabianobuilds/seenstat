@@ -192,6 +192,15 @@ describe("readHomepage", () => {
     expect(page?.headings).toEqual([]);
   });
 
+  it("reads the title and description a site streams after a megabyte of body (round 9)", async () => {
+    // Like a big product site on 2026-12-02: in one response the head came at byte 43'000, in the next at byte 959'000.
+    const late = `<html><body>${"<div>Loading the app shell</div>".repeat(30_000)}<title>Acme Tools - Project tracking</title><meta name="description" content="Plan and track projects."></body></html>`;
+    expect(late.length).toBeGreaterThan(900_000);
+    const page = await readHomepage("acme-tools.com", { fetch: vi.fn<typeof fetch>(async () => html(late)), resolve: publicDns });
+    expect(page?.title).toBe("Acme Tools - Project tracking");
+    expect(page?.description).toBe("Plan and track projects.");
+  });
+
   it("keeps up to 2000 characters of the visible text", () => {
     const long = `<html><body><main><p>${"Betten und Tische nach Mass. ".repeat(200)}</p></main></body></html>`;
     const text = parsePage(long, "https://x.com/").text ?? "";
@@ -294,6 +303,15 @@ describe("linear parsing", () => {
       expect(performance.now() - start).toBeLessThan(200);
     });
   }
+
+  it("parses every one of them at 2 MB, the read limit since round 9, in under 1 s", () => {
+    const big = 2 * 1024 * 1024;
+    for (const page of Object.values(cases)) {
+      const start = performance.now();
+      parsePage(page.repeat(Math.ceil(big / page.length)).slice(0, big), "https://x.com/");
+      expect(performance.now() - start).toBeLessThan(1000);
+    }
+  });
 
   it("still reads what it read before: closed elements, attributes in any quoting, text with a lone <", () => {
     const page = parsePage(

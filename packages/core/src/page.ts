@@ -3,7 +3,9 @@
 //
 // The domain comes from whoever types it, also on a public web form, so this is careful:
 //   - only http and https, ports 80 and 443, no IP literals, no local host names, at most 4 redirects, 10 seconds, about
-//     200 KB, HTML only. It never throws: anything unusable gives null.
+//     2 MB, HTML only. It never throws: anything unusable gives null. 2 MB and not less: some sites stream their title and
+//     description after a megabyte of body (measured 2026-12-02 on a big product site: the title at byte 959'000 in one
+//     response, at byte 43'000 in the next).
 //   - the connection is BOUND to the checked address: the host name is resolved once per request, every address must be
 //     public (isPublicAddress), and the socket connects to exactly that address. There is no second, unchecked resolution
 //     that DNS rebinding could use, also not after a redirect. Any DNS error refuses the request (closed on failure).
@@ -17,7 +19,7 @@ import { isPublicAddress } from "./address";
 import { blockedBots } from "./robots";
 
 const DEFAULT_TIMEOUT_MS = 10_000;
-const DEFAULT_MAX_BYTES = 200 * 1024;
+const DEFAULT_MAX_BYTES = 2 * 1024 * 1024;
 /** Characters of visible text kept from the homepage. */
 export const PAGE_TEXT_CHARS = 2000;
 const ROBOTS_TIMEOUT_MS = 5_000;

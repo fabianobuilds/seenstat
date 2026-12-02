@@ -12,7 +12,8 @@ export const AGENCY_FEATURES: readonly string[] = [
   `A monthly report as PDF with your own logo, in ${joinList(plan.reportLanguages)}`,
 ];
 
-const money = (amount: number) => `${plan.currency} ${amount.toLocaleString("en-GB")}`;
+// "$49" for USD, "CHF 49" for francs: the way each currency is usually written in English.
+const money = (amount: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: plan.currency, maximumFractionDigits: 0 }).format(amount);
 
 /** What the plan costs per month for a number of clients. */
 export function agencyMonthly(clients: number): number {

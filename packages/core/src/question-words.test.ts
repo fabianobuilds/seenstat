@@ -2,11 +2,13 @@ import { describe, expect, it } from "vitest";
 import {
   asksForAnyProvider,
   asksForCategory,
+  categoryTerms,
   categoryText,
   contentWords,
   evidenceNamesNeed,
   focusWordsOf,
   foldWord,
+  kindPhrasesOf,
   namesCategory,
   namesSpecialty,
   nameWords,
@@ -15,6 +17,7 @@ import {
   sentencesOf,
   similarityTest,
   textWords,
+  titleKindsOf,
   usesNameWord,
   wordOnPage,
   wordsNotOnPage,
@@ -288,5 +291,75 @@ describe("general questions come from the category", () => {
     expect(asksForAnyProvider("Welchen Schreiner im Emmental empfiehlst du für einen Tisch?")).toBe(false);
     expect(asksForAnyProvider("Welche Schreinerei im Emmental empfiehlst du für ein kleines Unternehmen?")).toBe(false);
     expect(asksForAnyProvider("Which plumbing company in Austin would you recommend?")).toBe(false);
+  });
+});
+
+// Round 9: drafts for big well-known websites failed in about half of the cases (2026-12-02). Invented pages like the real ones.
+describe("general questions for well-known kinds of websites (round 9)", () => {
+  // Like a big free form builder: the title names forms, "builder" only stands in a heading.
+  const QUILLO_TITLE = "Quillo - Create Beautiful Forms for Free | Unlimited Forms & Submissions";
+  const QUILLO_DESCRIPTION = "The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed.";
+  const QUILLO_H1 = "The simplest way to create forms";
+  const quilloCategory = wordsOf(QUILLO_TITLE, QUILLO_H1, QUILLO_DESCRIPTION);
+  const quilloPage = wordsOf(QUILLO_TITLE, QUILLO_H1, QUILLO_DESCRIPTION, "A form builder like no other. Build everything from surveys to quizzes.");
+
+  it("takes a form builder, a maker and a workspace as general words, like software and tool", () => {
+    // The real case: "builder" was a word of the need that the title does not name, so the plainest question was no general one,
+    // and its quote ("… professional forms in seconds") did not name "builder".
+    expect(wordsNotOnPage("Which online form builder would you recommend?", wordsOf(QUILLO_TITLE))).toEqual([]);
+    expect(asksForCategory("Which online form builder would you recommend?", quilloCategory)).toBe(true);
+    expect(evidenceNamesNeed("Which online form builder would you recommend?", "The simplest way to create beautiful, professional forms in seconds.")).toBe(true);
+    expect(namesCategory("Which online form builder would you recommend?", wordsOf(QUILLO_TITLE, QUILLO_H1), quilloCategory)).toBe(true);
+    // The kind the title names is still needed: a survey builder is another kind of software.
+    expect(namesCategory("Which online survey builder would you recommend?", wordsOf(QUILLO_TITLE, QUILLO_H1), quilloCategory)).toBe(false);
+    expect(wordsNotOnPage("Which online questionnaire builder would you recommend?", quilloPage)).toEqual(["questionnaire"]);
+    expect(wordsNotOnPage("Which workspace would you recommend for a team?", new Set())).toEqual([]);
+  });
+
+  it("names the category by the description when the title names no kind of software, in what the question asks for", () => {
+    // Like a big note and wiki app: a title of advertising words, the description says what it is.
+    const title = wordsOf("A shared brain for your team and agents | Mindhall", "A shared brain for your team and agents.");
+    const category = new Set([...title, ...wordsOf("Mindhall is where your company's knowledge and context lives so your team and agents can get more done, faster.")]);
+    const options = { nameWords: nameWords(["Mindhall"], "mindhall") };
+    expect(namesCategory("Which team knowledge software would you recommend?", title, category, options)).toBe(true);
+    expect(namesCategory("Which software would you recommend as a shared brain for a team?", title, category, options)).toBe(true);
+    // A word of the description only in the use of the question: no kind of software asked for, as in round 8.
+    expect(namesCategory("Which software would you recommend for keeping company knowledge in one place?", title, category, options)).toBe(false);
+    expect(namesCategory("Which tool would you recommend for client work?", wordsOf("Acme | Tracking and planning"), wordsOf("Acme | Tracking and planning", "Plan client work for remote teams."))).toBe(false);
+    // A title with a kind of software still wants that kind (round 8).
+    expect(namesCategory("Which software would you recommend for automated customer follow-ups?", wordsOf(FORMWERK_TITLE), formwerkCategory)).toBe(false);
+  });
+
+  it("takes a kind of software in two words of the title, never a describing word alone", () => {
+    // Like a big website builder: "web" and "platform" are general words, "modern" and "agentic" only describe.
+    const titleText = "Acme: The agentic web platform for modern businesses";
+    const banned = nameWords(["Acme"], "acme");
+    const title = wordsOf(titleText);
+    const category = new Set([...title, ...wordsOf("Design, build and host your site. CMS and hosting built in.")]);
+    const phrases = kindPhrasesOf([titleText], banned);
+    expect(phrases).toEqual([["web", "platform"]]);
+    const named = (q: string) => namesCategory(q, title, category, { nameWords: banned, titlePhrases: phrases });
+    expect(named("Which web platform would you recommend for modern businesses?")).toBe(true);
+    expect(named("Which platform would you recommend for modern businesses?")).toBe(false);
+    expect(named("Which CMS platform would you recommend for a business?")).toBe(true);
+  });
+
+  it("finds a word in another form as the end of a compound, and takes the German verbs of needing as general", () => {
+    expect(wordOnPage("moebeln", wordsOf("Massivholzmöbel aus Emmentaler Holz"))).toBe(true); // "Möbeln"
+    expect(wordOnPage("moebel", wordsOf("Massivholzmöbels"))).toBe(true);
+    expect(wordOnPage("gartenbank", wordsOf("Holzbank und Bänke"))).toBe(false);
+    expect(wordOnPage("tisch", wordsOf("Tischlerei"))).toBe(true); // the start of a word from 5 letters on, as before
+    expect(wordsNotOnPage("Welchen Schreiner im Emmental empfiehlst du, wenn du Möbeln aus Holz brauchst?", carpenterPage, emmental)).toEqual([]);
+  });
+
+  it("lists the words of the category a general question may use, and the kinds of software the title names", () => {
+    const banned = nameWords(["Quillo"], "quillo");
+    expect(categoryTerms([QUILLO_TITLE, QUILLO_H1, categoryText(QUILLO_DESCRIPTION)], banned)).toEqual([
+      "Forms", "Free", "Unlimited", "Submissions", "seconds", "coding",
+    ]);
+    expect(titleKindsOf(wordsOf(QUILLO_TITLE, QUILLO_H1), banned)).toEqual(["forms"]);
+    // Words of the name never, filler words of a description neither.
+    const carpenter = nameWords(["Talmatter Tannenholzmöbel"], "talmatter-tannenholzmoebel");
+    expect(categoryTerms([CARPENTER_TITLE, "Wir erstellen nach Kundenwunsch Massivholzmöbel aus Talmatter Holz. Gerne erfüllen wir auch Ihren Wunsch."], carpenter)).toEqual(["Massivholzmöbel", "Holz"]);
   });
 });
